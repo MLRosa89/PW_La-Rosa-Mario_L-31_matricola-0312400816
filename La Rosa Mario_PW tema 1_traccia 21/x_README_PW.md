@@ -24,7 +24,7 @@ installazione librerie python per il progetto
 	pip install streamlit
 ```
 
-## Procedura esecutiva
+## Procedura esecutiva progetto
 ```bash
 Tramite gli script presenti nella cartella "_1_Per creazione file csv", si ottengono dei file csv che simulano i dati che una startup può ottenere da diverse fonti, come ad esempio dalla piattaforma che gestisce le richieste, dall`app utilizzata dai clienti, dal sistema di gestione degli operatori che erogano il servizio e dall`archivio dei fornitori partner.
 Eseguirli uno alla volta, nell`ordine previsto, per ottenere file con dati `sporchi`, come è probabile che accada nella realtà.
@@ -40,7 +40,7 @@ Tramite lo script "_3_ETL_main.py" si avvia la procedura ETL che risulta così c
 
 ## Avvio dashboard
 ```bash
-esecuzione della dashboard da terminale
+per avviare la dashboard, aprire il terminale nella cartella del progetto ed eseguire quanto segue:
 	streamlit run _5_Dashboard_C@G.py
 ```
 
