@@ -1,0 +1,473 @@
+ID_fornitore;nome_fornitore;città;regione;tipologia;fornitura
+1;fornitore_1;asti;piemonte;potatore (lavoro in proprio);lavori di potatura
+2;fornitore_2;isernia;molise;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+3;fornitore_3;reggio emilia;emilia-romagna;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+4;fornitore_4;viterbo;lazio;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+5;fornitore_5;verona;veneto;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+6;fornitore_6;cremona;lombardia;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+7;fornitore_7;roma;lazio;azienda di manutenzione del verde;lavori di manutenzione del verde
+8;fornitore_8;como;lombardia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+9;fornitore_9;como;lombardia;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+10;fornitore_10;l'aquila;abruzzo;potatore (lavoro in proprio);lavori di potatura
+11;fornitore_12;reggio calabria;calabria;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+12;fornitore_13;rimini;emilia-romagna;azienda di manutenzione del verde;lavori di manutenzione del verde
+13;fornitore_15;trento;trentino-alto adige;potatore (lavoro in proprio);lavori di potatura
+14;fornitore_16;venezia;veneto;azienda di manutenzione del verde;lavori di manutenzione del verde
+15;fornitore_17;brescia;lombardia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+16;fornitore_18;avellino;campania;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+17;fornitore_19;barletta;puglia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+18;fornitore_20;livorno;toscana;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+19;fornitore_21;campobasso;molise;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+20;fornitore_22;ravenna;emilia-romagna;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+21;fornitore_23;caserta;campania;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+22;fornitore_24;savona;liguria;azienda di manutenzione del verde;lavori di manutenzione del verde
+23;fornitore_25;lucca;toscana;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+24;fornitore_26;novara;piemonte;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+25;fornitore_27;varese;lombardia;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+26;fornitore_28;arezzo;toscana;potatore (lavoro in proprio);lavori di potatura
+27;fornitore_29;mantova;lombardia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+28;fornitore_30;pordenone;friuli-venezia giulia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+29;fornitore_31;torino;piemonte;azienda di manutenzione del verde;lavori di manutenzione del verde
+30;fornitore_32;modena;emilia-romagna;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+31;fornitore_33;lecco;lombardia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+32;fornitore_34;perugia;umbria;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+33;fornitore_35;imperia;liguria;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+34;fornitore_36;campobasso;molise;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+35;fornitore_37;vercelli;piemonte;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+36;fornitore_38;latina;lazio;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+37;fornitore_39;biella;piemonte;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+38;fornitore_40;salerno;campania;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+39;fornitore_41;trieste;friuli-venezia giulia;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+40;fornitore_42;torino;piemonte;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+41;fornitore_43;vicenza;veneto;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+42;fornitore_44;chieti;abruzzo;potatore (lavoro in proprio);lavori di potatura
+43;fornitore_45;gorizia;friuli-venezia giulia;potatore (lavoro in proprio);lavori di potatura
+44;fornitore_46;terni;umbria;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+45;fornitore_47;trapani;sicilia;azienda di manutenzione del verde;lavori di manutenzione del verde
+46;fornitore_48;reggio calabria;calabria;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+47;fornitore_49;brescia;lombardia;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+48;fornitore_51;grosseto;toscana;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+49;fornitore_52;torino;piemonte;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+50;fornitore_53;venezia;veneto;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+51;fornitore_54;catanzaro;calabria;azienda di manutenzione del verde;lavori di manutenzione del verde
+52;fornitore_55;foggia;puglia;azienda di manutenzione del verde;lavori di manutenzione del verde
+53;fornitore_56;treviso;veneto;potatore (lavoro in proprio);lavori di potatura
+54;fornitore_57;pavia;lombardia;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+55;fornitore_58;latina;lazio;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+56;fornitore_59;arezzo;toscana;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+57;fornitore_60;barletta;puglia;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+58;fornitore_61;aosta;valle d'aosta;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+59;fornitore_62;crotone;calabria;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+60;fornitore_63;macerata;marche;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+61;fornitore_64;siracusa;sicilia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+62;fornitore_65;biella;piemonte;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+63;fornitore_66;rieti;lazio;potatore (lavoro in proprio);lavori di potatura
+64;fornitore_67;bergamo;lombardia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+65;fornitore_68;reggio calabria;calabria;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+66;fornitore_69;crotone;calabria;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+67;fornitore_70;pisa;toscana;azienda di manutenzione del verde;lavori di manutenzione del verde
+68;fornitore_71;monza;lombardia;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+69;fornitore_72;belluno;veneto;azienda di manutenzione del verde;lavori di manutenzione del verde
+70;fornitore_73;fermo;marche;azienda di manutenzione del verde;lavori di manutenzione del verde
+71;fornitore_74;monza;lombardia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+72;fornitore_75;ancona;marche;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+73;fornitore_76;pisa;toscana;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+74;fornitore_77;lecce;puglia;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+75;fornitore_78;salerno;campania;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+76;fornitore_79;nuoro;sardegna;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+77;fornitore_80;arezzo;toscana;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+78;fornitore_81;piacenza;emilia-romagna;azienda di manutenzione del verde;lavori di manutenzione del verde
+79;fornitore_82;teramo;abruzzo;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+80;fornitore_84;cremona;lombardia;azienda di manutenzione del verde;lavori di manutenzione del verde
+81;fornitore_85;savona;liguria;potatore (lavoro in proprio);lavori di potatura
+82;fornitore_86;nuoro;sardegna;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+83;fornitore_87;oristano;sardegna;azienda di manutenzione del verde;lavori di manutenzione del verde
+84;fornitore_88;livorno;toscana;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+85;fornitore_89;matera;basilicata;azienda di manutenzione del verde;lavori di manutenzione del verde
+86;fornitore_90;catanzaro;calabria;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+87;fornitore_91;cuneo;piemonte;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+88;fornitore_92;benevento;campania;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+89;fornitore_93;asti;piemonte;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+90;fornitore_94;foggia;puglia;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+91;fornitore_95;bergamo;lombardia;potatore (lavoro in proprio);lavori di potatura
+92;fornitore_96;modena;emilia-romagna;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+93;fornitore_97;nuoro;sardegna;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+94;fornitore_98;brescia;lombardia;azienda di manutenzione del verde;lavori di manutenzione del verde
+95;fornitore_99;verbania;piemonte;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+96;fornitore_100;arezzo;toscana;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+97;fornitore_101;pesaro;marche;azienda di manutenzione del verde;lavori di manutenzione del verde
+98;fornitore_102;imperia;liguria;azienda di manutenzione del verde;lavori di manutenzione del verde
+99;fornitore_103;ferrara;emilia-romagna;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+100;fornitore_104;parma;emilia-romagna;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+101;fornitore_105;varese;lombardia;azienda di manutenzione del verde;lavori di manutenzione del verde
+102;fornitore_106;carbonia;sardegna;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+103;fornitore_107;vicenza;veneto;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+104;fornitore_108;udine;friuli-venezia giulia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+105;fornitore_109;padova;veneto;azienda di manutenzione del verde;lavori di manutenzione del verde
+106;fornitore_110;foggia;puglia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+107;fornitore_111;avellino;campania;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+108;fornitore_112;monza;lombardia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+109;fornitore_113;palermo;sicilia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+110;fornitore_114;pesaro;marche;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+111;fornitore_115;terni;umbria;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+112;fornitore_116;savona;liguria;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+113;fornitore_117;milano;lombardia;potatore (lavoro in proprio);lavori di potatura
+114;fornitore_118;padova;veneto;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+115;fornitore_120;parma;emilia-romagna;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+116;fornitore_121;ferrara;emilia-romagna;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+117;fornitore_122;ragusa;sicilia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+118;fornitore_123;pavia;lombardia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+119;fornitore_124;fermo;marche;azienda di manutenzione del verde;lavori di manutenzione del verde
+120;fornitore_125;frosinone;lazio;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+121;fornitore_126;prato;toscana;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+122;fornitore_127;pistoia;toscana;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+123;fornitore_128;taranto;puglia;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+124;fornitore_129;caltanissetta;sicilia;potatore (lavoro in proprio);lavori di potatura
+125;fornitore_130;pisa;toscana;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+126;fornitore_131;bologna;emilia-romagna;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+127;fornitore_132;como;lombardia;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+128;fornitore_133;modena;emilia-romagna;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+129;fornitore_134;lecco;lombardia;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+130;fornitore_135;livorno;toscana;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+131;fornitore_136;avellino;campania;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+132;fornitore_137;vibo valentia;calabria;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+133;fornitore_138;grosseto;toscana;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+134;fornitore_140;bolzano;trentino-alto adige;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+135;fornitore_141;pisa;toscana;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+136;fornitore_142;nuoro;sardegna;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+137;fornitore_143;forlì;emilia-romagna;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+138;fornitore_144;verona;veneto;azienda di manutenzione del verde;lavori di manutenzione del verde
+139;fornitore_145;aosta;valle d'aosta;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+140;fornitore_146;foggia;puglia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+141;fornitore_148;udine;friuli-venezia giulia;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+142;fornitore_149;ancona;marche;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+143;fornitore_150;salerno;campania;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+144;fornitore_151;rimini;emilia-romagna;azienda di manutenzione del verde;lavori di manutenzione del verde
+145;fornitore_153;caltanissetta;sicilia;potatore (lavoro in proprio);lavori di potatura
+146;fornitore_154;asti;piemonte;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+147;fornitore_155;bergamo;lombardia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+148;fornitore_156;avellino;campania;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+149;fornitore_157;barletta;puglia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+150;fornitore_158;gorizia;friuli-venezia giulia;azienda di manutenzione del verde;lavori di manutenzione del verde
+151;fornitore_159;crotone;calabria;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+152;fornitore_160;rimini;emilia-romagna;azienda di manutenzione del verde;lavori di manutenzione del verde
+153;fornitore_162;avellino;campania;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+154;fornitore_163;messina;sicilia;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+155;fornitore_164;carbonia;sardegna;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+156;fornitore_165;ragusa;sicilia;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+157;fornitore_166;firenze;toscana;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+158;fornitore_167;torino;piemonte;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+159;fornitore_168;pescara;abruzzo;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+160;fornitore_169;lodi;lombardia;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+161;fornitore_170;lucca;toscana;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+162;fornitore_172;pescara;abruzzo;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+163;fornitore_173;potenza;basilicata;potatore (lavoro in proprio);lavori di potatura
+164;fornitore_174;monza;lombardia;potatore (lavoro in proprio);lavori di potatura
+165;fornitore_175;aosta;valle d'aosta;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+166;fornitore_176;carbonia;sardegna;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+167;fornitore_177;fermo;marche;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+168;fornitore_178;lodi;lombardia;potatore (lavoro in proprio);lavori di potatura
+169;fornitore_179;milano;lombardia;azienda di manutenzione del verde;lavori di manutenzione del verde
+170;fornitore_180;pescara;abruzzo;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+171;fornitore_181;latina;lazio;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+172;fornitore_182;verbania;piemonte;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+173;fornitore_183;caserta;campania;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+174;fornitore_184;milano;lombardia;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+175;fornitore_185;mantova;lombardia;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+176;fornitore_186;palermo;sicilia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+177;fornitore_187;prato;toscana;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+178;fornitore_188;bari;puglia;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+179;fornitore_189;verbania;piemonte;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+180;fornitore_190;bergamo;lombardia;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+181;fornitore_191;verbania;piemonte;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+182;fornitore_192;trieste;friuli-venezia giulia;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+183;fornitore_193;reggio emilia;emilia-romagna;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+184;fornitore_194;verbania;piemonte;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+185;fornitore_195;mantova;lombardia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+186;fornitore_196;siracusa;sicilia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+187;fornitore_197;firenze;toscana;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+188;fornitore_198;crotone;calabria;azienda di manutenzione del verde;lavori di manutenzione del verde
+189;fornitore_199;genova;liguria;azienda di manutenzione del verde;lavori di manutenzione del verde
+190;fornitore_200;foggia;puglia;azienda di manutenzione del verde;lavori di manutenzione del verde
+191;fornitore_202;isernia;molise;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+192;fornitore_203;vercelli;piemonte;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+193;fornitore_204;pescara;abruzzo;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+194;fornitore_205;oristano;sardegna;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+195;fornitore_206;asti;piemonte;potatore (lavoro in proprio);lavori di potatura
+196;fornitore_207;lecce;puglia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+197;fornitore_208;novara;piemonte;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+198;fornitore_209;catanzaro;calabria;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+199;fornitore_211;modena;emilia-romagna;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+200;fornitore_212;fermo;marche;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+201;fornitore_213;la spezia;liguria;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+202;fornitore_214;catanzaro;calabria;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+203;fornitore_215;caltanissetta;sicilia;potatore (lavoro in proprio);lavori di potatura
+204;fornitore_216;firenze;toscana;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+205;fornitore_217;salerno;campania;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+206;fornitore_218;rovigo;veneto;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+207;fornitore_219;isernia;molise;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+208;fornitore_220;rieti;lazio;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+209;fornitore_221;ragusa;sicilia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+210;fornitore_222;trapani;sicilia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+211;fornitore_223;brindisi;puglia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+212;fornitore_224;lucca;toscana;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+213;fornitore_225;udine;friuli-venezia giulia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+214;fornitore_226;ascoli piceno;marche;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+215;fornitore_227;verbania;piemonte;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+216;fornitore_228;gorizia;friuli-venezia giulia;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+217;fornitore_229;rimini;emilia-romagna;azienda di manutenzione del verde;lavori di manutenzione del verde
+218;fornitore_230;bari;puglia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+219;fornitore_231;catanzaro;calabria;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+220;fornitore_233;asti;piemonte;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+221;fornitore_234;pescara;abruzzo;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+222;fornitore_235;brindisi;puglia;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+223;fornitore_236;venezia;veneto;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+224;fornitore_237;frosinone;lazio;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+225;fornitore_238;teramo;abruzzo;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+226;fornitore_239;potenza;basilicata;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+227;fornitore_240;pisa;toscana;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+228;fornitore_241;padova;veneto;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+229;fornitore_243;udine;friuli-venezia giulia;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+230;fornitore_244;ascoli piceno;marche;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+231;fornitore_245;biella;piemonte;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+232;fornitore_246;enna;sicilia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+233;fornitore_247;siracusa;sicilia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+234;fornitore_248;arezzo;toscana;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+235;fornitore_249;lecco;lombardia;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+236;fornitore_250;torino;piemonte;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+237;fornitore_251;brindisi;puglia;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+238;fornitore_252;oristano;sardegna;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+239;fornitore_253;padova;veneto;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+240;fornitore_254;brindisi;puglia;azienda di manutenzione del verde;lavori di manutenzione del verde
+241;fornitore_255;rimini;emilia-romagna;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+242;fornitore_256;matera;basilicata;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+243;fornitore_257;venezia;veneto;potatore (lavoro in proprio);lavori di potatura
+244;fornitore_258;catanzaro;calabria;azienda di manutenzione del verde;lavori di manutenzione del verde
+245;fornitore_259;pescara;abruzzo;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+246;fornitore_260;cremona;lombardia;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+247;fornitore_261;catania;sicilia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+248;fornitore_262;palermo;sicilia;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+249;fornitore_263;caltanissetta;sicilia;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+250;fornitore_264;vercelli;piemonte;azienda di manutenzione del verde;lavori di manutenzione del verde
+251;fornitore_265;parma;emilia-romagna;azienda di manutenzione del verde;lavori di manutenzione del verde
+252;fornitore_266;udine;friuli-venezia giulia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+253;fornitore_267;vibo valentia;calabria;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+254;fornitore_268;monza;lombardia;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+255;fornitore_269;roma;lazio;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+256;fornitore_270;lucca;toscana;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+257;fornitore_271;imperia;liguria;potatore (lavoro in proprio);lavori di potatura
+258;fornitore_272;varese;lombardia;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+259;fornitore_273;sassari;sardegna;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+260;fornitore_274;bolzano;trentino-alto adige;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+261;fornitore_275;pistoia;toscana;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+262;fornitore_277;massa;toscana;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+263;fornitore_278;monza;lombardia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+264;fornitore_279;reggio calabria;calabria;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+265;fornitore_280;lucca;toscana;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+266;fornitore_281;carbonia;sardegna;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+267;fornitore_282;isernia;molise;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+268;fornitore_283;enna;sicilia;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+269;fornitore_284;torino;piemonte;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+270;fornitore_286;agrigento;sicilia;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+271;fornitore_287;pesaro;marche;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+272;fornitore_288;bari;puglia;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+273;fornitore_289;vicenza;veneto;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+274;fornitore_290;bari;puglia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+275;fornitore_291;aosta;valle d'aosta;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+276;fornitore_292;benevento;campania;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+277;fornitore_293;imperia;liguria;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+278;fornitore_294;cagliari;sardegna;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+279;fornitore_295;ferrara;emilia-romagna;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+280;fornitore_296;lodi;lombardia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+281;fornitore_297;como;lombardia;potatore (lavoro in proprio);lavori di potatura
+282;fornitore_298;vercelli;piemonte;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+283;fornitore_299;trento;trentino-alto adige;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+284;fornitore_300;salerno;campania;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+285;fornitore_301;como;lombardia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+286;fornitore_302;torino;piemonte;potatore (lavoro in proprio);lavori di potatura
+287;fornitore_303;catania;sicilia;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+288;fornitore_304;rieti;lazio;azienda di manutenzione del verde;lavori di manutenzione del verde
+289;fornitore_305;gorizia;friuli-venezia giulia;potatore (lavoro in proprio);lavori di potatura
+290;fornitore_306;latina;lazio;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+291;fornitore_307;pavia;lombardia;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+292;fornitore_308;messina;sicilia;azienda di manutenzione del verde;lavori di manutenzione del verde
+293;fornitore_309;ascoli piceno;marche;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+294;fornitore_310;bergamo;lombardia;azienda di manutenzione del verde;lavori di manutenzione del verde
+295;fornitore_311;messina;sicilia;potatore (lavoro in proprio);lavori di potatura
+296;fornitore_312;savona;liguria;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+297;fornitore_314;barletta;puglia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+298;fornitore_315;milano;lombardia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+299;fornitore_316;savona;liguria;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+300;fornitore_317;rieti;lazio;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+301;fornitore_318;gorizia;friuli-venezia giulia;azienda di manutenzione del verde;lavori di manutenzione del verde
+302;fornitore_319;cagliari;sardegna;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+303;fornitore_320;sondrio;lombardia;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+304;fornitore_321;isernia;molise;potatore (lavoro in proprio);lavori di potatura
+305;fornitore_322;alessandria;piemonte;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+306;fornitore_323;brescia;lombardia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+307;fornitore_325;macerata;marche;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+308;fornitore_326;novara;piemonte;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+309;fornitore_327;mantova;lombardia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+310;fornitore_328;livorno;toscana;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+311;fornitore_329;arezzo;toscana;potatore (lavoro in proprio);lavori di potatura
+312;fornitore_330;caserta;campania;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+313;fornitore_331;benevento;campania;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+314;fornitore_332;ravenna;emilia-romagna;azienda di manutenzione del verde;lavori di manutenzione del verde
+315;fornitore_333;cuneo;piemonte;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+316;fornitore_335;lecce;puglia;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+317;fornitore_336;trapani;sicilia;potatore (lavoro in proprio);lavori di potatura
+318;fornitore_337;bari;puglia;potatore (lavoro in proprio);lavori di potatura
+319;fornitore_338;sondrio;lombardia;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+320;fornitore_339;sondrio;lombardia;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+321;fornitore_340;viterbo;lazio;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+322;fornitore_341;parma;emilia-romagna;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+323;fornitore_342;pescara;abruzzo;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+324;fornitore_343;vicenza;veneto;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+325;fornitore_344;pistoia;toscana;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+326;fornitore_345;alessandria;piemonte;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+327;fornitore_346;la spezia;liguria;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+328;fornitore_347;messina;sicilia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+329;fornitore_348;monza;lombardia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+330;fornitore_349;firenze;toscana;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+331;fornitore_350;forlì;emilia-romagna;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+332;fornitore_351;asti;piemonte;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+333;fornitore_352;ancona;marche;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+334;fornitore_353;asti;piemonte;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+335;fornitore_354;oristano;sardegna;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+336;fornitore_355;ferrara;emilia-romagna;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+337;fornitore_356;vicenza;veneto;potatore (lavoro in proprio);lavori di potatura
+338;fornitore_357;latina;lazio;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+339;fornitore_360;lecce;puglia;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+340;fornitore_361;pescara;abruzzo;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+341;fornitore_362;ferrara;emilia-romagna;azienda di manutenzione del verde;lavori di manutenzione del verde
+342;fornitore_363;oristano;sardegna;potatore (lavoro in proprio);lavori di potatura
+343;fornitore_364;fermo;marche;potatore (lavoro in proprio);lavori di potatura
+344;fornitore_365;lecce;puglia;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+345;fornitore_367;belluno;veneto;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+346;fornitore_369;caltanissetta;sicilia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+347;fornitore_370;massa;toscana;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+348;fornitore_372;mantova;lombardia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+349;fornitore_373;carbonia;sardegna;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+350;fornitore_374;lecce;puglia;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+351;fornitore_375;brescia;lombardia;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+352;fornitore_376;palermo;sicilia;azienda di manutenzione del verde;lavori di manutenzione del verde
+353;fornitore_377;frosinone;lazio;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+354;fornitore_379;barletta;puglia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+355;fornitore_380;sassari;sardegna;potatore (lavoro in proprio);lavori di potatura
+356;fornitore_381;alessandria;piemonte;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+357;fornitore_382;vicenza;veneto;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+358;fornitore_383;pistoia;toscana;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+359;fornitore_384;ancona;marche;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+360;fornitore_385;ragusa;sicilia;azienda di manutenzione del verde;lavori di manutenzione del verde
+361;fornitore_386;firenze;toscana;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+362;fornitore_387;cremona;lombardia;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+363;fornitore_388;viterbo;lazio;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+364;fornitore_389;napoli;campania;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+365;fornitore_390;trieste;friuli-venezia giulia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+366;fornitore_391;pistoia;toscana;potatore (lavoro in proprio);lavori di potatura
+367;fornitore_392;teramo;abruzzo;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+368;fornitore_393;bergamo;lombardia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+369;fornitore_394;livorno;toscana;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+370;fornitore_395;bologna;emilia-romagna;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+371;fornitore_396;modena;emilia-romagna;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+372;fornitore_397;lodi;lombardia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+373;fornitore_398;isernia;molise;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+374;fornitore_399;belluno;veneto;potatore (lavoro in proprio);lavori di potatura
+375;fornitore_400;vicenza;veneto;potatore (lavoro in proprio);lavori di potatura
+376;fornitore_401;pistoia;toscana;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+377;fornitore_402;imperia;liguria;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+378;fornitore_403;crotone;calabria;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+379;fornitore_404;carbonia;sardegna;potatore (lavoro in proprio);lavori di potatura
+380;fornitore_405;modena;emilia-romagna;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+381;fornitore_406;modena;emilia-romagna;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+382;fornitore_407;novara;piemonte;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+383;fornitore_408;la spezia;liguria;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+384;fornitore_409;vercelli;piemonte;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+385;fornitore_410;nuoro;sardegna;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+386;fornitore_411;aosta;valle d'aosta;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+387;fornitore_412;siracusa;sicilia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+388;fornitore_413;salerno;campania;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+389;fornitore_414;messina;sicilia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+390;fornitore_415;salerno;campania;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+391;fornitore_416;bergamo;lombardia;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+392;fornitore_417;verbania;piemonte;azienda di manutenzione del verde;lavori di manutenzione del verde
+393;fornitore_418;potenza;basilicata;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+394;fornitore_419;ragusa;sicilia;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+395;fornitore_420;bolzano;trentino-alto adige;azienda di manutenzione del verde;lavori di manutenzione del verde
+396;fornitore_421;genova;liguria;azienda di manutenzione del verde;lavori di manutenzione del verde
+397;fornitore_422;l'aquila;abruzzo;azienda di manutenzione del verde;lavori di manutenzione del verde
+398;fornitore_423;macerata;marche;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+399;fornitore_424;reggio calabria;calabria;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+400;fornitore_425;livorno;toscana;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+401;fornitore_426;salerno;campania;azienda di manutenzione del verde;lavori di manutenzione del verde
+402;fornitore_427;parma;emilia-romagna;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+403;fornitore_428;novara;piemonte;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+404;fornitore_429;modena;emilia-romagna;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+405;fornitore_430;pesaro;marche;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+406;fornitore_431;palermo;sicilia;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+407;fornitore_432;pavia;lombardia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+408;fornitore_433;brescia;lombardia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+409;fornitore_434;catanzaro;calabria;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+410;fornitore_435;ancona;marche;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+411;fornitore_437;massa;toscana;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+412;fornitore_438;bolzano;trentino-alto adige;potatore (lavoro in proprio);lavori di potatura
+413;fornitore_439;nuoro;sardegna;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+414;fornitore_440;bologna;emilia-romagna;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+415;fornitore_441;varese;lombardia;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+416;fornitore_442;terni;umbria;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+417;fornitore_443;forlì;emilia-romagna;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+418;fornitore_444;catania;sicilia;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+419;fornitore_445;massa;toscana;potatore (lavoro in proprio);lavori di potatura
+420;fornitore_446;sondrio;lombardia;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+421;fornitore_447;milano;lombardia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+422;fornitore_448;cosenza;calabria;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+423;fornitore_449;enna;sicilia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+424;fornitore_450;reggio emilia;emilia-romagna;azienda di manutenzione del verde;lavori di manutenzione del verde
+425;fornitore_451;nuoro;sardegna;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+426;fornitore_452;carbonia;sardegna;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+427;fornitore_453;milano;lombardia;potatore (lavoro in proprio);lavori di potatura
+428;fornitore_454;viterbo;lazio;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+429;fornitore_455;trieste;friuli-venezia giulia;potatore (lavoro in proprio);lavori di potatura
+430;fornitore_456;venezia;veneto;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+431;fornitore_457;siena;toscana;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+432;fornitore_459;verona;veneto;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+433;fornitore_460;salerno;campania;potatore (lavoro in proprio);lavori di potatura
+434;fornitore_461;ragusa;sicilia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+435;fornitore_462;catanzaro;calabria;potatore (lavoro in proprio);lavori di potatura
+436;fornitore_463;savona;liguria;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+437;fornitore_464;grosseto;toscana;azienda di manutenzione del verde;lavori di manutenzione del verde
+438;fornitore_465;piacenza;emilia-romagna;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+439;fornitore_466;forlì;emilia-romagna;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+440;fornitore_467;torino;piemonte;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+441;fornitore_468;caserta;campania;potatore (lavoro in proprio);lavori di potatura
+442;fornitore_469;sondrio;lombardia;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+443;fornitore_470;bergamo;lombardia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+444;fornitore_471;modena;emilia-romagna;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+445;fornitore_472;napoli;campania;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+446;fornitore_473;modena;emilia-romagna;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+447;fornitore_474;parma;emilia-romagna;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+448;fornitore_475;ascoli piceno;marche;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+449;fornitore_476;isernia;molise;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+450;fornitore_477;gorizia;friuli-venezia giulia;azienda di manutenzione del verde;lavori di manutenzione del verde
+451;fornitore_478;milano;lombardia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+452;fornitore_479;oristano;sardegna;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+453;fornitore_480;treviso;veneto;potatore (lavoro in proprio);lavori di potatura
+454;fornitore_481;la spezia;liguria;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+455;fornitore_482;trieste;friuli-venezia giulia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+456;fornitore_483;agrigento;sicilia;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino
+457;fornitore_484;pordenone;friuli-venezia giulia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+458;fornitore_485;biella;piemonte;giardiniere (lavoro in proprio);lavori di manutenzione ordinaria
+459;fornitore_486;nuoro;sardegna;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+460;fornitore_487;campobasso;molise;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+461;fornitore_488;reggio calabria;calabria;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+462;fornitore_489;reggio emilia;emilia-romagna;azienda per lo smaltimento del verde;smaltimento di rifiuti da lavori di giardinaggio
+463;fornitore_490;milano;lombardia;potatore (lavoro in proprio);lavori di potatura
+464;fornitore_491;trieste;friuli-venezia giulia;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+465;fornitore_492;fermo;marche;azienda per trattamenti fitosanitari e disinfestazioni;trattamenti per lotta a parassiti, insetti e piccoli animali
+466;fornitore_493;sondrio;lombardia;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+467;fornitore_494;trapani;sicilia;azienda di realizzazione giardini;realizzazione di giardini, sia dal lato strutturale che dal lato del verde
+468;fornitore_495;vicenza;veneto;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+469;fornitore_496;potenza;basilicata;vivaio;piante, alberi, vasi, prodotti per il giardinaggio
+470;fornitore_498;cuneo;piemonte;potatore (lavoro in proprio);lavori di potatura
+471;fornitore_499;lecce;puglia;azienda di installazione impianti;realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno
+472;fornitore_500;salerno;campania;negozio del fai da te;piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino

@@ -1,0 +1,288 @@
+Data controllo: 26-12-2026 18:59:42
+
+Tabella clienti:
+ Righe presenti nel file 1.clienti_corretto.csv: 472
+
+ Righe presenti nella tabella clienti del database: 472
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 18:59:42
+
+Tabella operatori:
+ Righe presenti nel file 2.operatori_corretto.csv: 294
+
+ Righe presenti nella tabella operatori del database: 294
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 18:59:42
+
+Tabella fornitori:
+ Righe presenti nel file 3.fornitori_corretto.csv: 472
+
+ Righe presenti nella tabella fornitori del database: 472
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 18:59:42
+
+Tabella servizi:
+ Righe presenti nel file 4.servizi_corretto.csv: 30
+
+ Righe presenti nella tabella servizi del database: 30
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 18:59:42
+
+Tabella date:
+ Righe presenti nel file 5.date_corretto.csv: 1096
+
+ Righe presenti nella tabella date del database: 1096
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 18:59:42
+
+Tabella richieste:
+ Righe presenti nel file 7.fatti_richieste_corretto.csv: 567
+
+ Righe presenti nella tabella richieste del database: 567
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 19:09:06
+
+Tabella clienti:
+ Righe presenti nel file 1.clienti_corretto.csv: 472
+
+ Righe presenti nella tabella clienti del database: 472
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 19:09:06
+
+Tabella operatori:
+ Righe presenti nel file 2.operatori_corretto.csv: 294
+
+ Righe presenti nella tabella operatori del database: 294
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 19:09:06
+
+Tabella fornitori:
+ Righe presenti nel file 3.fornitori_corretto.csv: 472
+
+ Righe presenti nella tabella fornitori del database: 472
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 19:09:06
+
+Tabella servizi:
+ Righe presenti nel file 4.servizi_corretto.csv: 30
+
+ Righe presenti nella tabella servizi del database: 30
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 19:09:06
+
+Tabella date:
+ Righe presenti nel file 5.date_corretto.csv: 1096
+
+ Righe presenti nella tabella date del database: 1096
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 19:09:06
+
+Tabella richieste:
+ Righe presenti nel file 7.fatti_richieste_corretto.csv: 567
+
+ Righe presenti nella tabella richieste del database: 567
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 19:37:43
+
+Tabella clienti:
+ Righe presenti nel file 1.1.clienti_corretto.csv: 472
+
+ Righe presenti nella tabella clienti del database: 472
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 19:37:43
+
+Tabella operatori:
+ Righe presenti nel file 2.1.operatori_corretto.csv: 294
+
+ Righe presenti nella tabella operatori del database: 294
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 19:37:43
+
+Tabella fornitori:
+ Righe presenti nel file 3.1.fornitori_corretto.csv: 472
+
+ Righe presenti nella tabella fornitori del database: 472
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 19:37:43
+
+Tabella servizi:
+ Righe presenti nel file 4.1.servizi_corretto.csv: 30
+
+ Righe presenti nella tabella servizi del database: 30
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 19:37:43
+
+Tabella date:
+ Righe presenti nel file 5.1.date_corretto.csv: 1096
+
+ Righe presenti nella tabella date del database: 1096
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 19:37:43
+
+Tabella richieste:
+ Righe presenti nel file 7.1.fatti_richieste_corretto.csv: 567
+
+ Righe presenti nella tabella richieste del database: 567
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 21:50:50
+
+Tabella clienti:
+ Righe presenti nel file 1.1.clienti_corretto.csv: 472
+
+ Righe presenti nella tabella clienti del database: 472
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 21:50:50
+
+Tabella operatori:
+ Righe presenti nel file 2.1.operatori_corretto.csv: 294
+
+ Righe presenti nella tabella operatori del database: 294
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 21:50:50
+
+Tabella fornitori:
+ Righe presenti nel file 3.1.fornitori_corretto.csv: 472
+
+ Righe presenti nella tabella fornitori del database: 472
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 21:50:50
+
+Tabella servizi:
+ Righe presenti nel file 4.1.servizi_corretto.csv: 30
+
+ Righe presenti nella tabella servizi del database: 30
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 21:50:50
+
+Tabella date:
+ Righe presenti nel file 5.1.date_corretto.csv: 1096
+
+ Righe presenti nella tabella date del database: 1096
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+
+Data controllo: 26-12-2026 21:50:50
+
+Tabella richieste:
+ Righe presenti nel file 7.1.fatti_richieste_corretto.csv: 567
+
+ Righe presenti nella tabella richieste del database: 567
+
+=====>  Dati caricati correttamente
+
+
+======================================================================
+

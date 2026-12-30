@@ -1,0 +1,1852 @@
+Data controllo: 26-12-2026 21:50:49
+
+File selezionato: 1.0.clienti_da_revisionare.csv
+Dimensione: (550, 4)
+
+Tipi di dato:
+nome_cliente       str
+città              str
+regione            str
+data_iscrizione    str
+dtype: object
+
+Valori nulli:
+
+ riga 13 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 17 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 56 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 95 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 135 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 156 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 164 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 169 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 179 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 189 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 222 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 231 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 232 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 255 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 265 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 299 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 309 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 337 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 349 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 359 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 360 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 387 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 388 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 396 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 398 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 401 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 410 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 411 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 476 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 500 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+ riga 545 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna data_iscrizione : valore null
+
+
+Righe duplicate:
+
+ riga 0 : Cliente_1; Pesaro; Marche; 2024-08-07;
+ riga 1 : Cliente_1; Pesaro; Marche; 2024-08-07;
+ riga 3 : Cliente_3; Bologna; Emilia-Romagna; 2025-08-12;
+ riga 4 : Cliente_3; Bologna; Emilia-Romagna; 2025-08-12;
+ riga 11 : Cliente_10; Udine; Friuli-Venezia Giulia; 2024-03-29;
+ riga 12 : Cliente_10; Udine; Friuli-Venezia Giulia; 2024-03-29;
+ riga 14 : Cliente_12; Avellino; Campania; 2024-08-08;
+ riga 15 : Cliente_12; Avellino; Campania; 2024-08-08;
+ riga 26 : Cliente_23; Teramo; Abruzzo; 2023-01-14;
+ riga 27 : Cliente_23; Teramo; Abruzzo; 2023-01-14;
+ riga 35 : Cliente_31; Pescara; Abruzzo; 2025-02-14;
+ riga 36 : Cliente_31; Pescara; Abruzzo; 2025-02-14;
+ riga 39 : Cliente_34; Rimini; Emilia-Romagna; 2024-05-03;
+ riga 40 : Cliente_34; Rimini; Emilia-Romagna; 2024-05-03;
+ riga 70 : Cliente_64; Brescia; Lombardia; 2024-12-22;
+ riga 71 : Cliente_64; Brescia; Lombardia; 2024-12-22;
+ riga 76 : Cliente_69; Lecce; Puglia; 2023-08-31;
+ riga 77 : Cliente_69; Lecce; Puglia; 2023-08-31;
+ riga 79 : Cliente_71; Lecco; Lombardia; 2024-09-22;
+ riga 80 : Cliente_71; Lecco; Lombardia; 2024-09-22;
+ riga 83 : Cliente_74; Arezzo; Toscana; 2025-02-14;
+ riga 84 : Cliente_74; Arezzo; Toscana; 2025-02-14;
+ riga 87 : Cliente_77; Novara; Piemonte; 2023-06-17;
+ riga 88 : Cliente_77; Novara; Piemonte; 2023-06-17;
+ riga 89 : Cliente_78; Reggio Calabria; Calabria; 2024-11-02;
+ riga 90 : Cliente_78; Reggio Calabria; Calabria; 2024-11-02;
+ riga 97 : Cliente_85; Foggia; Puglia; 2023-12-13;
+ riga 98 : Cliente_85; Foggia; Puglia; 2023-12-13;
+ riga 107 : Cliente_94; Pistoia; Toscana; 2025-06-15;
+ riga 108 : Cliente_94; Pistoia; Toscana; 2025-06-15;
+ riga 116 : Cliente_102; Lodi; Lombardia; 2024-06-07;
+ riga 117 : Cliente_102; Lodi; Lombardia; 2024-06-07;
+ riga 120 : Cliente_105; Asti; Piemonte; 2024-12-26;
+ riga 121 : Cliente_105; Asti; Piemonte; 2024-12-26;
+ riga 141 : Cliente_125; Brescia; Lombardia; 2025-04-04;
+ riga 142 : Cliente_125; Brescia; Lombardia; 2025-04-04;
+ riga 173 : Cliente_156; Palermo; Sicilia; 2023-08-02;
+ riga 174 : Cliente_156; Palermo; Sicilia; 2023-08-02;
+ riga 192 : Cliente_174; Lucca; Toscana; 2025-12-01;
+ riga 193 : Cliente_174; Lucca; Toscana; 2025-12-01;
+ riga 205 : Cliente_186; Palermo; Sicilia; 2024-03-07;
+ riga 206 : Cliente_186; Palermo; Sicilia; 2024-03-07;
+ riga 215 : Cliente_195; Lodi; Lombardia; 2024-04-28;
+ riga 216 : Cliente_195; Lodi; Lombardia; 2024-04-28;
+ riga 234 : Cliente_212; Avellino; Campania; 2025-12-20;
+ riga 235 : Cliente_212; Avellino; Campania; 2025-12-20;
+ riga 304 : Cliente_281; Ancona; Marche; 2024-12-15;
+ riga 305 : Cliente_281; Ancona; Marche; 2024-12-15;
+ riga 341 : Cliente_317; Modena; Emilia-Romagna; 2024-03-28;
+ riga 342 : Cliente_317; Modena; Emilia-Romagna; 2024-03-28;
+ riga 361 : Cliente_335; Trieste; Friuli-Venezia Giulia; 2025-02-01;
+ riga 362 : Cliente_335; Trieste; Friuli-Venezia Giulia; 2025-02-01;
+ riga 364 : Cliente_337; Belluno; Veneto; 2024-05-17;
+ riga 365 : Cliente_337; Belluno; Veneto; 2024-05-17;
+ riga 385 : Cliente_357; Prato; Toscana; 2023-10-25;
+ riga 386 : Cliente_357; Prato; Toscana; 2023-10-25;
+ riga 391 : Cliente_362; Cremona; Lombardia; 2025-05-14;
+ riga 392 : Cliente_362; Cremona; Lombardia; 2025-05-14;
+ riga 402 : Cliente_372; Pesaro; Marche; 2024-02-27;
+ riga 403 : Cliente_372; Pesaro; Marche; 2024-02-27;
+ riga 406 : Cliente_375; Pistoia; Toscana; 2024-08-15;
+ riga 407 : Cliente_375; Pistoia; Toscana; 2024-08-15;
+ riga 418 : Cliente_385; Reggio Emilia; Emilia-Romagna; 2023-07-28;
+ riga 419 : Cliente_385; Reggio Emilia; Emilia-Romagna; 2023-07-28;
+ riga 423 : Cliente_389; Cagliari; Sardegna; 2024-03-24;
+ riga 424 : Cliente_389; Cagliari; Sardegna; 2024-03-24;
+ riga 430 : Cliente_395; Vibo Valentia; Calabria; 2023-06-03;
+ riga 431 : Cliente_395; Vibo Valentia; Calabria; 2023-06-03;
+ riga 443 : Cliente_407; Ancona; Marche; 2024-05-18;
+ riga 444 : Cliente_407; Ancona; Marche; 2024-05-18;
+ riga 446 : Cliente_409; Trieste; Friuli-Venezia Giulia; 2023-01-13;
+ riga 447 : Cliente_409; Trieste; Friuli-Venezia Giulia; 2023-01-13;
+ riga 448 : Cliente_410; Catania; Sicilia; 2024-05-23;
+ riga 449 : Cliente_410; Catania; Sicilia; 2024-05-23;
+ riga 455 : Cliente_416; Bologna; Emilia-Romagna; 2024-10-19;
+ riga 456 : Cliente_416; Bologna; Emilia-Romagna; 2024-10-19;
+ riga 481 : Cliente_441; Pordenone; Friuli-Venezia Giulia; 2024-12-16;
+ riga 482 : Cliente_441; Pordenone; Friuli-Venezia Giulia; 2024-12-16;
+ riga 492 : Cliente_451; Caltanissetta; Sicilia; 2025-12-27;
+ riga 493 : Cliente_451; Caltanissetta; Sicilia; 2025-12-27;
+ riga 504 : Cliente_462; Mantova; Lombardia; 2024-04-09;
+ riga 505 : Cliente_462; Mantova; Lombardia; 2024-04-09;
+ riga 519 : Cliente_476; Verona; Veneto; 2025-11-27;
+ riga 520 : Cliente_476; Verona; Veneto; 2025-11-27;
+ riga 530 : Cliente_486; Trapani; Sicilia; 2023-07-09;
+ riga 531 : Cliente_486; Trapani; Sicilia; 2023-07-09;
+ riga 536 : Cliente_491; Prato; Toscana; 2024-08-12;
+ riga 537 : Cliente_491; Prato; Toscana; 2024-08-12;
+ riga 538 : Cliente_492; Belluno; Veneto; 2025-12-27;
+ riga 539 : Cliente_492; Belluno; Veneto; 2025-12-27;
+ riga 543 : Cliente_496; Chieti; Abruzzo; 2025-02-07;
+ riga 544 : Cliente_496; Chieti; Abruzzo; 2025-02-07;
+ riga 546 : Cliente_498; Ragusa; Sicilia; 2025-04-22;
+ riga 547 : Cliente_498; Ragusa; Sicilia; 2025-04-22;
+
+Date non valide:
+
+Nessuna data non valida trovata
+
+==================================================
+
+Data controllo: 26-12-2026 21:50:49
+
+File selezionato: 2.0.operatori_da_revisionare.csv
+Dimensione: (310, 2)
+
+Tipi di dato:
+nome_operatore    str
+mansione          str
+dtype: object
+
+Valori nulli:
+
+ riga 27 :
+ colonna mansione : valore null
+
+ riga 30 :
+ colonna mansione : valore null
+
+ riga 44 :
+ colonna mansione : valore null
+
+ riga 93 :
+ colonna mansione : valore null
+
+ riga 118 :
+ colonna mansione : valore null
+
+ riga 131 :
+ colonna mansione : valore null
+
+ riga 135 :
+ colonna mansione : valore null
+
+ riga 163 :
+ colonna mansione : valore null
+
+ riga 180 :
+ colonna mansione : valore null
+
+ riga 203 :
+ colonna mansione : valore null
+
+ riga 221 :
+ colonna mansione : valore null
+
+ riga 231 :
+ colonna mansione : valore null
+
+ riga 277 :
+ colonna mansione : valore null
+
+ riga 285 :
+ colonna mansione : valore null
+
+ riga 286 :
+ colonna mansione : valore null
+
+ riga 290 :
+ colonna mansione : valore null
+
+
+Righe duplicate:
+
+Nessuna riga duplicata trovata.
+
+Date non valide:
+
+Nessuna colonna con date trovata
+
+==================================================
+
+Data controllo: 26-12-2026 21:50:49
+
+File selezionato: 3.0.fornitori_da_revisionare.csv
+Dimensione: (550, 5)
+
+Tipi di dato:
+nome_fornitore    str
+città             str
+regione           str
+tipologia         str
+fornitura         str
+dtype: object
+
+Valori nulli:
+
+ riga 13 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 17 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 56 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 95 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 135 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 156 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 164 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 169 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 179 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 189 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 222 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 231 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 232 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 255 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 265 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 299 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 309 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 337 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 349 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 359 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 360 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 387 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 388 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 396 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 398 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 401 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 410 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 411 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 476 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 500 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+ riga 545 :
+ colonna città : valore null
+ colonna regione : valore null
+ colonna tipologia : valore null
+ colonna fornitura : valore null
+
+
+Righe duplicate:
+
+ riga 0 : Fornitore_1; Asti; Piemonte; potatore (lavoro in proprio); lavori di potatura;
+ riga 1 : Fornitore_1; Asti; Piemonte; potatore (lavoro in proprio); lavori di potatura;
+ riga 3 : Fornitore_3; Reggio Emilia; Emilia-Romagna; vivaio; piante, alberi, vasi, prodotti per il giardinaggio;
+ riga 4 : Fornitore_3; Reggio Emilia; Emilia-Romagna; vivaio; piante, alberi, vasi, prodotti per il giardinaggio;
+ riga 11 : Fornitore_10; L'Aquila; Abruzzo; potatore (lavoro in proprio); lavori di potatura;
+ riga 12 : Fornitore_10; L'Aquila; Abruzzo; potatore (lavoro in proprio); lavori di potatura;
+ riga 14 : Fornitore_12; Reggio Calabria; Calabria; azienda per trattamenti fitosanitari e disinfestazioni; trattamenti per lotta a parassiti, insetti e piccoli animali;
+ riga 15 : Fornitore_12; Reggio Calabria; Calabria; azienda per trattamenti fitosanitari e disinfestazioni; trattamenti per lotta a parassiti, insetti e piccoli animali;
+ riga 26 : Fornitore_23; Caserta; Campania; vivaio; piante, alberi, vasi, prodotti per il giardinaggio;
+ riga 27 : Fornitore_23; Caserta; Campania; vivaio; piante, alberi, vasi, prodotti per il giardinaggio;
+ riga 35 : Fornitore_31; Torino; Piemonte; azienda di manutenzione del verde; lavori di manutenzione del verde;
+ riga 36 : Fornitore_31; Torino; Piemonte; azienda di manutenzione del verde; lavori di manutenzione del verde;
+ riga 39 : Fornitore_34; Perugia; Umbria; azienda per lo smaltimento del verde; smaltimento di rifiuti da lavori di giardinaggio;
+ riga 40 : Fornitore_34; Perugia; Umbria; azienda per lo smaltimento del verde; smaltimento di rifiuti da lavori di giardinaggio;
+ riga 70 : Fornitore_64; Siracusa; Sicilia; azienda per lo smaltimento del verde; smaltimento di rifiuti da lavori di giardinaggio;
+ riga 71 : Fornitore_64; Siracusa; Sicilia; azienda per lo smaltimento del verde; smaltimento di rifiuti da lavori di giardinaggio;
+ riga 76 : Fornitore_69; Crotone; Calabria; azienda di realizzazione giardini; realizzazione di giardini, sia dal lato strutturale che dal lato del verde;
+ riga 77 : Fornitore_69; Crotone; Calabria; azienda di realizzazione giardini; realizzazione di giardini, sia dal lato strutturale che dal lato del verde;
+ riga 79 : Fornitore_71; Monza; Lombardia; azienda di installazione impianti; realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno;
+ riga 80 : Fornitore_71; Monza; Lombardia; azienda di installazione impianti; realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno;
+ riga 83 : Fornitore_74; Monza; Lombardia; azienda per lo smaltimento del verde; smaltimento di rifiuti da lavori di giardinaggio;
+ riga 84 : Fornitore_74; Monza; Lombardia; azienda per lo smaltimento del verde; smaltimento di rifiuti da lavori di giardinaggio;
+ riga 87 : Fornitore_77; Lecce; Puglia; negozio del fai da te; piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino;
+ riga 88 : Fornitore_77; Lecce; Puglia; negozio del fai da te; piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino;
+ riga 89 : Fornitore_78; Salerno; Campania; azienda di installazione impianti; realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno;
+ riga 90 : Fornitore_78; Salerno; Campania; azienda di installazione impianti; realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno;
+ riga 97 : Fornitore_85; Savona; Liguria; potatore (lavoro in proprio); lavori di potatura;
+ riga 98 : Fornitore_85; Savona; Liguria; potatore (lavoro in proprio); lavori di potatura;
+ riga 107 : Fornitore_94; Foggia; Puglia; negozio del fai da te; piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino;
+ riga 108 : Fornitore_94; Foggia; Puglia; negozio del fai da te; piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino;
+ riga 116 : Fornitore_102; Imperia; Liguria; azienda di manutenzione del verde; lavori di manutenzione del verde;
+ riga 117 : Fornitore_102; Imperia; Liguria; azienda di manutenzione del verde; lavori di manutenzione del verde;
+ riga 120 : Fornitore_105; Varese; Lombardia; azienda di manutenzione del verde; lavori di manutenzione del verde;
+ riga 121 : Fornitore_105; Varese; Lombardia; azienda di manutenzione del verde; lavori di manutenzione del verde;
+ riga 141 : Fornitore_125; Frosinone; Lazio; azienda per lo smaltimento del verde; smaltimento di rifiuti da lavori di giardinaggio;
+ riga 142 : Fornitore_125; Frosinone; Lazio; azienda per lo smaltimento del verde; smaltimento di rifiuti da lavori di giardinaggio;
+ riga 173 : Fornitore_156; Avellino; Campania; vivaio; piante, alberi, vasi, prodotti per il giardinaggio;
+ riga 174 : Fornitore_156; Avellino; Campania; vivaio; piante, alberi, vasi, prodotti per il giardinaggio;
+ riga 192 : Fornitore_174; Monza; Lombardia; potatore (lavoro in proprio); lavori di potatura;
+ riga 193 : Fornitore_174; Monza; Lombardia; potatore (lavoro in proprio); lavori di potatura;
+ riga 205 : Fornitore_186; Palermo; Sicilia; azienda per lo smaltimento del verde; smaltimento di rifiuti da lavori di giardinaggio;
+ riga 206 : Fornitore_186; Palermo; Sicilia; azienda per lo smaltimento del verde; smaltimento di rifiuti da lavori di giardinaggio;
+ riga 215 : Fornitore_195; Mantova; Lombardia; vivaio; piante, alberi, vasi, prodotti per il giardinaggio;
+ riga 216 : Fornitore_195; Mantova; Lombardia; vivaio; piante, alberi, vasi, prodotti per il giardinaggio;
+ riga 234 : Fornitore_212; Fermo; Marche; giardiniere (lavoro in proprio); lavori di manutenzione ordinaria;
+ riga 235 : Fornitore_212; Fermo; Marche; giardiniere (lavoro in proprio); lavori di manutenzione ordinaria;
+ riga 304 : Fornitore_281; Carbonia; Sardegna; giardiniere (lavoro in proprio); lavori di manutenzione ordinaria;
+ riga 305 : Fornitore_281; Carbonia; Sardegna; giardiniere (lavoro in proprio); lavori di manutenzione ordinaria;
+ riga 341 : Fornitore_317; Rieti; Lazio; negozio del fai da te; piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino;
+ riga 342 : Fornitore_317; Rieti; Lazio; negozio del fai da te; piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino;
+ riga 361 : Fornitore_335; Lecce; Puglia; giardiniere (lavoro in proprio); lavori di manutenzione ordinaria;
+ riga 362 : Fornitore_335; Lecce; Puglia; giardiniere (lavoro in proprio); lavori di manutenzione ordinaria;
+ riga 364 : Fornitore_337; Bari; Puglia; potatore (lavoro in proprio); lavori di potatura;
+ riga 365 : Fornitore_337; Bari; Puglia; potatore (lavoro in proprio); lavori di potatura;
+ riga 385 : Fornitore_357; Latina; Lazio; azienda di installazione impianti; realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno;
+ riga 386 : Fornitore_357; Latina; Lazio; azienda di installazione impianti; realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno;
+ riga 391 : Fornitore_362; Ferrara; Emilia-Romagna; azienda di manutenzione del verde; lavori di manutenzione del verde;
+ riga 392 : Fornitore_362; Ferrara; Emilia-Romagna; azienda di manutenzione del verde; lavori di manutenzione del verde;
+ riga 402 : Fornitore_372; Mantova; Lombardia; azienda di realizzazione giardini; realizzazione di giardini, sia dal lato strutturale che dal lato del verde;
+ riga 403 : Fornitore_372; Mantova; Lombardia; azienda di realizzazione giardini; realizzazione di giardini, sia dal lato strutturale che dal lato del verde;
+ riga 406 : Fornitore_375; Brescia; Lombardia; azienda di installazione impianti; realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno;
+ riga 407 : Fornitore_375; Brescia; Lombardia; azienda di installazione impianti; realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno;
+ riga 418 : Fornitore_385; Ragusa; Sicilia; azienda di manutenzione del verde; lavori di manutenzione del verde;
+ riga 419 : Fornitore_385; Ragusa; Sicilia; azienda di manutenzione del verde; lavori di manutenzione del verde;
+ riga 423 : Fornitore_389; Napoli; Campania; azienda di realizzazione giardini; realizzazione di giardini, sia dal lato strutturale che dal lato del verde;
+ riga 424 : Fornitore_389; Napoli; Campania; azienda di realizzazione giardini; realizzazione di giardini, sia dal lato strutturale che dal lato del verde;
+ riga 430 : Fornitore_395; Bologna; Emilia-Romagna; giardiniere (lavoro in proprio); lavori di manutenzione ordinaria;
+ riga 431 : Fornitore_395; Bologna; Emilia-Romagna; giardiniere (lavoro in proprio); lavori di manutenzione ordinaria;
+ riga 443 : Fornitore_407; Novara; Piemonte; azienda di realizzazione giardini; realizzazione di giardini, sia dal lato strutturale che dal lato del verde;
+ riga 444 : Fornitore_407; Novara; Piemonte; azienda di realizzazione giardini; realizzazione di giardini, sia dal lato strutturale che dal lato del verde;
+ riga 446 : Fornitore_409; Vercelli; Piemonte; azienda di realizzazione giardini; realizzazione di giardini, sia dal lato strutturale che dal lato del verde;
+ riga 447 : Fornitore_409; Vercelli; Piemonte; azienda di realizzazione giardini; realizzazione di giardini, sia dal lato strutturale che dal lato del verde;
+ riga 448 : Fornitore_410; Nuoro; Sardegna; vivaio; piante, alberi, vasi, prodotti per il giardinaggio;
+ riga 449 : Fornitore_410; Nuoro; Sardegna; vivaio; piante, alberi, vasi, prodotti per il giardinaggio;
+ riga 455 : Fornitore_416; Bergamo; Lombardia; giardiniere (lavoro in proprio); lavori di manutenzione ordinaria;
+ riga 456 : Fornitore_416; Bergamo; Lombardia; giardiniere (lavoro in proprio); lavori di manutenzione ordinaria;
+ riga 481 : Fornitore_441; Varese; Lombardia; azienda per trattamenti fitosanitari e disinfestazioni; trattamenti per lotta a parassiti, insetti e piccoli animali;
+ riga 482 : Fornitore_441; Varese; Lombardia; azienda per trattamenti fitosanitari e disinfestazioni; trattamenti per lotta a parassiti, insetti e piccoli animali;
+ riga 492 : Fornitore_451; Nuoro; Sardegna; negozio del fai da te; piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino;
+ riga 493 : Fornitore_451; Nuoro; Sardegna; negozio del fai da te; piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino;
+ riga 504 : Fornitore_462; Catanzaro; Calabria; potatore (lavoro in proprio); lavori di potatura;
+ riga 505 : Fornitore_462; Catanzaro; Calabria; potatore (lavoro in proprio); lavori di potatura;
+ riga 519 : Fornitore_476; Isernia; Molise; vivaio; piante, alberi, vasi, prodotti per il giardinaggio;
+ riga 520 : Fornitore_476; Isernia; Molise; vivaio; piante, alberi, vasi, prodotti per il giardinaggio;
+ riga 530 : Fornitore_486; Nuoro; Sardegna; azienda per trattamenti fitosanitari e disinfestazioni; trattamenti per lotta a parassiti, insetti e piccoli animali;
+ riga 531 : Fornitore_486; Nuoro; Sardegna; azienda per trattamenti fitosanitari e disinfestazioni; trattamenti per lotta a parassiti, insetti e piccoli animali;
+ riga 536 : Fornitore_491; Trieste; Friuli-Venezia Giulia; azienda per trattamenti fitosanitari e disinfestazioni; trattamenti per lotta a parassiti, insetti e piccoli animali;
+ riga 537 : Fornitore_491; Trieste; Friuli-Venezia Giulia; azienda per trattamenti fitosanitari e disinfestazioni; trattamenti per lotta a parassiti, insetti e piccoli animali;
+ riga 538 : Fornitore_492; Fermo; Marche; azienda per trattamenti fitosanitari e disinfestazioni; trattamenti per lotta a parassiti, insetti e piccoli animali;
+ riga 539 : Fornitore_492; Fermo; Marche; azienda per trattamenti fitosanitari e disinfestazioni; trattamenti per lotta a parassiti, insetti e piccoli animali;
+ riga 543 : Fornitore_496; Potenza; Basilicata; vivaio; piante, alberi, vasi, prodotti per il giardinaggio;
+ riga 544 : Fornitore_496; Potenza; Basilicata; vivaio; piante, alberi, vasi, prodotti per il giardinaggio;
+ riga 546 : Fornitore_498; Cuneo; Piemonte; potatore (lavoro in proprio); lavori di potatura;
+ riga 547 : Fornitore_498; Cuneo; Piemonte; potatore (lavoro in proprio); lavori di potatura;
+
+Date non valide:
+
+Nessuna colonna con date trovata
+
+==================================================
+
+Data controllo: 26-12-2026 21:50:49
+
+File selezionato: 4.0.servizi_da_revisionare.csv
+Dimensione: (35, 3)
+
+Tipi di dato:
+numero_servizio    str
+fornitura          str
+servizio           str
+dtype: object
+
+Valori nulli:
+
+ riga 7 :
+ colonna fornitura : valore null
+ colonna servizio : valore null
+
+ riga 27 :
+ colonna fornitura : valore null
+ colonna servizio : valore null
+
+
+Righe duplicate:
+
+ riga 15 : Servizio_16; realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno; realizzazione impianto di irrigazione;
+ riga 16 : Servizio_16; realizzazione e manutenzione di impianti di irrigazione e impianti elettrici da esterno; realizzazione impianto di irrigazione;
+ riga 25 : Servizio_25; piante, alberi, vasi, prodotti per il giardinaggio; vendita alberi;
+ riga 26 : Servizio_25; piante, alberi, vasi, prodotti per il giardinaggio; vendita alberi;
+ riga 31 : Servizio_30; piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino; vendita prodotti per il giardinaggio;
+ riga 32 : Servizio_30; piante, vasi, prodotti e attrezzi per il giardinaggio, arredo per il giardino; vendita prodotti per il giardinaggio;
+
+Date non valide:
+
+Nessuna colonna con date trovata
+
+==================================================
+
+Data controllo: 26-12-2026 21:50:50
+
+File selezionato: 5.0.date_da_revisionare.csv
+Dimensione: (1096, 4)
+
+Tipi di dato:
+ID_data      str
+giorno     int64
+mese       int64
+anno       int64
+dtype: object
+
+Valori nulli:
+
+Nessun valore nullo trovato.
+
+Righe duplicate:
+
+Nessuna riga duplicata trovata.
+
+Date non valide:
+
+Nessuna data non valida trovata
+
+==================================================
+
+Data controllo: 26-12-2026 21:50:50
+
+File selezionato: 6.0.richieste_da_revisionare.csv
+Dimensione: (660, 10)
+
+Tipi di dato:
+numero_richiesta                  str
+nome_cliente                      str
+nome_operatore                    str
+nome_fornitore                    str
+numero_servizio                   str
+data_inserimento_richiesta        str
+data_chiusura_richiesta           str
+stato                             str
+importo                       float64
+valutazione                       str
+dtype: object
+
+Valori nulli:
+
+ riga 20 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 46 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 65 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 67 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 77 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 79 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 80 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 95 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 108 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 115 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 122 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 123 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 124 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 129 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 138 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 139 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 143 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 149 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 150 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 153 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 154 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 179 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 190 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 195 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 221 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 222 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 229 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 232 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 240 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 241 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 243 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 244 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 245 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 248 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 260 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 275 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 276 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 285 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 288 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 289 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 290 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 296 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 299 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 307 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 311 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 315 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 323 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 330 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 345 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 349 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 355 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 360 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 372 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 382 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 388 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 390 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 394 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 398 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 400 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 401 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 402 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 410 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 411 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 420 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 426 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 428 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 464 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 472 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 476 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 489 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 491 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 492 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 493 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 494 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 512 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 520 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 523 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 524 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 529 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 532 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 539 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 548 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 555 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 561 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 563 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 564 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 567 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 568 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 570 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 577 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 581 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 583 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 594 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 604 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 605 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 612 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 629 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 631 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 636 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 639 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+ riga 644 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 645 :
+ colonna data_chiusura_richiesta : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : da completare
+
+ riga 648 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 649 :
+ colonna nome_cliente : valore null
+ colonna nome_operatore : valore null
+ colonna nome_fornitore : valore null
+ colonna numero_servizio : valore null
+ colonna data_inserimento_richiesta : valore null
+ colonna data_chiusura_richiesta : valore null
+ colonna stato : valore null
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : nan
+
+ riga 651 :
+ colonna importo : valore null
+ colonna valutazione : valore null
+
+ I valori nulli possono essere giustificati solo se la richiesta è 'annullata' o 'da completare'
+ Il valore dello stato della richiesta è : annullata
+
+
+Righe duplicate:
+
+ riga 2 : Richiesta_3; Cliente_260; Operatore_193; Fornitore_7; Servizio_9; 2025-09-29; 2025-10-03; completata; 68.88; 1 stella;
+ riga 3 : Richiesta_3; Cliente_260; Operatore_193; Fornitore_7; Servizio_9; 2025-09-29; 2025-10-03; completata; 68.88; 1 stella;
+ riga 11 : Richiesta_11; Cliente_231; Operatore_176; Fornitore_350; Servizio_21; 2025-09-25; 2025-09-29; completata; 207.8; 1 stella;
+ riga 12 : Richiesta_11; Cliente_231; Operatore_176; Fornitore_350; Servizio_21; 2025-09-25; 2025-09-29; completata; 207.8; 1 stella;
+ riga 26 : Richiesta_25; Cliente_198; Operatore_208; Fornitore_486; Servizio_21; 2025-09-28; 2025-10-02; completata; 213.85; 1 stella;
+ riga 27 : Richiesta_25; Cliente_198; Operatore_208; Fornitore_486; Servizio_21; 2025-09-28; 2025-10-02; completata; 213.85; 1 stella;
+ riga 32 : Richiesta_30; Cliente_306; Operatore_208; Fornitore_27; Servizio_3; 2025-08-26; 2025-08-31; completata; 238.35; 3 stelle;
+ riga 33 : Richiesta_30; Cliente_306; Operatore_208; Fornitore_27; Servizio_3; 2025-08-26; 2025-08-31; completata; 238.35; 3 stelle;
+ riga 34 : Richiesta_31; Cliente_422; Operatore_10; Fornitore_53; Servizio_30; 2025-08-27; 2025-08-31; completata; 244.48; 5 stelle;
+ riga 35 : Richiesta_31; Cliente_422; Operatore_10; Fornitore_53; Servizio_30; 2025-08-27; 2025-08-31; completata; 244.48; 5 stelle;
+ riga 60 : Richiesta_56; Cliente_110; Operatore_154; Fornitore_344; Servizio_30; 2024-03-20; 2024-03-24; completata; 218.59; 4 stelle;
+ riga 61 : Richiesta_56; Cliente_110; Operatore_154; Fornitore_344; Servizio_30; 2024-03-20; 2024-03-24; completata; 218.59; 4 stelle;
+ riga 69 : Richiesta_64; Cliente_341; Operatore_76; Fornitore_158; Servizio_13; 2025-06-03; 2025-06-08; completata; 140.05; 5 stelle;
+ riga 70 : Richiesta_64; Cliente_341; Operatore_76; Fornitore_158; Servizio_13; 2025-06-03; 2025-06-08; completata; 140.05; 5 stelle;
+ riga 85 : Richiesta_78; Cliente_33; Operatore_227; Fornitore_448; Servizio_17; 2025-05-12; 2025-05-17; completata; 338.21; 5 stelle;
+ riga 86 : Richiesta_78; Cliente_33; Operatore_227; Fornitore_448; Servizio_17; 2025-05-12; 2025-05-17; completata; 338.21; 5 stelle;
+ riga 87 : Richiesta_79; Cliente_381; Operatore_264; Fornitore_440; Servizio_27; 2023-11-21; 2023-11-25; completata; 167.97; 5 stelle;
+ riga 88 : Richiesta_79; Cliente_381; Operatore_264; Fornitore_440; Servizio_27; 2023-11-21; 2023-11-25; completata; 167.97; 5 stelle;
+ riga 92 : Richiesta_83; Cliente_317; Operatore_261; Fornitore_133; Servizio_25; 2025-05-13; 2025-05-17; completata; 400.1; 4 stelle;
+ riga 93 : Richiesta_83; Cliente_317; Operatore_261; Fornitore_133; Servizio_25; 2025-05-13; 2025-05-17; completata; 400.1; 4 stelle;
+ riga 97 : Richiesta_87; Cliente_123; Operatore_289; Fornitore_43; Servizio_25; 2025-03-01; 2025-03-05; completata; 260.91; 4 stelle;
+ riga 98 : Richiesta_87; Cliente_123; Operatore_289; Fornitore_43; Servizio_25; 2025-03-01; 2025-03-05; completata; 260.91; 4 stelle;
+ riga 113 : Richiesta_102; Cliente_223; Operatore_25; Fornitore_5; Servizio_4; 2025-11-10; 2025-11-14; completata; 78.47; 5 stelle;
+ riga 114 : Richiesta_102; Cliente_223; Operatore_25; Fornitore_5; Servizio_4; 2025-11-10; 2025-11-14; completata; 78.47; 5 stelle;
+ riga 117 : Richiesta_105; Cliente_328; Operatore_84; Fornitore_357; Servizio_18; 2023-09-27; 2023-10-01; completata; 141.32; 5 stelle;
+ riga 118 : Richiesta_105; Cliente_328; Operatore_84; Fornitore_357; Servizio_18; 2023-09-27; 2023-10-01; completata; 141.32; 5 stelle;
+ riga 125 : Richiesta_111; Cliente_473; Operatore_21; Fornitore_70; Servizio_13; 2025-12-13; 2025-12-17; completata; 39.98; 1 stella;
+ riga 126 : Richiesta_111; Cliente_473; Operatore_21; Fornitore_70; Servizio_13; 2025-12-13; 2025-12-17; completata; 39.98; 1 stella;
+ riga 134 : Richiesta_119; Cliente_195; Operatore_63; Fornitore_169; Servizio_31; 2025-04-09; 2025-04-13; completata; 60.03; 4 stelle;
+ riga 135 : Richiesta_119; Cliente_195; Operatore_63; Fornitore_169; Servizio_31; 2025-04-09; 2025-04-13; completata; 60.03; 4 stelle;
+ riga 156 : Richiesta_138; Cliente_116; Operatore_127; Fornitore_4; Servizio_30; 2025-10-05; 2025-10-09; completata; 76.67; 3 stelle;
+ riga 157 : Richiesta_138; Cliente_116; Operatore_127; Fornitore_4; Servizio_30; 2025-10-05; 2025-10-09; completata; 76.67; 3 stelle;
+ riga 183 : Richiesta_164; Cliente_57; Operatore_130; Fornitore_448; Servizio_17; 2023-09-05; 2023-09-11; completata; 658.91; 3 stelle;
+ riga 184 : Richiesta_164; Cliente_57; Operatore_130; Fornitore_448; Servizio_17; 2023-09-05; 2023-09-11; completata; 658.91; 3 stelle;
+ riga 186 : Richiesta_166; Cliente_266; Operatore_205; Fornitore_369; Servizio_23; 2025-05-11; 2025-05-15; completata; 36.26; 1 stella;
+ riga 187 : Richiesta_166; Cliente_266; Operatore_205; Fornitore_369; Servizio_23; 2025-05-11; 2025-05-15; completata; 36.26; 1 stella;
+ riga 203 : Richiesta_182; Cliente_370; Operatore_12; Fornitore_244; Servizio_25; 2025-09-22; 2025-09-26; completata; 249.34; 4 stelle;
+ riga 204 : Richiesta_182; Cliente_370; Operatore_12; Fornitore_244; Servizio_25; 2025-09-22; 2025-09-26; completata; 249.34; 4 stelle;
+ riga 205 : Richiesta_183; Cliente_183; Operatore_159; Fornitore_78; Servizio_17; 2025-05-26; 2025-06-02; completata; 998.51; 4 stelle;
+ riga 206 : Richiesta_183; Cliente_183; Operatore_159; Fornitore_78; Servizio_17; 2025-05-26; 2025-06-02; completata; 998.51; 4 stelle;
+ riga 208 : Richiesta_185; Cliente_246; Operatore_308; Fornitore_496; Servizio_25; 2024-07-27; 2024-07-31; completata; 369.16; 3 stelle;
+ riga 209 : Richiesta_185; Cliente_246; Operatore_308; Fornitore_496; Servizio_25; 2024-07-27; 2024-07-31; completata; 369.16; 3 stelle;
+ riga 217 : Richiesta_193; Cliente_251; Operatore_32; Fornitore_121; Servizio_22; 2024-04-24; 2024-04-28; completata; 371.92; 3 stelle;
+ riga 218 : Richiesta_193; Cliente_251; Operatore_32; Fornitore_121; Servizio_22; 2024-04-24; 2024-04-28; completata; 371.92; 3 stelle;
+ riga 236 : Richiesta_210; Cliente_183; Operatore_188; Fornitore_426; Servizio_11; 2025-12-18; 2025-12-23; completata; 184.61; 4 stelle;
+ riga 237 : Richiesta_210; Cliente_183; Operatore_188; Fornitore_426; Servizio_11; 2025-12-18; 2025-12-23; completata; 184.61; 4 stelle;
+ riga 263 : Richiesta_235; Cliente_124; Operatore_304; Fornitore_7; Servizio_9; 2024-04-09; 2024-04-13; completata; 48.21; 4 stelle;
+ riga 264 : Richiesta_235; Cliente_124; Operatore_304; Fornitore_7; Servizio_9; 2024-04-09; 2024-04-13; completata; 48.21; 4 stelle;
+ riga 279 : Richiesta_249; Cliente_58; Operatore_190; Fornitore_121; Servizio_21; 2024-06-29; 2024-07-03; completata; 74.3; 2 stelle;
+ riga 280 : Richiesta_249; Cliente_58; Operatore_190; Fornitore_121; Servizio_21; 2024-06-29; 2024-07-03; completata; 74.3; 2 stelle;
+ riga 308 : Richiesta_276; Cliente_277; Operatore_112; Fornitore_143; Servizio_20; 2025-11-23; 2025-11-27; completata; 52.9; 4 stelle;
+ riga 309 : Richiesta_276; Cliente_277; Operatore_112; Fornitore_143; Servizio_20; 2025-11-23; 2025-11-27; completata; 52.9; 4 stelle;
+ riga 318 : Richiesta_285; Cliente_267; Operatore_187; Fornitore_166; Servizio_5; 2025-11-03; 2025-11-08; completata; 191.05; 3 stelle;
+ riga 319 : Richiesta_285; Cliente_267; Operatore_187; Fornitore_166; Servizio_5; 2025-11-03; 2025-11-08; completata; 191.05; 3 stelle;
+ riga 384 : Richiesta_350; Cliente_34; Operatore_153; Fornitore_255; Servizio_21; 2025-05-24; 2025-05-28; completata; 215.84; 3 stelle;
+ riga 385 : Richiesta_350; Cliente_34; Operatore_153; Fornitore_255; Servizio_21; 2025-05-24; 2025-05-28; completata; 215.84; 3 stelle;
+ riga 392 : Richiesta_357; Cliente_216; Operatore_274; Fornitore_315; Servizio_24; 2025-12-06; 2025-12-10; completata; 28.22; 4 stelle;
+ riga 393 : Richiesta_357; Cliente_216; Operatore_274; Fornitore_315; Servizio_24; 2025-12-06; 2025-12-10; completata; 28.22; 4 stelle;
+ riga 406 : Richiesta_369; Cliente_342; Operatore_64; Fornitore_337; Servizio_7; 2025-09-25; 2025-09-30; completata; 1505.5; 1 stella;
+ riga 407 : Richiesta_369; Cliente_342; Operatore_64; Fornitore_337; Servizio_7; 2025-09-25; 2025-09-30; completata; 1505.5; 1 stella;
+ riga 408 : Richiesta_370; Cliente_31; Operatore_77; Fornitore_180; Servizio_31; 2025-09-02; 2025-09-06; completata; 73.38; 4 stelle;
+ riga 409 : Richiesta_370; Cliente_31; Operatore_77; Fornitore_180; Servizio_31; 2025-09-02; 2025-09-06; completata; 73.38; 4 stelle;
+ riga 459 : Richiesta_420; Cliente_183; Operatore_282; Fornitore_300; Servizio_24; 2024-05-25; 2024-05-29; completata; 33.26; 4 stelle;
+ riga 460 : Richiesta_420; Cliente_183; Operatore_282; Fornitore_300; Servizio_24; 2024-05-25; 2024-05-29; completata; 33.26; 4 stelle;
+ riga 478 : Richiesta_438; Cliente_64; Operatore_263; Fornitore_375; Servizio_19; 2025-06-22; 2025-06-26; completata; 75.57; 5 stelle;
+ riga 479 : Richiesta_438; Cliente_64; Operatore_263; Fornitore_375; Servizio_19; 2025-06-22; 2025-06-26; completata; 75.57; 5 stelle;
+ riga 483 : Richiesta_442; Cliente_113; Operatore_203; Fornitore_149; Servizio_30; 2025-10-05; 2025-10-09; completata; 248.3; 5 stelle;
+ riga 484 : Richiesta_442; Cliente_113; Operatore_203; Fornitore_149; Servizio_30; 2025-10-05; 2025-10-09; completata; 248.3; 5 stelle;
+ riga 496 : Richiesta_454; Cliente_194; Operatore_40; Fornitore_77; Servizio_30; 2025-05-19; 2025-05-23; completata; 143.04; 4 stelle;
+ riga 497 : Richiesta_454; Cliente_194; Operatore_40; Fornitore_77; Servizio_30; 2025-05-19; 2025-05-23; completata; 143.04; 4 stelle;
+ riga 513 : Richiesta_470; Cliente_93; Operatore_78; Fornitore_424; Servizio_16; 2024-03-12; 2024-03-17; completata; 383.55; 3 stelle;
+ riga 514 : Richiesta_470; Cliente_93; Operatore_78; Fornitore_424; Servizio_16; 2024-03-12; 2024-03-17; completata; 383.55; 3 stelle;
+ riga 518 : Richiesta_474; Cliente_82; Operatore_154; Fornitore_387; Servizio_32; 2025-05-08; 2025-05-12; completata; 497.41; 4 stelle;
+ riga 519 : Richiesta_474; Cliente_82; Operatore_154; Fornitore_387; Servizio_32; 2025-05-08; 2025-05-12; completata; 497.41; 4 stelle;
+ riga 536 : Richiesta_491; Cliente_482; Operatore_242; Fornitore_392; Servizio_21; 2025-02-13; 2025-02-17; completata; 67.82; 5 stelle;
+ riga 537 : Richiesta_491; Cliente_482; Operatore_242; Fornitore_392; Servizio_21; 2025-02-13; 2025-02-17; completata; 67.82; 5 stelle;
+ riga 553 : Richiesta_507; Cliente_101; Operatore_166; Fornitore_212; Servizio_4; 2025-03-17; 2025-03-21; completata; 46.32; 1 stella;
+ riga 554 : Richiesta_507; Cliente_101; Operatore_166; Fornitore_212; Servizio_4; 2025-03-17; 2025-03-21; completata; 46.32; 1 stella;
+ riga 584 : Richiesta_536; Cliente_95; Operatore_113; Fornitore_260; Servizio_5; 2025-06-12; 2025-06-17; completata; 97.5; 5 stelle;
+ riga 585 : Richiesta_536; Cliente_95; Operatore_113; Fornitore_260; Servizio_5; 2025-06-12; 2025-06-17; completata; 97.5; 5 stelle;
+ riga 589 : Richiesta_540; Cliente_394; Operatore_160; Fornitore_258; Servizio_12; 2025-06-26; 2025-06-30; completata; 20.92; 4 stelle;
+ riga 590 : Richiesta_540; Cliente_394; Operatore_160; Fornitore_258; Servizio_12; 2025-06-26; 2025-06-30; completata; 20.92; 4 stelle;
+ riga 606 : Richiesta_556; Cliente_198; Operatore_138; Fornitore_451; Servizio_32; 2025-04-05; 2025-04-09; completata; 493.93; 5 stelle;
+ riga 607 : Richiesta_556; Cliente_198; Operatore_138; Fornitore_451; Servizio_32; 2025-04-05; 2025-04-09; completata; 493.93; 5 stelle;
+ riga 608 : Richiesta_557; Cliente_427; Operatore_140; Fornitore_467; Servizio_16; 2024-04-30; 2024-05-06; completata; 376.06; 5 stelle;
+ riga 609 : Richiesta_557; Cliente_427; Operatore_140; Fornitore_467; Servizio_16; 2024-04-30; 2024-05-06; completata; 376.06; 5 stelle;
+ riga 618 : Richiesta_566; Cliente_78; Operatore_191; Fornitore_424; Servizio_16; 2025-05-16; 2025-05-25; completata; 1169.06; 5 stelle;
+ riga 619 : Richiesta_566; Cliente_78; Operatore_191; Fornitore_424; Servizio_16; 2025-05-16; 2025-05-25; completata; 1169.06; 5 stelle;
+ riga 624 : Richiesta_571; Cliente_278; Operatore_152; Fornitore_169; Servizio_30; 2025-12-06; 2025-12-10; completata; 85.13; 2 stelle;
+ riga 625 : Richiesta_571; Cliente_278; Operatore_152; Fornitore_169; Servizio_30; 2025-12-06; 2025-12-10; completata; 85.13; 2 stelle;
+ riga 642 : Richiesta_588; Cliente_162; Operatore_130; Fornitore_78; Servizio_16; 2025-03-28; 2025-04-03; completata; 381.44; 3 stelle;
+ riga 643 : Richiesta_588; Cliente_162; Operatore_130; Fornitore_78; Servizio_16; 2025-03-28; 2025-04-03; completata; 381.44; 3 stelle;
+ riga 653 : Richiesta_596; Cliente_101; Operatore_41; Fornitore_177; Servizio_17; 2025-08-16; 2025-08-21; completata; 326.17; 1 stella;
+ riga 654 : Richiesta_596; Cliente_101; Operatore_41; Fornitore_177; Servizio_17; 2025-08-16; 2025-08-21; completata; 326.17; 1 stella;
+ riga 655 : Richiesta_597; Cliente_384; Operatore_80; Fornitore_486; Servizio_20; 2025-05-26; 2025-05-30; completata; 95.73; 1 stella;
+ riga 656 : Richiesta_597; Cliente_384; Operatore_80; Fornitore_486; Servizio_20; 2025-05-26; 2025-05-30; completata; 95.73; 1 stella;
+
+Date non valide:
+
+Nessuna data non valida trovata
+
+==================================================
+

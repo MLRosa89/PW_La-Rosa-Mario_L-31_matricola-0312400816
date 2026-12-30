@@ -1,0 +1,661 @@
+numero_richiesta;nome_cliente;nome_operatore;nome_fornitore;numero_servizio;data_inserimento_richiesta;data_chiusura_richiesta;stato;importo;valutazione
+Richiesta_1;Cliente_475;Operatore_229;Fornitore_70;Servizio_9;2025-07-20;2025-07-24;completata;73.4;4 stelle
+Richiesta_2;Cliente_258;Operatore_234;Fornitore_257;Servizio_6;2025-10-30;2025-11-03;completata;135.04;4 stelle
+Richiesta_3;Cliente_260;Operatore_193;Fornitore_7;Servizio_9;2025-09-29;2025-10-03;completata;68.88;1 stella
+Richiesta_3;Cliente_260;Operatore_193;Fornitore_7;Servizio_9;2025-09-29;2025-10-03;completata;68.88;1 stella
+Richiesta_4;Cliente_80;Operatore_40;Fornitore_13;Servizio_10;2025-09-09;2025-09-13;completata;110.86;4 stelle
+Richiesta_5;Cliente_241;Operatore_105;Fornitore_94;Servizio_28;2024-12-29;2025-01-02;completata;28.04;4 stelle
+Richiesta_6;Cliente_401;Operatore_202;Fornitore_241;Servizio_24;2025-06-21;2025-06-25;completata;43.89;4 stelle
+Richiesta_7;Cliente_23;Operatore_35;Fornitore_82;Servizio_22;2025-09-30;2025-10-04;completata;392.1;4 stelle
+Richiesta_8;Cliente_383;Operatore_172;Fornitore_212;Servizio_2;2025-10-13;2025-10-17;completata;96.78;1 stella
+Richiesta_9;Cliente_5;Operatore_170;Fornitore_466;Servizio_17;2025-12-11;2025-12-18;completata;1009.29;5 stelle
+Richiesta_10;Cliente_362;Operatore_62;Fornitore_84;Servizio_9;2025-05-21;2025-05-25;completata;66.63;4 stelle
+Richiesta_11;Cliente_231;Operatore_176;Fornitore_350;Servizio_21;2025-09-25;2025-09-29;completata;207.8;1 stella
+Richiesta_11;Cliente_231;Operatore_176;Fornitore_350;Servizio_21;2025-09-25;2025-09-29;completata;207.8;1 stella
+Richiesta_12;Cliente_105;Operatore_193;Fornitore_206;Servizio_6;2025-09-02;2025-09-06;completata;93.97;1 stella
+Richiesta_13;Cliente_473;Operatore_33;Fornitore_76;Servizio_1;2025-12-15;2025-12-19;completata;39.23;4 stelle
+Richiesta_14;Cliente_372;Operatore_89;Fornitore_430;Servizio_27;2025-07-26;2025-07-30;completata;123.51;3 stelle
+Richiesta_15;Cliente_262;Operatore_32;Fornitore_225;Servizio_25;2024-04-30;2024-05-04;completata;389.36;4 stelle
+Richiesta_16;Cliente_350;Operatore_293;Fornitore_202;Servizio_20;2025-09-03;2025-09-07;completata;108.99;5 stelle
+Richiesta_17;Cliente_459;Operatore_100;Fornitore_56;Servizio_7;2024-05-26;2024-05-30;completata;485.7;5 stelle
+Richiesta_18;Cliente_52;Operatore_102;Fornitore_34;Servizio_23;2025-04-23;2025-04-27;completata;35.2;5 stelle
+Richiesta_19;Cliente_383;Operatore_193;Fornitore_124;Servizio_11;2025-10-18;2025-10-23;annullata;;
+Richiesta_20;Cliente_350;Operatore_185;Fornitore_282;Servizio_30;2025-11-02;2025-11-06;completata;150.46;1 stella
+Richiesta_21;Cliente_195;Operatore_189;Fornitore_296;Servizio_25;2025-05-19;2025-05-23;completata;118.2;4 stelle
+Richiesta_22;Cliente_65;Operatore_169;Fornitore_344;Servizio_28;2024-04-13;2024-04-17;completata;84.58;1 stella
+Richiesta_23;Cliente_94;Operatore_208;Fornitore_383;Servizio_25;2025-11-14;2025-11-18;completata;137.01;4 stelle
+Richiesta_24;Cliente_440;Operatore_111;Fornitore_299;Servizio_21;2025-04-12;2025-04-16;completata;186.84;2 stelle
+Richiesta_25;Cliente_198;Operatore_208;Fornitore_486;Servizio_21;2025-09-28;2025-10-02;completata;213.85;1 stella
+Richiesta_25;Cliente_198;Operatore_208;Fornitore_486;Servizio_21;2025-09-28;2025-10-02;completata;213.85;1 stella
+Richiesta_26;Cliente_163;Operatore_276;Fornitore_7;Servizio_10;2025-12-22;2025-12-26;completata;62.34;1 stella
+Richiesta_27;Cliente_107;Operatore_182;Fornitore_170;Servizio_30;2025-04-04;2025-04-08;completata;225.35;3 stelle
+Richiesta_28;Cliente_9;Operatore_57;Fornitore_349;Servizio_30;2024-09-14;2024-09-18;completata;153.03;4 stelle
+Richiesta_29;Cliente_423;Operatore_230;Fornitore_114;Servizio_23;2025-12-21;2025-12-25;completata;96.96;2 stelle
+Richiesta_30;Cliente_306;Operatore_208;Fornitore_27;Servizio_3;2025-08-26;2025-08-31;completata;238.35;3 stelle
+Richiesta_30;Cliente_306;Operatore_208;Fornitore_27;Servizio_3;2025-08-26;2025-08-31;completata;238.35;3 stelle
+Richiesta_31;Cliente_422;Operatore_10;Fornitore_53;Servizio_30;2025-08-27;2025-08-31;completata;244.48;5 stelle
+Richiesta_31;Cliente_422;Operatore_10;Fornitore_53;Servizio_30;2025-08-27;2025-08-31;completata;244.48;5 stelle
+Richiesta_32;Cliente_397;Operatore_107;Fornitore_111;Servizio_30;2025-09-12;2025-09-16;completata;81.11;3 stelle
+Richiesta_33;Cliente_426;Operatore_200;Fornitore_260;Servizio_5;2025-01-14;2025-01-19;completata;112.97;4 stelle
+Richiesta_34;Cliente_404;Operatore_283;Fornitore_76;Servizio_4;2025-09-24;2025-09-28;completata;23.81;5 stelle
+Richiesta_35;Cliente_125;Operatore_293;Fornitore_375;Servizio_19;2025-05-15;2025-05-19;completata;113.43;5 stelle
+Richiesta_36;Cliente_19;Operatore_10;Fornitore_450;Servizio_11;2025-04-24;2025-04-28;completata;151.75;4 stelle
+Richiesta_37;Cliente_382;Operatore_282;Fornitore_431;Servizio_3;2024-10-04;2024-10-08;completata;67.92;4 stelle
+Richiesta_38;Cliente_131;Operatore_121;Fornitore_462;Servizio_6;2025-11-19;2025-11-23;completata;272.32;4 stelle
+Richiesta_39;Cliente_149;Operatore_91;Fornitore_426;Servizio_12;2025-12-24;2025-12-28;completata;59.72;5 stelle
+Richiesta_40;Cliente_195;Operatore_271;Fornitore_397;Servizio_25;2025-04-28;2025-05-02;completata;135.45;4 stelle
+Richiesta_41;Cliente_206;Operatore_7;Fornitore_2;Servizio_25;2025-12-21;2025-12-25;completata;399.6;4 stelle
+Richiesta_42;Cliente_348;Operatore_103;Fornitore_383;Servizio_27;2024-12-24;2024-12-28;annullata;;
+Richiesta_43;Cliente_196;Operatore_261;Fornitore_376;Servizio_13;2025-12-17;2025-12-22;completata;159.11;1 stella
+Richiesta_44;Cliente_353;Operatore_216;Fornitore_319;Servizio_4;2025-06-27;2025-07-01;completata;20.03;3 stelle
+Richiesta_45;Cliente_413;Operatore_190;Fornitore_468;Servizio_7;2025-03-13;2025-03-17;completata;975.45;3 stelle
+Richiesta_46;Cliente_409;Operatore_216;Fornitore_192;Servizio_18;2025-05-02;2025-05-06;completata;115.72;4 stelle
+Richiesta_47;Cliente_107;Operatore_302;Fornitore_170;Servizio_30;2025-12-27;2025-12-31;completata;69.96;3 stelle
+Richiesta_48;Cliente_335;Operatore_288;Fornitore_491;Servizio_21;2025-09-03;2025-09-07;completata;68.2;4 stelle
+Richiesta_49;Cliente_410;Operatore_276;Fornitore_444;Servizio_28;2025-04-16;2025-04-20;completata;39.61;4 stelle
+Richiesta_50;Cliente_474;Operatore_260;Fornitore_467;Servizio_17;2023-07-16;2023-07-23;completata;972.34;4 stelle
+Richiesta_51;Cliente_46;Operatore_14;Fornitore_314;Servizio_23;2023-07-25;2023-07-30;completata;119.07;4 stelle
+Richiesta_52;Cliente_112;Operatore_11;Fornitore_348;Servizio_23;2025-06-25;2025-06-30;completata;122.19;5 stelle
+Richiesta_53;Cliente_477;Operatore_20;Fornitore_431;Servizio_3;2024-01-23;2024-01-27;completata;74.67;5 stelle
+Richiesta_54;Cliente_320;Operatore_242;Fornitore_169;Servizio_31;2025-07-02;2025-07-06;completata;145.28;4 stelle
+Richiesta_55;Cliente_321;Operatore_88;Fornitore_338;Servizio_30;2025-02-13;2025-02-17;completata;146.16;4 stelle
+Richiesta_56;Cliente_110;Operatore_154;Fornitore_344;Servizio_30;2024-03-20;2024-03-24;completata;218.59;4 stelle
+Richiesta_56;Cliente_110;Operatore_154;Fornitore_344;Servizio_30;2024-03-20;2024-03-24;completata;218.59;4 stelle
+Richiesta_57;Cliente_100;Operatore_151;Fornitore_434;Servizio_24;2024-09-21;2024-09-25;completata;46.0;1 stella
+Richiesta_58;Cliente_408;Operatore_150;Fornitore_5;Servizio_5;2025-06-13;2025-06-17;completata;62.6;5 stelle
+Richiesta_59;Cliente_427;Operatore_148;Fornitore_42;Servizio_23;2024-06-14;2024-06-18;completata;80.83;4 stelle
+Richiesta_60;Cliente_288;Operatore_151;Fornitore_249;Servizio_32;2025-12-17;2025-12-21;annullata;;
+Richiesta_61;Cliente_157;Operatore_290;Fornitore_261;Servizio_23;2025-12-18;2025-12-22;completata;83.98;4 stelle
+Richiesta_62;Cliente_90;Operatore_215;Fornitore_344;Servizio_29;2024-06-04;2024-06-08;annullata;;
+Richiesta_63;Cliente_306;Operatore_289;Fornitore_272;Servizio_17;2025-03-15;2025-03-21;completata;639.71;3 stelle
+Richiesta_64;Cliente_341;Operatore_76;Fornitore_158;Servizio_13;2025-06-03;2025-06-08;completata;140.05;5 stelle
+Richiesta_64;Cliente_341;Operatore_76;Fornitore_158;Servizio_13;2025-06-03;2025-06-08;completata;140.05;5 stelle
+Richiesta_65;Cliente_35;Operatore_3;Fornitore_413;Servizio_20;2025-12-24;2025-12-28;completata;48.8;5 stelle
+Richiesta_66;Cliente_45;Operatore_292;Fornitore_442;Servizio_29;2024-10-10;2024-10-14;completata;29.99;4 stelle
+Richiesta_67;Cliente_4;Operatore_126;Fornitore_385;Servizio_9;2024-09-24;2024-09-28;completata;39.11;5 stelle
+Richiesta_68;Cliente_291;Operatore_89;Fornitore_349;Servizio_32;2025-05-18;2025-05-22;completata;314.95;3 stelle
+Richiesta_69;Cliente_185;Operatore_306;Fornitore_441;Servizio_22;2025-08-09;2025-08-13;completata;247.51;1 stella
+Richiesta_70;Cliente_93;Operatore_190;Fornitore_424;Servizio_17;2024-05-05;2024-05-10;completata;333.16;3 stelle
+Richiesta_71;Cliente_279;Operatore_205;Fornitore_267;Servizio_18;2025-09-18;2025-09-22;annullata;;
+Richiesta_72;Cliente_1;Operatore_284;Fornitore_287;Servizio_3;2024-10-04;2024-10-08;completata;79.64;1 stella
+Richiesta_73;Cliente_228;Operatore_300;Fornitore_434;Servizio_25;2025-05-16;2025-05-20;annullata;;
+Richiesta_73;Cliente_228;Operatore_300;Fornitore_434;Servizio_25;2025-05-16;2025-05-20;annullata;;
+Richiesta_74;Cliente_90;Operatore_98;Fornitore_391;Servizio_6;2023-09-06;2023-09-10;completata;194.35;2 stelle
+Richiesta_75;Cliente_204;Operatore_269;Fornitore_149;Servizio_32;2025-08-26;2025-08-30;completata;179.33;3 stelle
+Richiesta_76;Cliente_186;Operatore_30;Fornitore_431;Servizio_4;2025-03-06;2025-03-10;completata;11.16;4 stelle
+Richiesta_77;Cliente_135;Operatore_16;Fornitore_338;Servizio_31;2025-05-31;2025-06-04;completata;224.4;3 stelle
+Richiesta_78;Cliente_33;Operatore_227;Fornitore_448;Servizio_17;2025-05-12;2025-05-17;completata;338.21;5 stelle
+Richiesta_78;Cliente_33;Operatore_227;Fornitore_448;Servizio_17;2025-05-12;2025-05-17;completata;338.21;5 stelle
+Richiesta_79;Cliente_381;Operatore_264;Fornitore_440;Servizio_27;2023-11-21;2023-11-25;completata;167.97;5 stelle
+Richiesta_79;Cliente_381;Operatore_264;Fornitore_440;Servizio_27;2023-11-21;2023-11-25;completata;167.97;5 stelle
+Richiesta_80;Cliente_439;Operatore_133;Fornitore_81;Servizio_9;2024-06-23;2024-06-27;completata;38.83;4 stelle
+Richiesta_81;Cliente_62;Operatore_273;Fornitore_46;Servizio_21;2025-09-14;2025-09-18;completata;134.34;5 stelle
+Richiesta_82;Cliente_117;Operatore_246;Fornitore_401;Servizio_23;2025-09-12;2025-09-17;completata;129.29;2 stelle
+Richiesta_83;Cliente_317;Operatore_261;Fornitore_133;Servizio_25;2025-05-13;2025-05-17;completata;400.1;4 stelle
+Richiesta_83;Cliente_317;Operatore_261;Fornitore_133;Servizio_25;2025-05-13;2025-05-17;completata;400.1;4 stelle
+Richiesta_84;Cliente_35;Operatore_188;Fornitore_460;Servizio_6;2025-12-06;2025-12-10;completata;204.49;3 stelle
+Richiesta_85;;;;;;;;;
+Richiesta_86;Cliente_469;Operatore_75;Fornitore_414;Servizio_24;2024-07-25;2024-07-29;completata;33.68;2 stelle
+Richiesta_87;Cliente_123;Operatore_289;Fornitore_43;Servizio_25;2025-03-01;2025-03-05;completata;260.91;4 stelle
+Richiesta_87;Cliente_123;Operatore_289;Fornitore_43;Servizio_25;2025-03-01;2025-03-05;completata;260.91;4 stelle
+Richiesta_88;Cliente_419;Operatore_182;Fornitore_430;Servizio_25;2024-03-10;2024-03-14;completata;130.51;5 stelle
+Richiesta_89;Cliente_292;Operatore_116;Fornitore_174;Servizio_7;2023-08-14;2023-08-18;completata;488.66;5 stelle
+Richiesta_90;Cliente_49;Operatore_15;Fornitore_124;Servizio_11;2025-10-14;2025-10-19;completata;156.09;4 stelle
+Richiesta_91;Cliente_13;Operatore_112;Fornitore_452;Servizio_4;2025-09-04;2025-09-08;completata;86.55;2 stelle
+Richiesta_92;Cliente_415;Operatore_273;Fornitore_319;Servizio_1;2025-05-10;2025-05-14;completata;63.1;4 stelle
+Richiesta_93;Cliente_362;Operatore_33;Fornitore_387;Servizio_28;2025-09-16;2025-09-20;completata;67.42;1 stella
+Richiesta_94;Cliente_164;Operatore_110;Fornitore_226;Servizio_24;2023-12-08;2023-12-12;completata;93.37;4 stelle
+Richiesta_95;Cliente_225;Operatore_293;Fornitore_491;Servizio_22;2023-10-24;2023-10-29;completata;399.42;5 stelle
+Richiesta_96;Cliente_477;Operatore_138;Fornitore_262;Servizio_28;2025-05-26;2025-05-30;completata;39.96;1 stella
+Richiesta_97;Cliente_293;Operatore_29;Fornitore_495;Servizio_16;2025-04-08;2025-04-16;annullata;;
+Richiesta_98;Cliente_481;Operatore_245;Fornitore_71;Servizio_16;2025-06-24;2025-06-29;completata;395.47;1 stella
+Richiesta_99;Cliente_405;Operatore_171;Fornitore_254;Servizio_9;2023-10-16;2023-10-20;completata;21.28;1 stella
+Richiesta_100;Cliente_386;Operatore_156;Fornitore_38;Servizio_25;2025-10-05;2025-10-09;completata;257.27;3 stelle
+Richiesta_101;Cliente_116;Operatore_112;Fornitore_4;Servizio_28;2025-07-03;2025-07-07;completata;13.6;4 stelle
+Richiesta_102;Cliente_223;Operatore_25;Fornitore_5;Servizio_4;2025-11-10;2025-11-14;completata;78.47;5 stelle
+Richiesta_102;Cliente_223;Operatore_25;Fornitore_5;Servizio_4;2025-11-10;2025-11-14;completata;78.47;5 stelle
+Richiesta_103;;;;;;;;;
+Richiesta_104;Cliente_270;Operatore_82;Fornitore_3;Servizio_27;2024-10-23;2024-10-27;completata;50.33;2 stelle
+Richiesta_105;Cliente_328;Operatore_84;Fornitore_357;Servizio_18;2023-09-27;2023-10-01;completata;141.32;5 stelle
+Richiesta_105;Cliente_328;Operatore_84;Fornitore_357;Servizio_18;2023-09-27;2023-10-01;completata;141.32;5 stelle
+Richiesta_106;Cliente_113;Operatore_150;Fornitore_75;Servizio_5;2025-12-01;2025-12-05;completata;65.43;4 stelle
+Richiesta_107;Cliente_243;Operatore_178;Fornitore_422;Servizio_9;2025-12-03;2025-12-07;completata;70.87;3 stelle
+Richiesta_108;Cliente_291;Operatore_58;Fornitore_349;Servizio_30;2025-12-17;2025-12-21;completata;165.67;5 stelle
+Richiesta_109;;;;;;;;;
+Richiesta_110;Cliente_375;Operatore_275;Fornitore_344;Servizio_31;2025-08-23;2025-08-27;annullata;;
+Richiesta_110;Cliente_375;Operatore_275;Fornitore_344;Servizio_31;2025-08-23;2025-08-27;annullata;;
+Richiesta_111;Cliente_473;Operatore_21;Fornitore_70;Servizio_13;2025-12-13;2025-12-17;completata;39.98;1 stella
+Richiesta_111;Cliente_473;Operatore_21;Fornitore_70;Servizio_13;2025-12-13;2025-12-17;completata;39.98;1 stella
+Richiesta_112;Cliente_77;Operatore_52;Fornitore_208;Servizio_17;2025-09-28;2025-10-05;completata;1001.39;1 stella
+Richiesta_113;Cliente_45;Operatore_50;Fornitore_115;Servizio_1;2025-06-22;2025-06-26;completata;23.41;2 stelle
+Richiesta_114;Cliente_170;Operatore_167;Fornitore_130;Servizio_17;2025-08-29;2025-09-04;annullata;;
+Richiesta_115;Cliente_356;Operatore_116;Fornitore_58;Servizio_1;2025-10-02;2025-10-06;completata;67.6;3 stelle
+Richiesta_116;Cliente_245;Operatore_255;Fornitore_385;Servizio_10;2024-05-20;2024-05-24;completata;43.25;4 stelle
+Richiesta_117;Cliente_203;Operatore_2;Fornitore_477;Servizio_11;2023-10-18;2023-10-22;completata;146.7;5 stelle
+Richiesta_118;Cliente_346;Operatore_228;Fornitore_449;Servizio_25;2025-12-20;2025-12-24;completata;393.59;3 stelle
+Richiesta_119;Cliente_195;Operatore_63;Fornitore_169;Servizio_31;2025-04-09;2025-04-13;completata;60.03;4 stelle
+Richiesta_119;Cliente_195;Operatore_63;Fornitore_169;Servizio_31;2025-04-09;2025-04-13;completata;60.03;4 stelle
+Richiesta_120;Cliente_406;Operatore_57;Fornitore_491;Servizio_20;2023-10-01;2023-10-05;completata;141.02;2 stelle
+Richiesta_121;Cliente_426;Operatore_274;Fornitore_387;Servizio_28;2025-10-12;2025-10-16;completata;22.89;5 stelle
+Richiesta_122;;;;;;;;;
+Richiesta_123;Cliente_61;Operatore_73;Fornitore_263;Servizio_22;2025-08-26;2025-08-30;annullata;;
+Richiesta_124;Cliente_24;Operatore_139;Fornitore_229;Servizio_13;2025-08-24;2025-08-29;completata;147.5;5 stelle
+Richiesta_125;Cliente_105;Operatore_172;Fornitore_351;Servizio_18;2025-11-28;2025-12-02;completata;63.98;1 stella
+Richiesta_126;Cliente_422;Operatore_56;Fornitore_53;Servizio_29;2025-12-09;2025-12-13;completata;66.09;4 stelle
+Richiesta_127;Cliente_369;Operatore_259;Fornitore_373;Servizio_30;2025-12-31;;da completare;;
+Richiesta_128;Cliente_209;Operatore_288;Fornitore_321;Servizio_7;2025-09-05;2025-09-09;completata;1002.04;3 stelle
+Richiesta_129;Cliente_274;Operatore_179;Fornitore_388;Servizio_16;2024-07-27;2024-08-06;completata;1158.14;1 stella
+Richiesta_130;Cliente_114;Operatore_61;Fornitore_208;Servizio_16;2025-03-26;2025-04-05;completata;1163.82;4 stelle
+Richiesta_131;Cliente_118;Operatore_236;Fornitore_310;Servizio_10;2024-04-02;2024-04-06;completata;106.35;2 stelle
+Richiesta_132;Cliente_407;Operatore_155;Fornitore_435;Servizio_22;2025-10-27;2025-10-31;completata;127.61;4 stelle
+Richiesta_133;Cliente_424;Operatore_253;Fornitore_94;Servizio_30;2025-06-25;2025-06-29;annullata;;
+Richiesta_133;Cliente_424;Operatore_253;Fornitore_94;Servizio_30;2025-06-25;2025-06-29;annullata;;
+Richiesta_134;Cliente_362;Operatore_29;Fornitore_387;Servizio_29;2025-10-12;2025-10-16;completata;24.8;4 stelle
+Richiesta_135;Cliente_469;Operatore_7;Fornitore_414;Servizio_25;2025-10-24;2025-10-28;completata;396.75;3 stelle
+Richiesta_136;;;;;;;;;
+Richiesta_136;;;;;;;;;
+Richiesta_137;Cliente_46;Operatore_239;Fornitore_157;Servizio_27;2025-08-20;2025-08-24;completata;106.8;4 stelle
+Richiesta_138;Cliente_116;Operatore_127;Fornitore_4;Servizio_30;2025-10-05;2025-10-09;completata;76.67;3 stelle
+Richiesta_138;Cliente_116;Operatore_127;Fornitore_4;Servizio_30;2025-10-05;2025-10-09;completata;76.67;3 stelle
+Richiesta_139;Cliente_120;Operatore_250;Fornitore_428;Servizio_23;2023-11-23;2023-11-27;completata;58.47;3 stelle
+Richiesta_140;Cliente_287;Operatore_280;Fornitore_282;Servizio_28;2025-12-09;2025-12-13;completata;42.17;5 stelle
+Richiesta_141;Cliente_402;Operatore_71;Fornitore_355;Servizio_20;2025-01-26;2025-01-30;completata;47.79;4 stelle
+Richiesta_142;Cliente_1;Operatore_1;Fornitore_430;Servizio_27;2025-09-30;2025-10-04;completata;155.3;3 stelle
+Richiesta_143;Cliente_461;Operatore_146;Fornitore_491;Servizio_20;2025-10-05;2025-10-09;completata;53.24;4 stelle
+Richiesta_144;Cliente_262;Operatore_62;Fornitore_148;Servizio_31;2025-04-08;2025-04-12;completata;121.04;2 stelle
+Richiesta_145;Cliente_252;Operatore_189;Fornitore_455;Servizio_7;2025-09-23;2025-09-28;completata;977.88;5 stelle
+Richiesta_146;Cliente_335;Operatore_146;Fornitore_192;Servizio_19;2025-05-11;2025-05-15;completata;90.88;2 stelle
+Richiesta_147;Cliente_317;Operatore_137;Fornitore_473;Servizio_2;2024-05-05;2024-05-09;completata;87.12;3 stelle
+Richiesta_148;Cliente_189;Operatore_120;Fornitore_88;Servizio_16;2025-02-19;2025-02-28;completata;1156.52;2 stelle
+Richiesta_149;Cliente_246;Operatore_66;Fornitore_418;Servizio_5;2025-07-09;2025-07-14;completata;135.64;4 stelle
+Richiesta_150;Cliente_203;Operatore_107;Fornitore_305;Servizio_6;2024-03-26;2024-03-30;completata;183.74;2 stelle
+Richiesta_151;Cliente_193;Operatore_280;Fornitore_495;Servizio_17;2025-11-21;2025-11-26;completata;333.72;4 stelle
+Richiesta_152;Cliente_155;Operatore_217;Fornitore_476;Servizio_25;2024-10-26;2024-10-30;completata;136.98;4 stelle
+Richiesta_153;Cliente_315;Operatore_150;Fornitore_194;Servizio_3;2025-12-22;2025-12-26;completata;172.39;3 stelle
+Richiesta_154;Cliente_408;Operatore_193;Fornitore_144;Servizio_9;2025-05-05;2025-05-09;completata;57.03;3 stelle
+Richiesta_155;Cliente_120;Operatore_146;Fornitore_26;Servizio_18;2023-11-20;2023-11-24;completata;73.97;5 stelle
+Richiesta_156;Cliente_13;Operatore_21;Fornitore_404;Servizio_7;2025-04-25;2025-04-29;completata;503.54;2 stelle
+Richiesta_157;Cliente_154;Operatore_40;Fornitore_133;Servizio_24;2024-04-21;2024-04-25;completata;60.41;3 stelle
+Richiesta_158;Cliente_433;Operatore_11;Fornitore_367;Servizio_18;2025-12-21;2025-12-25;completata;139.93;4 stelle
+Richiesta_159;Cliente_197;Operatore_195;Fornitore_390;Servizio_25;2024-09-07;2024-09-11;completata;251.99;5 stelle
+Richiesta_160;Cliente_495;Operatore_59;Fornitore_205;Servizio_28;2025-12-30;;da completare;;
+Richiesta_161;Cliente_249;Operatore_211;Fornitore_229;Servizio_9;2025-12-27;2025-12-31;completata;50.97;4 stelle
+Richiesta_162;Cliente_240;Operatore_299;Fornitore_188;Servizio_30;2025-12-24;2025-12-28;completata;191.8;3 stelle
+Richiesta_163;Cliente_487;Operatore_128;Fornitore_430;Servizio_25;2024-03-07;2024-03-11;completata;272.69;4 stelle
+Richiesta_164;Cliente_57;Operatore_130;Fornitore_448;Servizio_17;2023-09-05;2023-09-11;completata;658.91;3 stelle
+Richiesta_164;Cliente_57;Operatore_130;Fornitore_448;Servizio_17;2023-09-05;2023-09-11;completata;658.91;3 stelle
+Richiesta_165;Cliente_24;Operatore_248;Fornitore_229;Servizio_11;2025-05-18;2025-05-23;completata;226.7;3 stelle
+Richiesta_166;Cliente_266;Operatore_205;Fornitore_369;Servizio_23;2025-05-11;2025-05-15;completata;36.26;1 stella
+Richiesta_166;Cliente_266;Operatore_205;Fornitore_369;Servizio_23;2025-05-11;2025-05-15;completata;36.26;1 stella
+Richiesta_167;Cliente_3;Operatore_288;Fornitore_395;Servizio_1;2025-11-05;2025-11-09;completata;76.99;3 stelle
+Richiesta_168;Cliente_112;Operatore_249;Fornitore_71;Servizio_18;2025-02-21;2025-02-25;completata;85.75;4 stelle
+Richiesta_169;Cliente_249;Operatore_284;Fornitore_151;Servizio_9;2025-12-29;;da completare;;
+Richiesta_170;Cliente_108;Operatore_145;Fornitore_70;Servizio_9;2025-11-25;2025-11-29;completata;37.23;2 stelle
+Richiesta_171;Cliente_350;Operatore_259;Fornitore_2;Servizio_24;2025-08-29;2025-09-02;completata;23.29;3 stelle
+Richiesta_172;Cliente_235;Operatore_33;Fornitore_329;Servizio_6;2024-03-20;2024-03-24;completata;179.5;4 stelle
+Richiesta_173;Cliente_7;Operatore_239;Fornitore_262;Servizio_31;2024-07-23;2024-07-27;completata;128.77;2 stelle
+Richiesta_174;;;;;;;;;
+Richiesta_175;Cliente_376;Operatore_269;Fornitore_254;Servizio_10;2025-04-18;2025-04-22;completata;124.07;3 stelle
+Richiesta_176;Cliente_189;Operatore_135;Fornitore_135;Servizio_22;2025-06-23;2025-06-27;completata;259.16;5 stelle
+Richiesta_177;Cliente_113;Operatore_200;Fornitore_384;Servizio_16;2024-11-26;2024-12-02;completata;370.0;4 stelle
+Richiesta_178;Cliente_3;Operatore_134;Fornitore_395;Servizio_4;2025-11-11;2025-11-15;completata;10.02;1 stella
+Richiesta_179;Cliente_40;Operatore_241;Fornitore_414;Servizio_24;2025-01-25;2025-01-29;completata;26.71;1 stella
+Richiesta_180;Cliente_236;Operatore_133;Fornitore_109;Servizio_10;2025-11-29;2025-12-03;completata;32.64;1 stella
+Richiesta_181;Cliente_122;Operatore_186;Fornitore_485;Servizio_5;2025-09-15;2025-09-20;completata;109.58;2 stelle
+Richiesta_182;Cliente_370;Operatore_12;Fornitore_244;Servizio_25;2025-09-22;2025-09-26;completata;249.34;4 stelle
+Richiesta_182;Cliente_370;Operatore_12;Fornitore_244;Servizio_25;2025-09-22;2025-09-26;completata;249.34;4 stelle
+Richiesta_183;Cliente_183;Operatore_159;Fornitore_78;Servizio_17;2025-05-26;2025-06-02;completata;998.51;4 stelle
+Richiesta_183;Cliente_183;Operatore_159;Fornitore_78;Servizio_17;2025-05-26;2025-06-02;completata;998.51;4 stelle
+Richiesta_184;Cliente_15;Operatore_70;Fornitore_199;Servizio_12;2025-12-23;2025-12-27;completata;62.16;4 stelle
+Richiesta_185;Cliente_246;Operatore_308;Fornitore_496;Servizio_25;2024-07-27;2024-07-31;completata;369.16;3 stelle
+Richiesta_185;Cliente_246;Operatore_308;Fornitore_496;Servizio_25;2024-07-27;2024-07-31;completata;369.16;3 stelle
+Richiesta_186;Cliente_390;Operatore_129;Fornitore_94;Servizio_28;2025-08-12;2025-08-16;completata;68.15;5 stelle
+Richiesta_187;Cliente_419;Operatore_285;Fornitore_430;Servizio_25;2024-10-27;2024-10-31;completata;407.39;5 stelle
+Richiesta_188;Cliente_174;Operatore_199;Fornitore_170;Servizio_31;2025-12-17;2025-12-21;completata;81.97;2 stelle
+Richiesta_189;Cliente_204;Operatore_165;Fornitore_75;Servizio_4;2025-09-10;2025-09-14;completata;50.98;4 stelle
+Richiesta_190;Cliente_414;Operatore_59;Fornitore_250;Servizio_31;2024-06-10;2024-06-14;completata;69.01;2 stelle
+Richiesta_191;Cliente_220;Operatore_267;Fornitore_117;Servizio_7;2025-06-14;2025-06-18;completata;996.33;4 stelle
+Richiesta_192;Cliente_429;Operatore_253;Fornitore_403;Servizio_30;2025-05-09;2025-05-13;completata;171.98;3 stelle
+Richiesta_193;Cliente_251;Operatore_32;Fornitore_121;Servizio_22;2024-04-24;2024-04-28;completata;371.92;3 stelle
+Richiesta_193;Cliente_251;Operatore_32;Fornitore_121;Servizio_22;2024-04-24;2024-04-28;completata;371.92;3 stelle
+Richiesta_194;Cliente_96;Operatore_27;Fornitore_416;Servizio_4;2025-11-09;2025-11-13;completata;60.82;2 stelle
+Richiesta_195;Cliente_185;Operatore_55;Fornitore_105;Servizio_11;2025-04-26;2025-05-01;completata;227.68;4 stelle
+Richiesta_196;Cliente_261;Operatore_130;Fornitore_462;Servizio_6;2025-12-31;;da completare;;
+Richiesta_196;Cliente_261;Operatore_130;Fornitore_462;Servizio_6;2025-12-31;;da completare;;
+Richiesta_197;Cliente_9;Operatore_155;Fornitore_349;Servizio_32;2025-05-21;2025-05-25;completata;171.75;4 stelle
+Richiesta_198;Cliente_488;Operatore_194;Fornitore_329;Servizio_7;2025-12-01;2025-12-06;completata;1469.03;4 stelle
+Richiesta_199;Cliente_129;Operatore_75;Fornitore_319;Servizio_3;2025-09-02;2025-09-07;completata;188.71;5 stelle
+Richiesta_200;Cliente_43;Operatore_209;Fornitore_40;Servizio_20;2025-10-07;2025-10-11;completata;30.11;3 stelle
+Richiesta_201;Cliente_483;Operatore_195;Fornitore_268;Servizio_18;2025-10-18;2025-10-22;completata;142.49;4 stelle
+Richiesta_202;Cliente_220;Operatore_262;Fornitore_184;Servizio_30;2025-07-30;2025-08-03;completata;79.87;1 stella
+Richiesta_203;;;;;;;;;
+Richiesta_204;Cliente_409;Operatore_215;Fornitore_192;Servizio_16;2023-05-26;2023-06-03;completata;761.0;5 stelle
+Richiesta_205;Cliente_176;Operatore_214;Fornitore_467;Servizio_17;2025-05-26;2025-06-01;completata;662.12;2 stelle
+Richiesta_206;;;;;;;;;
+Richiesta_207;Cliente_204;Operatore_50;Fornitore_352;Servizio_18;2025-06-10;2025-06-14;completata;150.37;4 stelle
+Richiesta_208;Cliente_39;Operatore_153;Fornitore_362;Servizio_11;2025-08-15;2025-08-19;completata;138.98;2 stelle
+Richiesta_209;Cliente_1;Operatore_223;Fornitore_430;Servizio_27;2025-07-11;2025-07-15;completata;66.44;5 stelle
+Richiesta_210;Cliente_183;Operatore_188;Fornitore_426;Servizio_11;2025-12-18;2025-12-23;completata;184.61;4 stelle
+Richiesta_210;Cliente_183;Operatore_188;Fornitore_426;Servizio_11;2025-12-18;2025-12-23;completata;184.61;4 stelle
+Richiesta_211;Cliente_250;Operatore_294;Fornitore_262;Servizio_30;2025-05-31;2025-06-04;completata;221.67;2 stelle
+Richiesta_212;Cliente_435;Operatore_252;Fornitore_94;Servizio_29;2023-09-30;2023-10-04;completata;35.23;3 stelle
+Richiesta_213;;;;;;;;;
+Richiesta_213;;;;;;;;;
+Richiesta_214;Cliente_321;Operatore_182;Fornitore_339;Servizio_16;2025-10-13;2025-10-22;completata;1133.65;3 stelle
+Richiesta_215;;;;;;;;;
+Richiesta_216;Cliente_454;Operatore_268;Fornitore_484;Servizio_24;2023-12-11;2023-12-15;annullata;;
+Richiesta_217;;;;;;;;;
+Richiesta_218;Cliente_397;Operatore_247;Fornitore_156;Servizio_24;2025-09-24;2025-09-28;completata;39.35;4 stelle
+Richiesta_219;Cliente_414;Operatore_70;Fornitore_31;Servizio_11;2024-12-06;2024-12-10;completata;197.42;5 stelle
+Richiesta_220;;;;;;;;;
+Richiesta_221;Cliente_399;Operatore_57;Fornitore_477;Servizio_9;2025-12-21;2025-12-25;completata;86.94;4 stelle
+Richiesta_222;Cliente_487;Operatore_208;Fornitore_287;Servizio_2;2025-04-04;2025-04-08;completata;78.04;4 stelle
+Richiesta_223;Cliente_338;Operatore_239;Fornitore_289;Servizio_22;2024-10-17;2024-10-22;completata;356.47;5 stelle
+Richiesta_224;Cliente_145;Operatore_128;Fornitore_286;Servizio_31;2025-09-06;2025-09-10;completata;165.17;4 stelle
+Richiesta_225;Cliente_396;Operatore_54;Fornitore_385;Servizio_13;2024-05-23;2024-05-28;completata;108.35;3 stelle
+Richiesta_226;Cliente_7;Operatore_80;Fornitore_186;Servizio_23;2025-06-29;2025-07-03;completata;43.16;1 stella
+Richiesta_227;Cliente_418;Operatore_284;Fornitore_437;Servizio_30;2024-09-14;2024-09-18;completata;163.44;2 stelle
+Richiesta_228;Cliente_209;Operatore_76;Fornitore_476;Servizio_25;2024-09-29;2024-10-03;completata;272.03;5 stelle
+Richiesta_229;Cliente_86;Operatore_49;Fornitore_76;Servizio_2;2025-06-29;2025-07-03;completata;135.14;3 stelle
+Richiesta_230;Cliente_44;Operatore_171;Fornitore_117;Servizio_7;2025-06-30;2025-07-04;completata;505.2;4 stelle
+Richiesta_231;Cliente_107;Operatore_149;Fornitore_25;Servizio_3;2025-04-11;2025-04-15;completata;77.19;5 stelle
+Richiesta_232;;;;;;;;;
+Richiesta_233;Cliente_382;Operatore_142;Fornitore_431;Servizio_1;2024-05-09;2024-05-13;completata;41.52;1 stella
+Richiesta_234;Cliente_411;Operatore_53;Fornitore_432;Servizio_25;2025-05-05;2025-05-09;completata;128.27;3 stelle
+Richiesta_235;Cliente_124;Operatore_304;Fornitore_7;Servizio_9;2024-04-09;2024-04-13;completata;48.21;4 stelle
+Richiesta_235;Cliente_124;Operatore_304;Fornitore_7;Servizio_9;2024-04-09;2024-04-13;completata;48.21;4 stelle
+Richiesta_236;Cliente_442;Operatore_234;Fornitore_91;Servizio_3;2025-07-13;2025-07-17;completata;230.05;4 stelle
+Richiesta_237;Cliente_253;Operatore_21;Fornitore_27;Servizio_1;2025-04-22;2025-04-26;completata;106.81;5 stelle
+Richiesta_238;Cliente_296;Operatore_102;Fornitore_37;Servizio_4;2025-09-04;2025-09-08;completata;55.81;5 stelle
+Richiesta_239;Cliente_281;Operatore_2;Fornitore_352;Servizio_16;2025-03-13;2025-03-23;completata;1147.65;4 stelle
+Richiesta_240;Cliente_288;Operatore_130;Fornitore_249;Servizio_30;2025-12-19;2025-12-23;completata;73.64;5 stelle
+Richiesta_241;Cliente_18;Operatore_288;Fornitore_148;Servizio_30;2025-06-20;2025-06-24;completata;162.31;5 stelle
+Richiesta_242;Cliente_407;Operatore_66;Fornitore_149;Servizio_29;2025-03-19;2025-03-23;completata;20.8;2 stelle
+Richiesta_243;Cliente_176;Operatore_276;Fornitore_31;Servizio_13;2025-09-19;2025-09-24;completata;140.34;2 stelle
+Richiesta_244;Cliente_380;Operatore_3;Fornitore_280;Servizio_23;2024-08-19;2024-08-23;completata;78.58;5 stelle
+Richiesta_245;Cliente_22;Operatore_202;Fornitore_385;Servizio_12;2024-05-06;2024-05-10;completata;37.01;5 stelle
+Richiesta_246;Cliente_64;Operatore_195;Fornitore_375;Servizio_16;2025-06-28;2025-07-05;annullata;;
+Richiesta_246;Cliente_64;Operatore_195;Fornitore_375;Servizio_16;2025-06-28;2025-07-05;annullata;;
+Richiesta_247;Cliente_462;Operatore_261;Fornitore_185;Servizio_22;2025-10-14;2025-10-18;completata;362.73;3 stelle
+Richiesta_248;Cliente_101;Operatore_190;Fornitore_212;Servizio_3;2025-07-10;2025-07-15;completata;247.8;5 stelle
+Richiesta_249;Cliente_58;Operatore_190;Fornitore_121;Servizio_21;2024-06-29;2024-07-03;completata;74.3;2 stelle
+Richiesta_249;Cliente_58;Operatore_190;Fornitore_121;Servizio_21;2024-06-29;2024-07-03;completata;74.3;2 stelle
+Richiesta_250;Cliente_241;Operatore_210;Fornitore_200;Servizio_11;2023-09-22;2023-09-26;completata;159.55;5 stelle
+Richiesta_251;Cliente_217;Operatore_55;Fornitore_500;Servizio_30;2025-07-10;2025-07-14;completata;147.73;5 stelle
+Richiesta_252;Cliente_407;Operatore_128;Fornitore_352;Servizio_16;2024-05-26;2024-05-31;completata;378.32;2 stelle
+Richiesta_253;Cliente_361;Operatore_16;Fornitore_169;Servizio_30;2025-06-09;2025-06-13;completata;69.05;5 stelle
+Richiesta_254;Cliente_6;Operatore_63;Fornitore_343;Servizio_3;2025-12-18;2025-12-22;annullata;;
+Richiesta_255;Cliente_118;Operatore_145;Fornitore_416;Servizio_4;2025-02-22;2025-02-26;completata;54.42;5 stelle
+Richiesta_256;Cliente_343;Operatore_208;Fornitore_357;Servizio_16;2025-07-18;2025-07-28;completata;1131.14;4 stelle
+Richiesta_257;;;;;;;;;
+Richiesta_258;;;;;;;;;
+Richiesta_258;;;;;;;;;
+Richiesta_259;Cliente_490;Operatore_292;Fornitore_410;Servizio_24;2025-12-01;2025-12-05;completata;18.59;3 stelle
+Richiesta_260;Cliente_304;Operatore_135;Fornitore_299;Servizio_21;2025-09-25;2025-09-29;completata;80.04;5 stelle
+Richiesta_261;Cliente_468;Operatore_30;Fornitore_483;Servizio_32;2025-08-12;2025-08-16;completata;334.09;5 stelle
+Richiesta_262;Cliente_250;Operatore_74;Fornitore_262;Servizio_31;2024-06-30;2024-07-04;completata;68.24;3 stelle
+Richiesta_263;Cliente_280;Operatore_61;Fornitore_377;Servizio_25;2024-04-28;2024-05-02;completata;407.06;3 stelle
+Richiesta_264;;;;;;;;;
+Richiesta_265;Cliente_465;Operatore_11;Fornitore_404;Servizio_7;2025-02-17;2025-02-21;completata;490.01;3 stelle
+Richiesta_266;Cliente_409;Operatore_62;Fornitore_41;Servizio_16;2025-05-04;2025-05-12;completata;783.48;5 stelle
+Richiesta_267;;;;;;;;;
+Richiesta_268;Cliente_435;Operatore_201;Fornitore_200;Servizio_9;2023-06-13;2023-06-17;completata;118.77;3 stelle
+Richiesta_269;Cliente_12;Operatore_110;Fornitore_136;Servizio_16;2025-09-03;2025-09-13;completata;1155.5;4 stelle
+Richiesta_270;Cliente_175;Operatore_29;Fornitore_414;Servizio_27;2025-12-20;2025-12-24;completata;114.11;1 stella
+Richiesta_271;Cliente_369;Operatore_309;Fornitore_373;Servizio_31;2025-12-22;2025-12-26;completata;60.92;5 stelle
+Richiesta_272;Cliente_207;Operatore_138;Fornitore_492;Servizio_20;2025-12-22;2025-12-26;completata;46.85;3 stelle
+Richiesta_273;Cliente_217;Operatore_100;Fornitore_426;Servizio_12;2025-05-02;2025-05-06;completata;85.89;4 stelle
+Richiesta_274;Cliente_294;Operatore_175;Fornitore_490;Servizio_7;2025-10-23;2025-10-28;completata;1494.46;4 stelle
+Richiesta_275;;;;;;;;;
+Richiesta_276;Cliente_277;Operatore_112;Fornitore_143;Servizio_20;2025-11-23;2025-11-27;completata;52.9;4 stelle
+Richiesta_276;Cliente_277;Operatore_112;Fornitore_143;Servizio_20;2025-11-23;2025-11-27;completata;52.9;4 stelle
+Richiesta_277;Cliente_386;Operatore_168;Fornitore_357;Servizio_16;2025-09-02;2025-09-10;completata;797.79;2 stelle
+Richiesta_278;Cliente_178;Operatore_35;Fornitore_354;Servizio_27;2025-12-10;2025-12-14;annullata;;
+Richiesta_279;Cliente_247;Operatore_112;Fornitore_391;Servizio_7;2025-04-15;2025-04-19;completata;970.73;3 stelle
+Richiesta_280;Cliente_266;Operatore_95;Fornitore_153;Servizio_7;2025-06-29;2025-07-04;completata;1511.3;5 stelle
+Richiesta_281;Cliente_178;Operatore_58;Fornitore_252;Servizio_22;2025-11-27;2025-12-01;completata;428.58;4 stelle
+Richiesta_282;;;;;;;;;
+Richiesta_283;Cliente_195;Operatore_62;Fornitore_397;Servizio_25;2025-01-29;2025-02-02;completata;376.24;3 stelle
+Richiesta_284;Cliente_145;Operatore_285;Fornitore_286;Servizio_32;2025-12-06;2025-12-10;completata;166.92;4 stelle
+Richiesta_285;Cliente_267;Operatore_187;Fornitore_166;Servizio_5;2025-11-03;2025-11-08;completata;191.05;3 stelle
+Richiesta_285;Cliente_267;Operatore_187;Fornitore_166;Servizio_5;2025-11-03;2025-11-08;completata;191.05;3 stelle
+Richiesta_286;Cliente_144;Operatore_75;Fornitore_16;Servizio_10;2025-08-04;2025-08-08;completata;66.77;4 stelle
+Richiesta_287;Cliente_246;Operatore_165;Fornitore_239;Servizio_23;2024-06-01;2024-06-05;completata;93.62;4 stelle
+Richiesta_288;Cliente_212;Operatore_70;Fornitore_111;Servizio_29;2025-12-22;2025-12-26;completata;56.49;1 stella
+Richiesta_289;;;;;;;;;
+Richiesta_290;Cliente_184;Operatore_290;Fornitore_320;Servizio_1;2025-05-16;2025-05-20;completata;63.14;2 stelle
+Richiesta_291;Cliente_362;Operatore_183;Fornitore_387;Servizio_31;2025-09-08;2025-09-12;completata;115.07;3 stelle
+Richiesta_292;Cliente_91;Operatore_79;Fornitore_457;Servizio_16;2024-10-30;2024-11-04;completata;381.17;5 stelle
+Richiesta_293;Cliente_293;Operatore_99;Fornitore_343;Servizio_2;2025-10-19;2025-10-23;completata;64.99;2 stelle
+Richiesta_294;Cliente_433;Operatore_195;Fornitore_399;Servizio_6;2025-11-30;2025-12-04;completata;78.74;4 stelle
+Richiesta_295;Cliente_376;Operatore_248;Fornitore_251;Servizio_16;2025-12-10;2025-12-18;completata;771.42;2 stelle
+Richiesta_296;Cliente_430;Operatore_187;Fornitore_236;Servizio_19;2024-03-06;2024-03-10;annullata;;
+Richiesta_297;Cliente_25;Operatore_212;Fornitore_77;Servizio_31;2025-07-07;2025-07-11;completata;138.64;1 stella
+Richiesta_298;Cliente_18;Operatore_200;Fornitore_243;Servizio_5;2023-07-26;2023-07-30;completata;60.5;3 stelle
+Richiesta_299;Cliente_44;Operatore_308;Fornitore_184;Servizio_30;2024-06-03;2024-06-07;completata;152.21;2 stelle
+Richiesta_300;Cliente_390;Operatore_188;Fornitore_94;Servizio_31;2024-09-21;2024-09-25;completata;199.32;4 stelle
+Richiesta_301;Cliente_475;Operatore_219;Fornitore_76;Servizio_1;2025-08-01;2025-08-05;completata;32.06;1 stella
+Richiesta_302;Cliente_68;Operatore_193;Fornitore_256;Servizio_24;2025-06-12;2025-06-16;completata;57.67;5 stelle
+Richiesta_303;Cliente_373;Operatore_284;Fornitore_439;Servizio_3;2025-05-27;2025-06-01;completata;226.23;5 stelle
+Richiesta_304;Cliente_183;Operatore_137;Fornitore_426;Servizio_13;2024-10-05;2024-10-10;completata;164.74;1 stella
+Richiesta_305;Cliente_405;Operatore_135;Fornitore_251;Servizio_18;2025-02-16;2025-02-20;completata;92.66;3 stelle
+Richiesta_306;Cliente_234;Operatore_235;Fornitore_156;Servizio_25;2025-09-07;2025-09-11;completata;129.29;4 stelle
+Richiesta_307;Cliente_74;Operatore_58;Fornitore_59;Servizio_23;2025-09-26;2025-09-30;completata;87.55;3 stelle
+Richiesta_308;Cliente_394;Operatore_20;Fornitore_90;Servizio_22;2025-09-02;2025-09-06;completata;128.9;5 stelle
+Richiesta_309;Cliente_6;Operatore_295;Fornitore_495;Servizio_18;2025-12-23;2025-12-27;completata;38.43;2 stelle
+Richiesta_310;Cliente_214;Operatore_245;Fornitore_408;Servizio_16;2025-08-11;2025-08-19;completata;761.83;4 stelle
+Richiesta_311;Cliente_249;Operatore_59;Fornitore_151;Servizio_10;2025-12-31;;da completare;;
+Richiesta_312;Cliente_85;Operatore_131;Fornitore_94;Servizio_28;2025-03-17;2025-03-21;completata;51.5;2 stelle
+Richiesta_313;Cliente_251;Operatore_168;Fornitore_362;Servizio_12;2025-04-13;2025-04-17;completata;19.37;4 stelle
+Richiesta_314;Cliente_391;Operatore_95;Fornitore_195;Servizio_27;2025-03-22;2025-03-26;completata;45.07;5 stelle
+Richiesta_315;Cliente_354;Operatore_280;Fornitore_485;Servizio_2;2025-09-07;2025-09-11;annullata;;
+Richiesta_316;Cliente_13;Operatore_23;Fornitore_404;Servizio_6;2024-07-17;2024-07-21;completata;271.26;3 stelle
+Richiesta_317;Cliente_185;Operatore_81;Fornitore_27;Servizio_5;2024-05-31;2024-06-04;completata;61.12;5 stelle
+Richiesta_318;Cliente_268;Operatore_189;Fornitore_63;Servizio_16;2025-09-30;2025-10-06;completata;391.88;4 stelle
+Richiesta_319;Cliente_421;Operatore_95;Fornitore_335;Servizio_3;2025-09-11;2025-09-15;completata;222.23;1 stella
+Richiesta_320;Cliente_282;Operatore_87;Fornitore_7;Servizio_11;2024-04-29;2024-05-03;completata;145.26;4 stelle
+Richiesta_321;Cliente_495;Operatore_10;Fornitore_363;Servizio_6;2025-12-31;;da completare;;
+Richiesta_322;Cliente_452;Operatore_106;Fornitore_421;Servizio_9;2025-11-26;2025-11-30;completata;87.29;2 stelle
+Richiesta_323;Cliente_62;Operatore_236;Fornitore_442;Servizio_30;2025-05-04;2025-05-08;completata;82.73;4 stelle
+Richiesta_324;Cliente_315;Operatore_170;Fornitore_182;Servizio_19;2025-12-23;2025-12-27;completata;26.23;3 stelle
+Richiesta_325;Cliente_176;Operatore_43;Fornitore_250;Servizio_31;2025-11-03;2025-11-07;completata;134.43;4 stelle
+Richiesta_326;;;;;;;;;
+Richiesta_327;Cliente_102;Operatore_226;Fornitore_397;Servizio_25;2024-10-25;2024-10-29;completata;262.77;4 stelle
+Richiesta_328;Cliente_381;Operatore_260;Fornitore_395;Servizio_4;2023-06-23;2023-06-27;completata;36.07;3 stelle
+Richiesta_329;Cliente_228;Operatore_182;Fornitore_214;Servizio_21;2025-04-26;2025-04-30;completata;80.51;4 stelle
+Richiesta_330;Cliente_461;Operatore_128;Fornitore_390;Servizio_25;2025-07-07;2025-07-11;completata;141.45;1 stella
+Richiesta_331;Cliente_16;Operatore_34;Fornitore_34;Servizio_23;2025-09-25;2025-09-29;completata;70.89;2 stelle
+Richiesta_332;Cliente_264;Operatore_293;Fornitore_328;Servizio_4;2025-09-08;2025-09-12;completata;2.88;3 stelle
+Richiesta_333;Cliente_252;Operatore_218;Fornitore_455;Servizio_6;2025-09-05;2025-09-09;completata;274.63;4 stelle
+Richiesta_334;Cliente_317;Operatore_38;Fornitore_96;Servizio_4;2025-10-22;2025-10-26;completata;23.66;5 stelle
+Richiesta_335;Cliente_310;Operatore_39;Fornitore_344;Servizio_31;2025-01-07;2025-01-11;completata;149.05;3 stelle
+Richiesta_336;Cliente_330;Operatore_235;Fornitore_318;Servizio_13;2024-06-13;2024-06-17;completata;46.78;3 stelle
+Richiesta_337;Cliente_92;Operatore_110;Fornitore_351;Servizio_16;2024-10-30;2024-11-08;completata;1155.96;4 stelle
+Richiesta_338;Cliente_338;Operatore_144;Fornitore_107;Servizio_30;2025-05-18;2025-05-22;annullata;;
+Richiesta_339;Cliente_213;Operatore_74;Fornitore_126;Servizio_30;2025-10-18;2025-10-22;completata;70.85;2 stelle
+Richiesta_340;Cliente_136;Operatore_305;Fornitore_36;Servizio_30;2024-02-07;2024-02-11;completata;223.24;4 stelle
+Richiesta_341;Cliente_357;Operatore_256;Fornitore_126;Servizio_32;2024-03-10;2024-03-14;completata;169.48;5 stelle
+Richiesta_342;Cliente_77;Operatore_116;Fornitore_208;Servizio_18;2024-04-11;2024-04-15;completata;25.83;4 stelle
+Richiesta_343;Cliente_245;Operatore_248;Fornitore_221;Servizio_24;2025-08-28;2025-09-01;completata;39.07;5 stelle
+Richiesta_344;Cliente_133;Operatore_226;Fornitore_225;Servizio_24;2024-09-29;2024-10-03;completata;67.94;1 stella
+Richiesta_345;Cliente_174;Operatore_216;Fornitore_224;Servizio_16;2025-12-24;2025-12-29;completata;384.89;4 stelle
+Richiesta_346;Cliente_414;Operatore_134;Fornitore_31;Servizio_10;2023-10-07;2023-10-11;completata;41.79;4 stelle
+Richiesta_347;Cliente_363;Operatore_77;Fornitore_191;Servizio_16;2025-05-27;2025-06-03;completata;777.35;5 stelle
+Richiesta_348;;;;;;;;;
+Richiesta_349;Cliente_479;Operatore_227;Fornitore_153;Servizio_7;2025-09-20;2025-09-25;completata;1475.63;4 stelle
+Richiesta_350;Cliente_34;Operatore_153;Fornitore_255;Servizio_21;2025-05-24;2025-05-28;completata;215.84;3 stelle
+Richiesta_350;Cliente_34;Operatore_153;Fornitore_255;Servizio_21;2025-05-24;2025-05-28;completata;215.84;3 stelle
+Richiesta_351;Cliente_7;Operatore_274;Fornitore_431;Servizio_3;2025-04-30;2025-05-04;completata;224.16;5 stelle
+Richiesta_352;Cliente_135;Operatore_309;Fornitore_493;Servizio_24;2025-07-19;2025-07-23;completata;30.31;5 stelle
+Richiesta_353;;;;;;;;;
+Richiesta_354;Cliente_379;Operatore_41;Fornitore_369;Servizio_23;2025-09-06;2025-09-10;completata;92.19;3 stelle
+Richiesta_355;;;;;;;;;
+Richiesta_356;Cliente_12;Operatore_305;Fornitore_111;Servizio_31;2025-04-14;2025-04-18;completata;60.09;4 stelle
+Richiesta_357;Cliente_216;Operatore_274;Fornitore_315;Servizio_24;2025-12-06;2025-12-10;completata;28.22;4 stelle
+Richiesta_357;Cliente_216;Operatore_274;Fornitore_315;Servizio_24;2025-12-06;2025-12-10;completata;28.22;4 stelle
+Richiesta_358;Cliente_183;Operatore_303;Fornitore_300;Servizio_25;2024-05-09;2024-05-13;annullata;;
+Richiesta_359;Cliente_421;Operatore_159;Fornitore_335;Servizio_2;2025-01-09;2025-01-13;completata;100.97;4 stelle
+Richiesta_360;Cliente_450;Operatore_183;Fornitore_23;Servizio_27;2025-06-04;2025-06-08;completata;187.93;5 stelle
+Richiesta_361;Cliente_302;Operatore_225;Fornitore_375;Servizio_19;2025-09-24;2025-09-28;completata;93.73;3 stelle
+Richiesta_362;;;;;;;;;
+Richiesta_363;Cliente_206;Operatore_74;Fornitore_2;Servizio_27;2025-12-23;2025-12-27;completata;122.67;2 stelle
+Richiesta_364;Cliente_76;Operatore_48;Fornitore_62;Servizio_21;2025-12-30;;da completare;;
+Richiesta_365;Cliente_76;Operatore_91;Fornitore_159;Servizio_25;2025-12-28;;da completare;;
+Richiesta_365;Cliente_76;Operatore_91;Fornitore_159;Servizio_25;2025-12-28;;da completare;;
+Richiesta_366;Cliente_397;Operatore_25;Fornitore_162;Servizio_21;2025-08-01;2025-08-05;completata;249.52;2 stelle
+Richiesta_367;Cliente_121;Operatore_274;Fornitore_328;Servizio_2;2025-04-05;2025-04-09;completata;72.65;3 stelle
+Richiesta_368;Cliente_1;Operatore_69;Fornitore_430;Servizio_25;2025-04-07;2025-04-11;completata;263.77;4 stelle
+Richiesta_369;Cliente_342;Operatore_64;Fornitore_337;Servizio_7;2025-09-25;2025-09-30;completata;1505.5;1 stella
+Richiesta_369;Cliente_342;Operatore_64;Fornitore_337;Servizio_7;2025-09-25;2025-09-30;completata;1505.5;1 stella
+Richiesta_370;Cliente_31;Operatore_77;Fornitore_180;Servizio_31;2025-09-02;2025-09-06;completata;73.38;4 stelle
+Richiesta_370;Cliente_31;Operatore_77;Fornitore_180;Servizio_31;2025-09-02;2025-09-06;completata;73.38;4 stelle
+Richiesta_371;Cliente_217;Operatore_201;Fornitore_426;Servizio_9;2025-05-11;2025-05-15;annullata;;
+Richiesta_372;;;;;;;;;
+Richiesta_373;Cliente_337;Operatore_135;Fornitore_367;Servizio_16;2025-10-28;2025-11-07;completata;1160.25;5 stelle
+Richiesta_374;Cliente_474;Operatore_210;Fornitore_284;Servizio_20;2025-06-18;2025-06-22;completata;109.13;3 stelle
+Richiesta_375;Cliente_183;Operatore_113;Fornitore_78;Servizio_16;2024-09-22;2024-09-28;completata;385.97;5 stelle
+Richiesta_376;Cliente_212;Operatore_254;Fornitore_156;Servizio_25;2025-12-22;2025-12-26;completata;279.2;3 stelle
+Richiesta_377;Cliente_156;Operatore_42;Fornitore_431;Servizio_4;2025-08-05;2025-08-09;completata;52.52;2 stelle
+Richiesta_378;Cliente_281;Operatore_36;Fornitore_384;Servizio_17;2025-05-07;2025-05-13;completata;669.11;5 stelle
+Richiesta_379;Cliente_415;Operatore_212;Fornitore_319;Servizio_3;2025-07-14;2025-07-19;completata;244.62;5 stelle
+Richiesta_380;Cliente_432;Operatore_173;Fornitore_277;Servizio_3;2025-05-11;2025-05-15;completata;152.4;3 stelle
+Richiesta_381;;;;;;;;;
+Richiesta_382;Cliente_19;Operatore_92;Fornitore_450;Servizio_9;2025-05-10;2025-05-14;completata;143.11;3 stelle
+Richiesta_383;Cliente_89;Operatore_280;Fornitore_101;Servizio_13;2024-07-08;2024-07-12;completata;62.32;5 stelle
+Richiesta_384;Cliente_255;Operatore_26;Fornitore_36;Servizio_28;2025-06-25;2025-06-29;completata;71.09;3 stelle
+Richiesta_385;Cliente_319;Operatore_152;Fornitore_228;Servizio_17;2025-04-30;2025-05-08;completata;1002.2;4 stelle
+Richiesta_386;Cliente_121;Operatore_105;Fornitore_425;Servizio_23;2025-06-30;2025-07-04;completata;83.85;5 stelle
+Richiesta_387;Cliente_123;Operatore_153;Fornitore_343;Servizio_1;2025-03-31;2025-04-04;annullata;;
+Richiesta_388;Cliente_306;Operatore_107;Fornitore_441;Servizio_22;2024-09-16;2024-09-20;completata;389.1;3 stelle
+Richiesta_389;;;;;;;;;
+Richiesta_390;Cliente_40;Operatore_242;Fornitore_308;Servizio_12;2024-04-30;2024-05-04;completata;47.96;4 stelle
+Richiesta_391;Cliente_263;Operatore_81;Fornitore_225;Servizio_25;2025-09-28;2025-10-02;completata;248.17;4 stelle
+Richiesta_392;Cliente_438;Operatore_144;Fornitore_348;Servizio_23;2024-05-23;2024-05-27;completata;84.98;3 stelle
+Richiesta_393;Cliente_494;Operatore_298;Fornitore_273;Servizio_29;2024-11-02;2024-11-06;completata;23.27;4 stelle
+Richiesta_394;Cliente_363;Operatore_150;Fornitore_417;Servizio_11;2025-04-11;2025-04-15;completata;155.05;2 stelle
+Richiesta_395;Cliente_239;Operatore_216;Fornitore_128;Servizio_22;2025-08-26;2025-08-30;completata;388.57;3 stelle
+Richiesta_396;Cliente_433;Operatore_38;Fornitore_399;Servizio_7;2025-12-19;2025-12-23;completata;496.65;4 stelle
+Richiesta_397;Cliente_281;Operatore_228;Fornitore_384;Servizio_16;2025-10-10;2025-10-18;completata;752.37;5 stelle
+Richiesta_398;Cliente_266;Operatore_192;Fornitore_153;Servizio_6;2025-05-04;2025-05-08;completata;258.24;5 stelle
+Richiesta_399;Cliente_416;Operatore_64;Fornitore_395;Servizio_2;2025-04-16;2025-04-20;completata;44.6;2 stelle
+Richiesta_400;Cliente_486;Operatore_99;Fornitore_47;Servizio_10;2024-09-07;2024-09-11;completata;104.36;1 stella
+Richiesta_401;Cliente_149;Operatore_188;Fornitore_150;Servizio_20;2025-11-30;2025-12-04;completata;152.32;3 stelle
+Richiesta_402;Cliente_53;Operatore_230;Fornitore_435;Servizio_21;2024-04-17;2024-04-21;completata;145.2;4 stelle
+Richiesta_403;Cliente_490;Operatore_242;Fornitore_86;Servizio_27;2025-11-25;2025-11-29;completata;121.06;2 stelle
+Richiesta_404;Cliente_423;Operatore_135;Fornitore_430;Servizio_24;2025-12-21;2025-12-25;completata;63.82;3 stelle
+Richiesta_405;Cliente_321;Operatore_56;Fornitore_339;Servizio_18;2025-12-06;2025-12-10;completata;42.78;4 stelle
+Richiesta_406;Cliente_123;Operatore_95;Fornitore_382;Servizio_23;2025-09-02;2025-09-06;completata;30.37;1 stella
+Richiesta_407;Cliente_396;Operatore_156;Fornitore_419;Servizio_22;2024-07-19;2024-07-24;completata;394.47;2 stelle
+Richiesta_408;Cliente_338;Operatore_24;Fornitore_343;Servizio_5;2025-11-20;2025-11-24;completata;49.95;5 stelle
+Richiesta_409;Cliente_241;Operatore_250;Fornitore_94;Servizio_30;2024-07-07;2024-07-11;completata;140.43;3 stelle
+Richiesta_410;Cliente_350;Operatore_87;Fornitore_398;Servizio_23;2025-10-12;2025-10-16;completata;132.32;3 stelle
+Richiesta_411;Cliente_215;Operatore_221;Fornitore_282;Servizio_30;2025-07-14;2025-07-18;completata;235.34;4 stelle
+Richiesta_412;Cliente_91;Operatore_302;Fornitore_457;Servizio_19;2025-05-22;2025-05-26;completata;78.35;5 stelle
+Richiesta_413;Cliente_72;Operatore_281;Fornitore_82;Servizio_20;2024-08-08;2024-08-12;completata;98.37;4 stelle
+Richiesta_414;Cliente_167;Operatore_76;Fornitore_226;Servizio_25;2025-06-28;2025-07-02;completata;252.32;4 stelle
+Richiesta_415;Cliente_34;Operatore_23;Fornitore_160;Servizio_12;2025-01-29;2025-02-02;completata;32.43;2 stelle
+Richiesta_416;Cliente_490;Operatore_20;Fornitore_439;Servizio_5;2025-12-07;2025-12-12;completata;117.94;2 stelle
+Richiesta_417;Cliente_310;Operatore_205;Fornitore_383;Servizio_25;2025-09-27;2025-10-01;completata;355.14;1 stella
+Richiesta_418;Cliente_415;Operatore_293;Fornitore_294;Servizio_21;2025-12-25;2025-12-29;completata;230.98;4 stelle
+Richiesta_419;Cliente_189;Operatore_12;Fornitore_328;Servizio_3;2025-07-30;2025-08-03;completata;143.4;4 stelle
+Richiesta_420;Cliente_183;Operatore_282;Fornitore_300;Servizio_24;2024-05-25;2024-05-29;completata;33.26;4 stelle
+Richiesta_420;Cliente_183;Operatore_282;Fornitore_300;Servizio_24;2024-05-25;2024-05-29;completata;33.26;4 stelle
+Richiesta_421;Cliente_10;Operatore_146;Fornitore_225;Servizio_25;2024-09-26;2024-09-30;completata;130.21;4 stelle
+Richiesta_422;Cliente_31;Operatore_60;Fornitore_204;Servizio_21;2025-05-18;2025-05-22;completata;242.18;4 stelle
+Richiesta_423;Cliente_24;Operatore_280;Fornitore_13;Servizio_11;2025-10-03;2025-10-07;completata;79.92;3 stelle
+Richiesta_424;Cliente_456;Operatore_226;Fornitore_62;Servizio_22;2024-04-10;2024-04-14;annullata;;
+Richiesta_425;Cliente_382;Operatore_90;Fornitore_376;Servizio_13;2025-03-01;2025-03-05;completata;50.85;5 stelle
+Richiesta_426;Cliente_215;Operatore_138;Fornitore_476;Servizio_25;2025-11-16;2025-11-20;completata;246.85;1 stella
+Richiesta_427;Cliente_175;Operatore_229;Fornitore_414;Servizio_24;2025-12-27;2025-12-31;completata;42.5;5 stelle
+Richiesta_428;Cliente_251;Operatore_146;Fornitore_355;Servizio_21;2024-09-21;2024-09-25;completata;73.15;5 stelle
+Richiesta_429;Cliente_80;Operatore_173;Fornitore_13;Servizio_12;2025-09-04;2025-09-08;completata;15.59;3 stelle
+Richiesta_430;Cliente_338;Operatore_265;Fornitore_495;Servizio_16;2024-09-12;2024-09-22;completata;1153.04;1 stella
+Richiesta_431;Cliente_166;Operatore_130;Fornitore_349;Servizio_29;2025-09-17;2025-09-21;completata;18.13;4 stelle
+Richiesta_432;Cliente_135;Operatore_268;Fornitore_493;Servizio_25;2024-10-13;2024-10-17;annullata;;
+Richiesta_433;Cliente_84;Operatore_95;Fornitore_258;Servizio_13;2025-08-16;2025-08-21;completata;144.2;4 stelle
+Richiesta_434;Cliente_332;Operatore_154;Fornitore_116;Servizio_19;2025-09-12;2025-09-16;completata;41.09;4 stelle
+Richiesta_435;Cliente_421;Operatore_70;Fornitore_335;Servizio_2;2024-05-25;2024-05-29;completata;88.01;3 stelle
+Richiesta_436;Cliente_478;Operatore_216;Fornitore_134;Servizio_18;2025-05-03;2025-05-07;annullata;;
+Richiesta_437;Cliente_398;Operatore_149;Fornitore_330;Servizio_3;2025-05-22;2025-05-26;completata;78.34;1 stella
+Richiesta_438;Cliente_64;Operatore_263;Fornitore_375;Servizio_19;2025-06-22;2025-06-26;completata;75.57;5 stelle
+Richiesta_438;Cliente_64;Operatore_263;Fornitore_375;Servizio_19;2025-06-22;2025-06-26;completata;75.57;5 stelle
+Richiesta_439;Cliente_330;Operatore_102;Fornitore_158;Servizio_9;2024-04-27;2024-05-01;completata;80.93;5 stelle
+Richiesta_440;Cliente_144;Operatore_49;Fornitore_236;Servizio_16;2024-07-18;2024-07-25;completata;751.14;4 stelle
+Richiesta_441;Cliente_382;Operatore_271;Fornitore_262;Servizio_32;2024-06-22;2024-06-26;completata;164.36;5 stelle
+Richiesta_442;Cliente_113;Operatore_203;Fornitore_149;Servizio_30;2025-10-05;2025-10-09;completata;248.3;5 stelle
+Richiesta_442;Cliente_113;Operatore_203;Fornitore_149;Servizio_30;2025-10-05;2025-10-09;completata;248.3;5 stelle
+Richiesta_443;Cliente_228;Operatore_174;Fornitore_214;Servizio_22;2025-04-16;2025-04-20;completata;265.47;4 stelle
+Richiesta_444;Cliente_430;Operatore_43;Fornitore_236;Servizio_18;2025-06-13;2025-06-17;completata;49.93;4 stelle
+Richiesta_445;Cliente_84;Operatore_76;Fornitore_54;Servizio_12;2024-07-06;2024-07-10;completata;7.05;3 stelle
+Richiesta_446;Cliente_303;Operatore_36;Fornitore_94;Servizio_30;2024-08-28;2024-09-01;completata;73.38;5 stelle
+Richiesta_447;Cliente_170;Operatore_85;Fornitore_70;Servizio_10;2025-09-19;2025-09-23;annullata;;
+Richiesta_448;Cliente_306;Operatore_185;Fornitore_105;Servizio_9;2024-05-26;2024-05-30;completata;48.89;5 stelle
+Richiesta_449;Cliente_205;Operatore_68;Fornitore_262;Servizio_30;2025-12-20;2025-12-24;annullata;;
+Richiesta_450;;;;;;;;;
+Richiesta_451;Cliente_212;Operatore_97;Fornitore_111;Servizio_29;2025-12-31;;da completare;;
+Richiesta_452;Cliente_271;Operatore_268;Fornitore_265;Servizio_9;2025-12-09;2025-12-13;annullata;;
+Richiesta_453;Cliente_112;Operatore_274;Fornitore_174;Servizio_7;2025-05-09;2025-05-13;completata;496.93;1 stella
+Richiesta_454;Cliente_194;Operatore_40;Fornitore_77;Servizio_30;2025-05-19;2025-05-23;completata;143.04;4 stelle
+Richiesta_454;Cliente_194;Operatore_40;Fornitore_77;Servizio_30;2025-05-19;2025-05-23;completata;143.04;4 stelle
+Richiesta_455;Cliente_39;Operatore_85;Fornitore_362;Servizio_9;2025-09-01;2025-09-05;completata;34.53;3 stelle
+Richiesta_456;Cliente_49;Operatore_93;Fornitore_73;Servizio_12;2025-05-18;2025-05-22;completata;24.86;1 stella
+Richiesta_457;Cliente_394;Operatore_61;Fornitore_214;Servizio_21;2024-07-30;2024-08-03;completata;73.11;4 stelle
+Richiesta_458;Cliente_343;Operatore_19;Fornitore_58;Servizio_2;2024-09-27;2024-10-01;completata;51.54;1 stella
+Richiesta_459;Cliente_413;Operatore_178;Fornitore_23;Servizio_24;2025-07-05;2025-07-09;completata;51.97;5 stelle
+Richiesta_460;Cliente_272;Operatore_202;Fornitore_416;Servizio_1;2025-09-09;2025-09-13;completata;53.45;5 stelle
+Richiesta_461;Cliente_162;Operatore_50;Fornitore_500;Servizio_30;2025-04-20;2025-04-24;completata;152.2;4 stelle
+Richiesta_462;Cliente_95;Operatore_10;Fornitore_84;Servizio_12;2023-05-31;2023-06-04;completata;55.31;3 stelle
+Richiesta_463;Cliente_63;Operatore_50;Fornitore_107;Servizio_32;2025-01-02;2025-01-06;completata;166.16;3 stelle
+Richiesta_464;Cliente_481;Operatore_304;Fornitore_268;Servizio_18;2024-08-22;2024-08-26;completata;138.52;3 stelle
+Richiesta_465;Cliente_196;Operatore_263;Fornitore_262;Servizio_28;2025-05-04;2025-05-08;completata;9.09;4 stelle
+Richiesta_466;Cliente_317;Operatore_214;Fornitore_133;Servizio_27;2024-09-16;2024-09-20;completata;138.08;5 stelle
+Richiesta_467;Cliente_195;Operatore_250;Fornitore_296;Servizio_27;2024-06-14;2024-06-18;completata;56.81;5 stelle
+Richiesta_468;Cliente_348;Operatore_70;Fornitore_344;Servizio_32;2024-06-30;2024-07-04;completata;520.96;3 stelle
+Richiesta_469;Cliente_495;Operatore_248;Fornitore_252;Servizio_22;2025-12-15;2025-12-19;annullata;;
+Richiesta_470;Cliente_93;Operatore_78;Fornitore_424;Servizio_16;2024-03-12;2024-03-17;completata;383.55;3 stelle
+Richiesta_470;Cliente_93;Operatore_78;Fornitore_424;Servizio_16;2024-03-12;2024-03-17;completata;383.55;3 stelle
+Richiesta_471;Cliente_290;Operatore_18;Fornitore_102;Servizio_10;2025-12-14;2025-12-18;completata;59.75;1 stella
+Richiesta_472;Cliente_336;Operatore_139;Fornitore_268;Servizio_16;2025-06-03;2025-06-09;completata;395.41;2 stelle
+Richiesta_473;Cliente_121;Operatore_144;Fornitore_328;Servizio_4;2025-04-10;2025-04-14;completata;79.05;5 stelle
+Richiesta_474;Cliente_82;Operatore_154;Fornitore_387;Servizio_32;2025-05-08;2025-05-12;completata;497.41;4 stelle
+Richiesta_474;Cliente_82;Operatore_154;Fornitore_387;Servizio_32;2025-05-08;2025-05-12;completata;497.41;4 stelle
+Richiesta_475;Cliente_20;Operatore_288;Fornitore_163;Servizio_31;2025-06-14;2025-06-18;annullata;;
+Richiesta_476;Cliente_44;Operatore_177;Fornitore_490;Servizio_6;2024-06-11;2024-06-15;completata;239.48;1 stella
+Richiesta_477;Cliente_130;Operatore_140;Fornitore_250;Servizio_32;2025-03-12;2025-03-16;completata;320.65;3 stelle
+Richiesta_478;;;;;;;;;
+Richiesta_479;Cliente_117;Operatore_69;Fornitore_344;Servizio_30;2025-05-17;2025-05-21;annullata;;
+Richiesta_480;Cliente_87;Operatore_207;Fornitore_414;Servizio_24;2024-06-21;2024-06-25;completata;94.66;4 stelle
+Richiesta_481;Cliente_385;Operatore_186;Fornitore_450;Servizio_9;2025-02-17;2025-02-21;completata;90.16;5 stelle
+Richiesta_482;Cliente_3;Operatore_256;Fornitore_395;Servizio_3;2025-12-05;2025-12-09;completata;239.14;4 stelle
+Richiesta_483;Cliente_93;Operatore_26;Fornitore_68;Servizio_29;2024-05-01;2024-05-05;completata;60.8;3 stelle
+Richiesta_484;Cliente_76;Operatore_109;Fornitore_403;Servizio_30;2025-12-29;;da completare;;
+Richiesta_485;Cliente_211;Operatore_163;Fornitore_249;Servizio_30;2024-05-18;2024-05-22;completata;216.1;3 stelle
+Richiesta_486;Cliente_252;Operatore_280;Fornitore_390;Servizio_25;2024-05-13;2024-05-17;completata;267.66;5 stelle
+Richiesta_487;Cliente_476;Operatore_66;Fornitore_5;Servizio_5;2025-12-18;2025-12-23;annullata;;
+Richiesta_488;Cliente_483;Operatore_266;Fornitore_71;Servizio_16;2025-11-10;2025-11-20;completata;1159.15;2 stelle
+Richiesta_489;Cliente_409;Operatore_265;Fornitore_455;Servizio_6;2023-03-12;2023-03-16;completata;102.83;5 stelle
+Richiesta_490;Cliente_336;Operatore_18;Fornitore_174;Servizio_6;2025-09-06;2025-09-10;completata;193.77;2 stelle
+Richiesta_491;Cliente_482;Operatore_242;Fornitore_392;Servizio_21;2025-02-13;2025-02-17;completata;67.82;5 stelle
+Richiesta_491;Cliente_482;Operatore_242;Fornitore_392;Servizio_21;2025-02-13;2025-02-17;completata;67.82;5 stelle
+Richiesta_492;Cliente_443;Operatore_185;Fornitore_98;Servizio_9;2025-12-25;2025-12-29;completata;81.32;1 stella
+Richiesta_493;Cliente_500;Operatore_254;Fornitore_78;Servizio_16;2025-12-20;2025-12-29;annullata;;
+Richiesta_494;Cliente_93;Operatore_250;Fornitore_48;Servizio_29;2025-05-22;2025-05-26;completata;28.75;4 stelle
+Richiesta_495;Cliente_333;Operatore_215;Fornitore_456;Servizio_1;2025-04-28;2025-05-02;completata;52.49;5 stelle
+Richiesta_496;Cliente_84;Operatore_60;Fornitore_462;Servizio_6;2024-05-20;2024-05-24;completata;170.55;5 stelle
+Richiesta_497;Cliente_462;Operatore_143;Fornitore_185;Servizio_20;2024-04-29;2024-05-03;completata;70.37;4 stelle
+Richiesta_498;Cliente_245;Operatore_89;Fornitore_122;Servizio_25;2024-09-20;2024-09-24;completata;292.57;5 stelle
+Richiesta_499;Cliente_248;Operatore_153;Fornitore_308;Servizio_10;2023-07-03;2023-07-07;completata;34.31;4 stelle
+Richiesta_500;Cliente_21;Operatore_217;Fornitore_441;Servizio_20;2025-06-27;2025-07-01;completata;94.65;2 stelle
+Richiesta_501;Cliente_63;Operatore_168;Fornitore_107;Servizio_31;2025-06-02;2025-06-06;completata;133.33;3 stelle
+Richiesta_502;Cliente_76;Operatore_53;Fornitore_159;Servizio_24;2025-12-31;;da completare;;
+Richiesta_503;Cliente_298;Operatore_209;Fornitore_492;Servizio_22;2024-10-30;2024-11-03;completata;379.05;2 stelle
+Richiesta_504;Cliente_383;Operatore_292;Fornitore_212;Servizio_2;2023-10-01;2023-10-05;completata;69.86;4 stelle
+Richiesta_505;Cliente_317;Operatore_271;Fornitore_473;Servizio_1;2025-10-31;2025-11-04;completata;89.38;2 stelle
+Richiesta_506;Cliente_387;Operatore_80;Fornitore_5;Servizio_3;2025-10-31;2025-11-05;completata;225.07;4 stelle
+Richiesta_507;Cliente_101;Operatore_166;Fornitore_212;Servizio_4;2025-03-17;2025-03-21;completata;46.32;1 stella
+Richiesta_507;Cliente_101;Operatore_166;Fornitore_212;Servizio_4;2025-03-17;2025-03-21;completata;46.32;1 stella
+Richiesta_508;Cliente_293;Operatore_279;Fornitore_107;Servizio_32;2025-07-29;2025-08-02;annullata;;
+Richiesta_509;Cliente_375;Operatore_268;Fornitore_275;Servizio_23;2025-04-28;2025-05-02;completata;47.43;4 stelle
+Richiesta_510;Cliente_85;Operatore_29;Fornitore_94;Servizio_32;2024-09-08;2024-09-12;completata;319.87;1 stella
+Richiesta_511;Cliente_401;Operatore_308;Fornitore_253;Servizio_20;2025-10-24;2025-10-28;completata;95.35;4 stelle
+Richiesta_512;Cliente_121;Operatore_3;Fornitore_20;Servizio_4;2025-09-23;2025-09-27;completata;36.85;4 stelle
+Richiesta_513;Cliente_293;Operatore_227;Fornitore_343;Servizio_3;2025-05-23;2025-05-27;completata;159.48;4 stelle
+Richiesta_514;Cliente_39;Operatore_165;Fornitore_295;Servizio_16;2025-10-16;2025-10-24;annullata;;
+Richiesta_515;Cliente_194;Operatore_55;Fornitore_335;Servizio_3;2025-06-26;2025-06-30;completata;159.59;4 stelle
+Richiesta_516;Cliente_35;Operatore_170;Fornitore_78;Servizio_16;2025-12-28;;da completare;;
+Richiesta_516;Cliente_35;Operatore_170;Fornitore_78;Servizio_16;2025-12-28;;da completare;;
+Richiesta_517;Cliente_281;Operatore_112;Fornitore_384;Servizio_17;2025-03-17;2025-03-22;completata;323.96;4 stelle
+Richiesta_518;Cliente_194;Operatore_202;Fornitore_374;Servizio_22;2025-06-07;2025-06-11;completata;133.92;2 stelle
+Richiesta_519;Cliente_102;Operatore_251;Fornitore_397;Servizio_25;2024-07-29;2024-08-02;annullata;;
+Richiesta_520;Cliente_397;Operatore_98;Fornitore_136;Servizio_16;2025-12-26;;da completare;;
+Richiesta_521;Cliente_195;Operatore_225;Fornitore_397;Servizio_24;2025-06-28;2025-07-02;completata;38.34;4 stelle
+Richiesta_522;Cliente_13;Operatore_280;Fornitore_452;Servizio_5;2024-04-29;2024-05-03;annullata;;
+Richiesta_523;Cliente_236;Operatore_96;Fornitore_253;Servizio_21;2025-12-01;2025-12-05;completata;161.38;2 stelle
+Richiesta_524;Cliente_499;Operatore_9;Fornitore_188;Servizio_28;2025-12-26;2025-12-30;completata;58.13;4 stelle
+Richiesta_525;Cliente_347;Operatore_155;Fornitore_124;Servizio_12;2025-07-18;2025-07-22;completata;16.54;4 stelle
+Richiesta_526;Cliente_15;Operatore_276;Fornitore_421;Servizio_12;2025-12-18;2025-12-22;completata;17.91;4 stelle
+Richiesta_527;Cliente_476;Operatore_248;Fornitore_144;Servizio_12;2025-11-28;2025-12-02;completata;63.24;3 stelle
+Richiesta_528;Cliente_447;Operatore_15;Fornitore_190;Servizio_16;2025-12-25;2025-12-31;completata;384.23;3 stelle
+Richiesta_529;;;;;;;;;
+Richiesta_530;Cliente_195;Operatore_170;Fornitore_169;Servizio_31;2024-06-09;2024-06-13;completata;114.32;5 stelle
+Richiesta_531;Cliente_156;Operatore_196;Fornitore_431;Servizio_5;2024-11-26;2024-12-01;completata;190.56;1 stella
+Richiesta_532;Cliente_27;Operatore_217;Fornitore_131;Servizio_18;2023-06-04;2023-06-08;completata;54.47;4 stelle
+Richiesta_533;Cliente_478;Operatore_112;Fornitore_33;Servizio_27;2025-11-19;2025-11-23;annullata;;
+Richiesta_534;Cliente_105;Operatore_62;Fornitore_233;Servizio_22;2025-09-13;2025-09-17;completata;259.67;1 stella
+Richiesta_535;Cliente_387;Operatore_184;Fornitore_459;Servizio_16;2025-12-28;;da completare;;
+Richiesta_536;Cliente_95;Operatore_113;Fornitore_260;Servizio_5;2025-06-12;2025-06-17;completata;97.5;5 stelle
+Richiesta_536;Cliente_95;Operatore_113;Fornitore_260;Servizio_5;2025-06-12;2025-06-17;completata;97.5;5 stelle
+Richiesta_537;Cliente_367;Operatore_166;Fornitore_442;Servizio_28;2024-03-01;2024-03-05;completata;70.68;1 stella
+Richiesta_538;Cliente_258;Operatore_135;Fornitore_257;Servizio_7;2025-09-17;2025-09-22;completata;1470.57;5 stelle
+Richiesta_539;Cliente_424;Operatore_95;Fornitore_200;Servizio_11;2024-10-06;2024-10-10;completata;167.04;5 stelle
+Richiesta_540;Cliente_394;Operatore_160;Fornitore_258;Servizio_12;2025-06-26;2025-06-30;completata;20.92;4 stelle
+Richiesta_540;Cliente_394;Operatore_160;Fornitore_258;Servizio_12;2025-06-26;2025-06-30;completata;20.92;4 stelle
+Richiesta_541;Cliente_193;Operatore_137;Fornitore_289;Servizio_20;2025-04-14;2025-04-18;completata;104.57;2 stelle
+Richiesta_542;Cliente_485;Operatore_55;Fornitore_142;Servizio_2;2023-05-29;2023-06-02;completata;42.92;4 stelle
+Richiesta_543;Cliente_384;Operatore_269;Fornitore_410;Servizio_25;2025-04-27;2025-05-01;completata;139.48;3 stelle
+Richiesta_544;Cliente_254;Operatore_124;Fornitore_105;Servizio_10;2025-03-21;2025-03-25;annullata;;
+Richiesta_545;Cliente_297;Operatore_154;Fornitore_109;Servizio_11;2025-12-04;2025-12-08;completata;156.86;1 stella
+Richiesta_546;Cliente_212;Operatore_265;Fornitore_156;Servizio_25;2025-12-20;2025-12-24;completata;396.66;5 stelle
+Richiesta_547;Cliente_448;Operatore_276;Fornitore_15;Servizio_6;2025-09-04;2025-09-08;completata;246.94;1 stella
+Richiesta_548;Cliente_262;Operatore_180;Fornitore_148;Servizio_29;2024-05-15;2024-05-19;completata;83.92;3 stelle
+Richiesta_549;Cliente_162;Operatore_199;Fornitore_78;Servizio_16;2025-02-13;2025-02-22;completata;1147.26;3 stelle
+Richiesta_550;Cliente_84;Operatore_43;Fornitore_90;Servizio_20;2024-05-16;2024-05-20;completata;32.04;2 stelle
+Richiesta_551;Cliente_42;Operatore_297;Fornitore_333;Servizio_21;2025-09-11;2025-09-15;completata;261.37;2 stelle
+Richiesta_552;Cliente_185;Operatore_197;Fornitore_105;Servizio_13;2024-05-03;2024-05-07;completata;55.74;3 stelle
+Richiesta_553;Cliente_400;Operatore_250;Fornitore_484;Servizio_24;2023-09-07;2023-09-11;completata;67.27;1 stella
+Richiesta_554;Cliente_53;Operatore_140;Fornitore_435;Servizio_22;2025-09-19;2025-09-23;annullata;;
+Richiesta_555;Cliente_447;Operatore_88;Fornitore_416;Servizio_2;2025-12-29;;da completare;;
+Richiesta_556;Cliente_198;Operatore_138;Fornitore_451;Servizio_32;2025-04-05;2025-04-09;completata;493.93;5 stelle
+Richiesta_556;Cliente_198;Operatore_138;Fornitore_451;Servizio_32;2025-04-05;2025-04-09;completata;493.93;5 stelle
+Richiesta_557;Cliente_427;Operatore_140;Fornitore_467;Servizio_16;2024-04-30;2024-05-06;completata;376.06;5 stelle
+Richiesta_557;Cliente_427;Operatore_140;Fornitore_467;Servizio_16;2024-04-30;2024-05-06;completata;376.06;5 stelle
+Richiesta_558;Cliente_318;Operatore_159;Fornitore_120;Servizio_28;2025-11-07;2025-11-11;completata;40.41;4 stelle
+Richiesta_559;Cliente_339;Operatore_113;Fornitore_443;Servizio_17;2024-09-22;2024-09-29;completata;991.33;2 stelle
+Richiesta_560;;;;;;;;;
+Richiesta_561;Cliente_380;Operatore_217;Fornitore_25;Servizio_1;2025-04-02;2025-04-06;completata;113.51;2 stelle
+Richiesta_562;Cliente_73;Operatore_195;Fornitore_320;Servizio_3;2024-09-22;2024-09-26;completata;70.17;4 stelle
+Richiesta_563;Cliente_472;Operatore_12;Fornitore_390;Servizio_25;2025-12-01;2025-12-05;completata;264.38;3 stelle
+Richiesta_564;Cliente_267;Operatore_60;Fornitore_197;Servizio_31;2025-02-28;2025-03-04;completata;57.45;1 stella
+Richiesta_565;Cliente_69;Operatore_259;Fornitore_335;Servizio_2;2025-04-04;2025-04-08;completata;36.41;4 stelle
+Richiesta_566;Cliente_78;Operatore_191;Fornitore_424;Servizio_16;2025-05-16;2025-05-25;completata;1169.06;5 stelle
+Richiesta_566;Cliente_78;Operatore_191;Fornitore_424;Servizio_16;2025-05-16;2025-05-25;completata;1169.06;5 stelle
+Richiesta_567;Cliente_10;Operatore_96;Fornitore_148;Servizio_28;2025-04-21;2025-04-25;completata;64.46;3 stelle
+Richiesta_568;Cliente_342;Operatore_156;Fornitore_188;Servizio_28;2025-09-13;2025-09-17;completata;13.93;1 stella
+Richiesta_569;Cliente_445;Operatore_121;Fornitore_439;Servizio_3;2025-09-30;2025-10-04;completata;151.73;4 stelle
+Richiesta_570;Cliente_183;Operatore_36;Fornitore_426;Servizio_9;2024-03-04;2024-03-08;completata;60.95;1 stella
+Richiesta_571;Cliente_278;Operatore_152;Fornitore_169;Servizio_30;2025-12-06;2025-12-10;completata;85.13;2 stelle
+Richiesta_571;Cliente_278;Operatore_152;Fornitore_169;Servizio_30;2025-12-06;2025-12-10;completata;85.13;2 stelle
+Richiesta_572;Cliente_23;Operatore_17;Fornitore_82;Servizio_20;2023-04-18;2023-04-22;completata;48.5;2 stelle
+Richiesta_573;Cliente_435;Operatore_38;Fornitore_94;Servizio_31;2024-06-01;2024-06-05;completata;163.05;4 stelle
+Richiesta_574;Cliente_157;Operatore_178;Fornitore_444;Servizio_32;2025-12-24;2025-12-28;completata;483.77;4 stelle
+Richiesta_575;Cliente_293;Operatore_76;Fornitore_382;Servizio_23;2025-09-11;2025-09-15;annullata;;
+Richiesta_576;Cliente_482;Operatore_280;Fornitore_392;Servizio_20;2025-03-03;2025-03-07;completata;149.79;3 stelle
+Richiesta_577;Cliente_92;Operatore_196;Fornitore_206;Servizio_7;2025-09-08;2025-09-12;annullata;;
+Richiesta_578;Cliente_82;Operatore_197;Fornitore_84;Servizio_13;2024-09-21;2024-09-26;completata;152.01;3 stelle
+Richiesta_579;Cliente_55;Operatore_3;Fornitore_154;Servizio_29;2025-07-13;2025-07-17;completata;64.6;3 stelle
+Richiesta_580;Cliente_346;Operatore_205;Fornitore_449;Servizio_24;2025-11-17;2025-11-21;completata;36.03;4 stelle
+Richiesta_581;Cliente_289;Operatore_42;Fornitore_169;Servizio_30;2025-05-25;2025-05-29;completata;74.31;1 stella
+Richiesta_582;Cliente_267;Operatore_65;Fornitore_166;Servizio_1;2025-05-09;2025-05-13;annullata;;
+Richiesta_583;Cliente_321;Operatore_51;Fornitore_493;Servizio_25;2025-08-28;2025-09-01;completata;263.51;5 stelle
+Richiesta_584;Cliente_167;Operatore_260;Fornitore_244;Servizio_25;2025-05-17;2025-05-21;completata;396.1;5 stelle
+Richiesta_585;Cliente_475;Operatore_205;Fornitore_130;Servizio_17;2025-10-10;2025-10-15;annullata;;
+Richiesta_586;Cliente_78;Operatore_33;Fornitore_279;Servizio_3;2025-02-23;2025-02-28;completata;218.94;4 stelle
+Richiesta_587;Cliente_430;Operatore_156;Fornitore_456;Servizio_4;2024-09-14;2024-09-18;completata;20.53;4 stelle
+Richiesta_588;Cliente_162;Operatore_130;Fornitore_78;Servizio_16;2025-03-28;2025-04-03;completata;381.44;3 stelle
+Richiesta_588;Cliente_162;Operatore_130;Fornitore_78;Servizio_16;2025-03-28;2025-04-03;completata;381.44;3 stelle
+Richiesta_589;Cliente_490;Operatore_16;Fornitore_486;Servizio_20;2025-12-28;;da completare;;
+Richiesta_589;Cliente_490;Operatore_16;Fornitore_486;Servizio_20;2025-12-28;;da completare;;
+Richiesta_590;Cliente_63;Operatore_113;Fornitore_400;Servizio_7;2025-10-20;2025-10-24;completata;988.98;4 stelle
+Richiesta_591;Cliente_91;Operatore_305;Fornitore_457;Servizio_17;2025-05-01;2025-05-08;completata;1012.32;4 stelle
+Richiesta_592;;;;;;;;;
+Richiesta_592;;;;;;;;;
+Richiesta_593;Cliente_281;Operatore_81;Fornitore_75;Servizio_1;2025-10-02;2025-10-06;completata;84.11;1 stella
+Richiesta_594;Cliente_60;Operatore_143;Fornitore_10;Servizio_7;2025-06-26;2025-07-01;annullata;;
+Richiesta_595;Cliente_179;Operatore_304;Fornitore_479;Servizio_22;2024-06-02;2024-06-06;completata;429.4;3 stelle
+Richiesta_596;Cliente_101;Operatore_41;Fornitore_177;Servizio_17;2025-08-16;2025-08-21;completata;326.17;1 stella
+Richiesta_596;Cliente_101;Operatore_41;Fornitore_177;Servizio_17;2025-08-16;2025-08-21;completata;326.17;1 stella
+Richiesta_597;Cliente_384;Operatore_80;Fornitore_486;Servizio_20;2025-05-26;2025-05-30;completata;95.73;1 stella
+Richiesta_597;Cliente_384;Operatore_80;Fornitore_486;Servizio_20;2025-05-26;2025-05-30;completata;95.73;1 stella
+Richiesta_598;Cliente_85;Operatore_160;Fornitore_94;Servizio_28;2024-10-15;2024-10-19;completata;20.55;4 stelle
+Richiesta_599;Cliente_306;Operatore_257;Fornitore_441;Servizio_21;2024-09-09;2024-09-13;completata;76.65;3 stelle
+Richiesta_600;Cliente_85;Operatore_141;Fornitore_110;Servizio_27;2024-08-29;2024-09-02;completata;133.62;4 stelle

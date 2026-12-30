@@ -1,0 +1,473 @@
+ID_cliente;nome_cliente;città;regione;data_iscrizione
+1;cliente_1;pesaro;marche;07-08-2024
+2;cliente_2;ravenna;emilia-romagna;30-08-2025
+3;cliente_3;bologna;emilia-romagna;12-08-2025
+4;cliente_4;ragusa;sicilia;29-07-2023
+5;cliente_5;forlì;emilia-romagna;30-07-2025
+6;cliente_6;vicenza;veneto;04-12-2025
+7;cliente_7;palermo;sicilia;08-04-2024
+8;cliente_8;novara;piemonte;22-01-2023
+9;cliente_9;firenze;toscana;02-08-2024
+10;cliente_10;udine;friuli-venezia giulia;29-03-2024
+11;cliente_12;avellino;campania;08-08-2024
+12;cliente_13;carbonia;sardegna;27-06-2023
+13;cliente_15;genova;liguria;14-12-2025
+14;cliente_16;perugia;umbria;22-05-2025
+15;cliente_17;crotone;calabria;06-03-2023
+16;cliente_18;udine;friuli-venezia giulia;11-07-2023
+17;cliente_19;reggio emilia;emilia-romagna;12-07-2024
+18;cliente_20;messina;sicilia;27-03-2025
+19;cliente_21;varese;lombardia;16-08-2024
+20;cliente_22;ragusa;sicilia;16-03-2024
+21;cliente_23;teramo;abruzzo;14-01-2023
+22;cliente_24;rimini;emilia-romagna;08-09-2024
+23;cliente_25;lecce;puglia;19-03-2024
+24;cliente_26;piacenza;emilia-romagna;03-10-2025
+25;cliente_27;bologna;emilia-romagna;09-01-2023
+26;cliente_28;frosinone;lazio;26-06-2023
+27;cliente_29;messina;sicilia;28-07-2023
+28;cliente_30;avellino;campania;25-06-2023
+29;cliente_31;pescara;abruzzo;14-02-2025
+30;cliente_32;latina;lazio;08-08-2025
+31;cliente_33;cosenza;calabria;07-08-2023
+32;cliente_34;rimini;emilia-romagna;03-05-2024
+33;cliente_35;salerno;campania;02-12-2025
+34;cliente_36;firenze;toscana;27-02-2025
+35;cliente_37;roma;lazio;23-08-2025
+36;cliente_38;l'aquila;abruzzo;17-05-2025
+37;cliente_39;ferrara;emilia-romagna;13-08-2025
+38;cliente_40;messina;sicilia;29-03-2024
+39;cliente_41;padova;veneto;01-05-2025
+40;cliente_42;cuneo;piemonte;28-08-2025
+41;cliente_43;salerno;campania;27-08-2025
+42;cliente_44;milano;lombardia;18-09-2023
+43;cliente_45;terni;umbria;11-03-2024
+44;cliente_46;barletta;puglia;19-06-2023
+45;cliente_47;pavia;lombardia;12-04-2025
+46;cliente_48;grosseto;toscana;06-07-2023
+47;cliente_49;fermo;marche;10-04-2025
+48;cliente_51;pisa;toscana;09-05-2024
+49;cliente_52;perugia;umbria;14-07-2024
+50;cliente_53;ancona;marche;09-03-2024
+51;cliente_54;grosseto;toscana;12-05-2023
+52;cliente_55;asti;piemonte;11-07-2025
+53;cliente_56;cagliari;sardegna;13-08-2023
+54;cliente_57;cosenza;calabria;10-07-2023
+55;cliente_58;ferrara;emilia-romagna;05-05-2024
+56;cliente_59;ferrara;emilia-romagna;28-08-2024
+57;cliente_60;l'aquila;abruzzo;20-09-2023
+58;cliente_61;caltanissetta;sicilia;01-10-2024
+59;cliente_62;terni;umbria;16-04-2024
+60;cliente_63;vicenza;veneto;19-12-2024
+61;cliente_64;brescia;lombardia;22-12-2024
+62;cliente_65;pistoia;toscana;16-01-2024
+63;cliente_66;monza;lombardia;03-07-2023
+64;cliente_67;pesaro;marche;26-08-2024
+65;cliente_68;matera;basilicata;16-09-2023
+66;cliente_69;lecce;puglia;31-08-2023
+67;cliente_70;prato;toscana;07-12-2024
+68;cliente_71;lecco;lombardia;22-09-2024
+69;cliente_72;teramo;abruzzo;27-01-2023
+70;cliente_73;sondrio;lombardia;07-03-2023
+71;cliente_74;arezzo;toscana;14-02-2025
+72;cliente_75;trento;trentino-alto adige;12-08-2025
+73;cliente_76;crotone;calabria;28-12-2025
+74;cliente_77;novara;piemonte;17-06-2023
+75;cliente_78;reggio calabria;calabria;02-11-2024
+76;cliente_79;treviso;veneto;25-05-2024
+77;cliente_80;rimini;emilia-romagna;22-04-2025
+78;cliente_81;ravenna;emilia-romagna;20-10-2024
+79;cliente_82;cremona;lombardia;11-06-2023
+80;cliente_84;catanzaro;calabria;24-12-2023
+81;cliente_85;foggia;puglia;13-12-2023
+82;cliente_86;pisa;toscana;23-04-2024
+83;cliente_87;messina;sicilia;20-08-2023
+84;cliente_88;ancona;marche;01-07-2025
+85;cliente_89;pesaro;marche;04-09-2023
+86;cliente_90;pistoia;toscana;30-07-2023
+87;cliente_91;siena;toscana;08-08-2024
+88;cliente_92;asti;piemonte;07-08-2024
+89;cliente_93;reggio calabria;calabria;06-08-2023
+90;cliente_94;pistoia;toscana;15-06-2025
+91;cliente_95;cremona;lombardia;02-03-2023
+92;cliente_96;bergamo;lombardia;01-04-2025
+93;cliente_97;messina;sicilia;27-03-2023
+94;cliente_98;novara;piemonte;11-04-2025
+95;cliente_99;brindisi;puglia;06-06-2025
+96;cliente_100;catanzaro;calabria;12-08-2023
+97;cliente_101;fermo;marche;15-05-2024
+98;cliente_102;lodi;lombardia;07-06-2024
+99;cliente_103;grosseto;toscana;01-07-2024
+100;cliente_104;benevento;campania;09-08-2024
+101;cliente_105;asti;piemonte;26-12-2024
+102;cliente_106;firenze;toscana;05-12-2025
+103;cliente_107;lucca;toscana;02-04-2025
+104;cliente_108;pisa;toscana;26-10-2025
+105;cliente_109;foggia;puglia;09-08-2024
+106;cliente_110;pistoia;toscana;02-07-2023
+107;cliente_111;treviso;veneto;19-01-2024
+108;cliente_112;monza;lombardia;30-07-2024
+109;cliente_113;ancona;marche;11-08-2024
+110;cliente_114;novara;piemonte;04-02-2025
+111;cliente_115;biella;piemonte;11-12-2024
+112;cliente_116;viterbo;lazio;19-10-2024
+113;cliente_117;pistoia;toscana;17-04-2024
+114;cliente_118;bergamo;lombardia;22-01-2024
+115;cliente_120;novara;piemonte;07-08-2023
+116;cliente_121;livorno;toscana;02-04-2025
+117;cliente_122;biella;piemonte;10-08-2025
+118;cliente_123;vicenza;veneto;17-04-2024
+119;cliente_124;roma;lazio;08-08-2023
+120;cliente_125;brescia;lombardia;04-04-2025
+121;cliente_126;trapani;sicilia;09-01-2024
+122;cliente_127;bolzano;trentino-alto adige;12-08-2024
+123;cliente_128;perugia;umbria;20-10-2024
+124;cliente_129;cagliari;sardegna;09-05-2024
+125;cliente_130;torino;piemonte;10-02-2025
+126;cliente_131;catanzaro;calabria;08-11-2025
+127;cliente_132;macerata;marche;13-01-2023
+128;cliente_133;udine;friuli-venezia giulia;19-01-2024
+129;cliente_134;lucca;toscana;06-05-2024
+130;cliente_135;sondrio;lombardia;02-05-2024
+131;cliente_136;campobasso;molise;23-03-2023
+132;cliente_137;matera;basilicata;13-05-2025
+133;cliente_138;como;lombardia;25-08-2024
+134;cliente_140;teramo;abruzzo;03-08-2023
+135;cliente_141;arezzo;toscana;24-12-2025
+136;cliente_142;ragusa;sicilia;11-10-2024
+137;cliente_143;ascoli piceno;marche;30-08-2023
+138;cliente_144;venezia;veneto;18-07-2023
+139;cliente_145;agrigento;sicilia;22-08-2025
+140;cliente_146;trapani;sicilia;05-05-2025
+141;cliente_148;roma;lazio;24-05-2025
+142;cliente_149;salerno;campania;07-11-2025
+143;cliente_150;crotone;calabria;12-04-2025
+144;cliente_151;potenza;basilicata;30-12-2025
+145;cliente_153;forlì;emilia-romagna;11-12-2025
+146;cliente_154;modena;emilia-romagna;05-01-2023
+147;cliente_155;isernia;molise;21-08-2024
+148;cliente_156;palermo;sicilia;02-08-2023
+149;cliente_157;catania;sicilia;26-11-2025
+150;cliente_158;cosenza;calabria;22-08-2024
+151;cliente_159;palermo;sicilia;26-01-2024
+152;cliente_160;macerata;marche;06-09-2024
+153;cliente_162;salerno;campania;23-11-2024
+154;cliente_163;roma;lazio;21-12-2025
+155;cliente_164;ascoli piceno;marche;09-03-2023
+156;cliente_165;rovigo;veneto;29-03-2025
+157;cliente_166;firenze;toscana;01-05-2024
+158;cliente_167;ascoli piceno;marche;03-04-2025
+159;cliente_168;pordenone;friuli-venezia giulia;15-01-2023
+160;cliente_169;chieti;abruzzo;13-08-2023
+161;cliente_170;pisa;toscana;22-08-2025
+162;cliente_172;prato;toscana;12-06-2023
+163;cliente_173;matera;basilicata;08-08-2023
+164;cliente_174;lucca;toscana;01-12-2025
+165;cliente_175;messina;sicilia;14-12-2025
+166;cliente_176;torino;piemonte;10-04-2025
+167;cliente_177;arezzo;toscana;30-11-2024
+168;cliente_178;oristano;sardegna;18-11-2025
+169;cliente_179;oristano;sardegna;07-01-2023
+170;cliente_180;sassari;sardegna;16-12-2024
+171;cliente_181;prato;toscana;04-06-2023
+172;cliente_182;avellino;campania;09-03-2024
+173;cliente_183;salerno;campania;10-01-2024
+174;cliente_184;sondrio;lombardia;16-08-2024
+175;cliente_185;varese;lombardia;17-08-2023
+176;cliente_186;palermo;sicilia;07-03-2024
+177;cliente_187;treviso;veneto;14-03-2023
+178;cliente_188;rovigo;veneto;23-12-2025
+179;cliente_189;livorno;toscana;29-08-2024
+180;cliente_190;biella;piemonte;05-09-2024
+181;cliente_191;biella;piemonte;30-04-2025
+182;cliente_192;sondrio;lombardia;01-11-2024
+183;cliente_193;vicenza;veneto;28-10-2023
+184;cliente_194;lecce;puglia;19-02-2025
+185;cliente_195;lodi;lombardia;28-04-2024
+186;cliente_196;palermo;sicilia;07-05-2024
+187;cliente_197;trieste;friuli-venezia giulia;01-07-2023
+188;cliente_198;nuoro;sardegna;06-02-2025
+189;cliente_199;matera;basilicata;07-05-2024
+190;cliente_200;potenza;basilicata;13-08-2023
+191;cliente_202;pordenone;friuli-venezia giulia;04-08-2023
+192;cliente_203;gorizia;friuli-venezia giulia;10-07-2023
+193;cliente_204;ancona;marche;19-02-2025
+194;cliente_205;palermo;sicilia;13-12-2025
+195;cliente_206;isernia;molise;06-12-2025
+196;cliente_207;fermo;marche;09-12-2025
+197;cliente_208;cuneo;piemonte;09-09-2023
+198;cliente_209;isernia;molise;22-02-2024
+199;cliente_211;lecco;lombardia;17-04-2024
+200;cliente_212;avellino;campania;20-12-2025
+201;cliente_213;prato;toscana;07-09-2024
+202;cliente_214;la spezia;liguria;21-03-2023
+203;cliente_215;isernia;molise;23-03-2024
+204;cliente_216;milano;lombardia;16-11-2025
+205;cliente_217;salerno;campania;28-04-2025
+206;cliente_218;pisa;toscana;19-08-2023
+207;cliente_219;perugia;umbria;17-06-2023
+208;cliente_220;milano;lombardia;11-12-2024
+209;cliente_221;rovigo;veneto;10-04-2025
+210;cliente_222;pescara;abruzzo;25-04-2024
+211;cliente_223;verona;veneto;21-06-2023
+212;cliente_224;milano;lombardia;05-04-2025
+213;cliente_225;trieste;friuli-venezia giulia;28-01-2023
+214;cliente_226;oristano;sardegna;13-12-2024
+215;cliente_227;venezia;veneto;14-07-2023
+216;cliente_228;catanzaro;calabria;17-07-2024
+217;cliente_229;forlì;emilia-romagna;28-04-2025
+218;cliente_230;trento;trentino-alto adige;15-11-2025
+219;cliente_231;forlì;emilia-romagna;10-12-2024
+220;cliente_233;rovigo;veneto;03-11-2025
+221;cliente_234;avellino;campania;19-11-2024
+222;cliente_235;arezzo;toscana;09-08-2023
+223;cliente_236;padova;veneto;01-08-2025
+224;cliente_237;macerata;marche;23-02-2025
+225;cliente_238;vibo valentia;calabria;04-02-2024
+226;cliente_239;taranto;puglia;02-07-2023
+227;cliente_240;bari;puglia;20-12-2025
+228;cliente_241;foggia;puglia;23-08-2023
+229;cliente_243;l'aquila;abruzzo;16-08-2024
+230;cliente_244;forlì;emilia-romagna;10-04-2024
+231;cliente_245;ragusa;sicilia;03-07-2023
+232;cliente_246;potenza;basilicata;26-04-2024
+233;cliente_247;pistoia;toscana;09-04-2025
+234;cliente_248;messina;sicilia;29-06-2023
+235;cliente_249;rimini;emilia-romagna;26-12-2025
+236;cliente_250;palermo;sicilia;06-10-2023
+237;cliente_251;ferrara;emilia-romagna;30-07-2023
+238;cliente_252;trieste;friuli-venezia giulia;22-02-2024
+239;cliente_253;varese;lombardia;03-08-2024
+240;cliente_254;varese;lombardia;29-12-2024
+241;cliente_255;campobasso;molise;02-04-2025
+242;cliente_256;bergamo;lombardia;24-11-2025
+243;cliente_257;ferrara;emilia-romagna;03-03-2024
+244;cliente_258;venezia;veneto;03-08-2025
+245;cliente_259;chieti;abruzzo;18-10-2025
+246;cliente_260;roma;lazio;06-02-2025
+247;cliente_261;catanzaro;calabria;30-12-2025
+248;cliente_262;udine;friuli-venezia giulia;22-01-2024
+249;cliente_263;udine;friuli-venezia giulia;21-03-2024
+250;cliente_264;livorno;toscana;08-09-2025
+251;cliente_265;grosseto;toscana;08-10-2025
+252;cliente_266;caltanissetta;sicilia;09-04-2025
+253;cliente_267;firenze;toscana;17-10-2024
+254;cliente_268;macerata;marche;18-07-2023
+255;cliente_269;ragusa;sicilia;25-01-2024
+256;cliente_270;reggio emilia;emilia-romagna;26-01-2024
+257;cliente_271;parma;emilia-romagna;09-12-2025
+258;cliente_272;bergamo;lombardia;25-02-2025
+259;cliente_273;taranto;puglia;14-07-2023
+260;cliente_274;viterbo;lazio;28-06-2023
+261;cliente_275;taranto;puglia;19-02-2024
+262;cliente_277;forlì;emilia-romagna;04-11-2025
+263;cliente_278;lodi;lombardia;16-10-2025
+264;cliente_279;vibo valentia;calabria;27-03-2024
+265;cliente_280;frosinone;lazio;09-01-2023
+266;cliente_281;ancona;marche;15-12-2024
+267;cliente_282;roma;lazio;21-08-2023
+268;cliente_283;sassari;sardegna;27-08-2024
+269;cliente_284;siracusa;sicilia;22-09-2024
+270;cliente_286;alessandria;piemonte;22-01-2023
+271;cliente_287;isernia;molise;09-11-2025
+272;cliente_288;lecco;lombardia;15-12-2025
+273;cliente_289;lodi;lombardia;12-12-2024
+274;cliente_290;imperia;liguria;10-12-2025
+275;cliente_291;firenze;toscana;13-05-2024
+276;cliente_292;monza;lombardia;09-08-2023
+277;cliente_293;vicenza;veneto;25-03-2025
+278;cliente_294;milano;lombardia;10-08-2025
+279;cliente_295;matera;basilicata;10-03-2024
+280;cliente_296;vercelli;piemonte;20-08-2025
+281;cliente_297;padova;veneto;22-07-2023
+282;cliente_298;fermo;marche;17-10-2024
+283;cliente_299;roma;lazio;11-08-2025
+284;cliente_300;pisa;toscana;07-03-2023
+285;cliente_301;terni;umbria;13-07-2023
+286;cliente_302;brescia;lombardia;14-04-2025
+287;cliente_303;foggia;puglia;26-07-2023
+288;cliente_304;trento;trentino-alto adige;17-08-2024
+289;cliente_305;siracusa;sicilia;09-07-2023
+290;cliente_306;varese;lombardia;25-04-2024
+291;cliente_307;isernia;molise;03-04-2024
+292;cliente_308;massa;toscana;01-12-2025
+293;cliente_309;alessandria;piemonte;26-12-2025
+294;cliente_310;pistoia;toscana;20-03-2024
+295;cliente_311;pordenone;friuli-venezia giulia;28-03-2025
+296;cliente_312;teramo;abruzzo;04-01-2025
+297;cliente_314;teramo;abruzzo;23-04-2024
+298;cliente_315;verbania;piemonte;17-12-2025
+299;cliente_316;catania;sicilia;09-11-2025
+300;cliente_317;modena;emilia-romagna;28-03-2024
+301;cliente_318;parma;emilia-romagna;30-10-2025
+302;cliente_319;gorizia;friuli-venezia giulia;10-08-2023
+303;cliente_320;lodi;lombardia;20-07-2023
+304;cliente_321;sondrio;lombardia;12-04-2024
+305;cliente_322;chieti;abruzzo;30-05-2024
+306;cliente_323;como;lombardia;21-04-2025
+307;cliente_325;rovigo;veneto;15-07-2024
+308;cliente_326;treviso;veneto;07-04-2025
+309;cliente_327;bologna;emilia-romagna;18-04-2024
+310;cliente_328;latina;lazio;08-08-2023
+311;cliente_329;lucca;toscana;06-05-2024
+312;cliente_330;gorizia;friuli-venezia giulia;23-04-2024
+313;cliente_331;aosta;valle d'aosta;25-12-2024
+314;cliente_332;savona;liguria;09-05-2024
+315;cliente_333;venezia;veneto;07-10-2024
+316;cliente_335;trieste;friuli-venezia giulia;01-02-2025
+317;cliente_336;monza;lombardia;19-03-2025
+318;cliente_337;belluno;veneto;17-05-2024
+319;cliente_338;vicenza;veneto;11-08-2024
+320;cliente_339;forlì;emilia-romagna;23-04-2024
+321;cliente_340;frosinone;lazio;31-03-2024
+322;cliente_341;gorizia;friuli-venezia giulia;13-12-2024
+323;cliente_342;bari;puglia;30-08-2025
+324;cliente_343;latina;lazio;15-07-2024
+325;cliente_344;campobasso;molise;15-03-2025
+326;cliente_345;sassari;sardegna;05-01-2024
+327;cliente_346;enna;sicilia;14-11-2025
+328;cliente_347;fermo;marche;15-04-2025
+329;cliente_348;pistoia;toscana;30-06-2023
+330;cliente_349;siena;toscana;25-07-2024
+331;cliente_350;isernia;molise;20-08-2025
+332;cliente_351;agrigento;sicilia;26-04-2023
+333;cliente_352;rovigo;veneto;21-08-2024
+334;cliente_353;cagliari;sardegna;11-05-2025
+335;cliente_354;biella;piemonte;20-04-2025
+336;cliente_355;perugia;umbria;11-04-2024
+337;cliente_356;latina;lazio;16-03-2024
+338;cliente_357;prato;toscana;25-10-2023
+339;cliente_360;cremona;lombardia;15-08-2023
+340;cliente_361;lodi;lombardia;15-04-2024
+341;cliente_362;cremona;lombardia;14-05-2025
+342;cliente_363;verbania;piemonte;01-02-2025
+343;cliente_364;parma;emilia-romagna;05-04-2025
+344;cliente_365;teramo;abruzzo;21-04-2025
+345;cliente_367;terni;umbria;16-08-2023
+346;cliente_369;carbonia;sardegna;12-12-2025
+347;cliente_370;ascoli piceno;marche;10-08-2025
+348;cliente_372;pesaro;marche;27-02-2024
+349;cliente_373;nuoro;sardegna;14-10-2024
+350;cliente_374;enna;sicilia;03-10-2024
+351;cliente_375;pistoia;toscana;15-08-2024
+352;cliente_376;brindisi;puglia;05-04-2025
+353;cliente_377;benevento;campania;04-08-2024
+354;cliente_379;caltanissetta;sicilia;09-04-2024
+355;cliente_380;lucca;toscana;26-07-2023
+356;cliente_381;bologna;emilia-romagna;09-06-2023
+357;cliente_382;palermo;sicilia;29-08-2023
+358;cliente_383;fermo;marche;25-03-2023
+359;cliente_384;nuoro;sardegna;06-04-2025
+360;cliente_385;reggio emilia;emilia-romagna;28-07-2023
+361;cliente_386;latina;lazio;07-04-2024
+362;cliente_387;verona;veneto;20-01-2024
+363;cliente_388;cagliari;sardegna;28-12-2025
+364;cliente_389;cagliari;sardegna;24-03-2024
+365;cliente_390;foggia;puglia;05-01-2024
+366;cliente_391;mantova;lombardia;15-08-2023
+367;cliente_392;lecco;lombardia;27-12-2024
+368;cliente_393;venezia;veneto;17-07-2023
+369;cliente_394;catanzaro;calabria;18-08-2023
+370;cliente_395;vibo valentia;calabria;03-06-2023
+371;cliente_396;ragusa;sicilia;16-08-2023
+372;cliente_397;avellino;campania;30-05-2025
+373;cliente_398;caserta;campania;02-12-2024
+374;cliente_399;gorizia;friuli-venezia giulia;03-04-2024
+375;cliente_400;pordenone;friuli-venezia giulia;10-07-2023
+376;cliente_401;padova;veneto;12-02-2025
+377;cliente_402;ferrara;emilia-romagna;08-08-2024
+378;cliente_403;fermo;marche;10-07-2023
+379;cliente_404;pisa;toscana;15-09-2025
+380;cliente_405;brindisi;puglia;29-08-2023
+381;cliente_406;trieste;friuli-venezia giulia;11-06-2023
+382;cliente_407;ancona;marche;18-05-2024
+383;cliente_408;verona;veneto;27-04-2024
+384;cliente_409;trieste;friuli-venezia giulia;13-01-2023
+385;cliente_410;catania;sicilia;23-05-2024
+386;cliente_411;pavia;lombardia;01-05-2025
+387;cliente_412;campobasso;molise;31-05-2023
+388;cliente_413;caserta;campania;18-09-2024
+389;cliente_414;torino;piemonte;21-07-2023
+390;cliente_415;cagliari;sardegna;17-04-2025
+391;cliente_416;bologna;emilia-romagna;19-10-2024
+392;cliente_417;cuneo;piemonte;12-03-2025
+393;cliente_418;massa;toscana;05-12-2023
+394;cliente_419;pesaro;marche;14-08-2023
+395;cliente_420;benevento;campania;27-03-2023
+396;cliente_421;lecce;puglia;04-07-2023
+397;cliente_422;venezia;veneto;13-06-2025
+398;cliente_423;pesaro;marche;03-12-2025
+399;cliente_424;foggia;puglia;17-08-2023
+400;cliente_425;como;lombardia;29-07-2024
+401;cliente_426;cremona;lombardia;24-07-2023
+402;cliente_427;torino;piemonte;12-10-2023
+403;cliente_428;chieti;abruzzo;29-01-2024
+404;cliente_429;crotone;calabria;08-02-2023
+405;cliente_430;venezia;veneto;16-01-2024
+406;cliente_431;la spezia;liguria;05-08-2024
+407;cliente_432;massa;toscana;22-04-2024
+408;cliente_433;belluno;veneto;20-11-2025
+409;cliente_434;bolzano;trentino-alto adige;11-02-2025
+410;cliente_435;foggia;puglia;29-03-2023
+411;cliente_437;sondrio;lombardia;27-09-2024
+412;cliente_438;monza;lombardia;07-04-2024
+413;cliente_439;piacenza;emilia-romagna;26-04-2024
+414;cliente_440;trento;trentino-alto adige;10-11-2024
+415;cliente_441;pordenone;friuli-venezia giulia;16-12-2024
+416;cliente_442;cuneo;piemonte;11-12-2024
+417;cliente_443;brescia;lombardia;07-12-2025
+418;cliente_444;caltanissetta;sicilia;12-09-2023
+419;cliente_445;nuoro;sardegna;21-08-2025
+420;cliente_446;macerata;marche;31-01-2024
+421;cliente_447;bergamo;lombardia;25-12-2025
+422;cliente_448;trento;trentino-alto adige;28-11-2024
+423;cliente_449;taranto;puglia;03-08-2023
+424;cliente_450;caserta;campania;30-05-2024
+425;cliente_451;caltanissetta;sicilia;27-12-2025
+426;cliente_452;genova;liguria;11-11-2025
+427;cliente_453;matera;basilicata;30-04-2025
+428;cliente_454;pordenone;friuli-venezia giulia;23-08-2023
+429;cliente_455;frosinone;lazio;19-04-2024
+430;cliente_456;crotone;calabria;28-07-2023
+431;cliente_457;trento;trentino-alto adige;22-07-2023
+432;cliente_459;treviso;veneto;23-08-2023
+433;cliente_460;alessandria;piemonte;16-04-2025
+434;cliente_461;trieste;friuli-venezia giulia;08-05-2024
+435;cliente_462;mantova;lombardia;09-04-2024
+436;cliente_463;siracusa;sicilia;15-08-2024
+437;cliente_464;taranto;puglia;27-12-2025
+438;cliente_465;carbonia;sardegna;12-03-2023
+439;cliente_466;terni;umbria;20-08-2025
+440;cliente_467;rovigo;veneto;16-07-2024
+441;cliente_468;agrigento;sicilia;07-04-2024
+442;cliente_469;messina;sicilia;02-07-2023
+443;cliente_470;bolzano;trentino-alto adige;06-11-2024
+444;cliente_471;trapani;sicilia;19-08-2024
+445;cliente_472;trieste;friuli-venezia giulia;26-11-2025
+446;cliente_473;pisa;toscana;03-12-2025
+447;cliente_474;torino;piemonte;03-07-2023
+448;cliente_475;pisa;toscana;29-06-2025
+449;cliente_476;verona;veneto;27-11-2025
+450;cliente_477;palermo;sicilia;10-10-2023
+451;cliente_478;lecco;lombardia;14-07-2023
+452;cliente_479;caltanissetta;sicilia;28-04-2025
+453;cliente_480;bari;puglia;22-05-2025
+454;cliente_481;monza;lombardia;12-03-2024
+455;cliente_482;teramo;abruzzo;03-07-2023
+456;cliente_483;monza;lombardia;15-08-2023
+457;cliente_484;milano;lombardia;07-04-2024
+458;cliente_485;nuoro;sardegna;09-01-2023
+459;cliente_486;trapani;sicilia;09-07-2023
+460;cliente_487;pesaro;marche;13-09-2023
+461;cliente_488;arezzo;toscana;25-11-2025
+462;cliente_489;isernia;molise;30-05-2024
+463;cliente_490;nuoro;sardegna;05-11-2025
+464;cliente_491;prato;toscana;12-08-2024
+465;cliente_492;belluno;veneto;27-12-2025
+466;cliente_493;perugia;umbria;02-09-2024
+467;cliente_494;sassari;sardegna;16-08-2024
+468;cliente_495;oristano;sardegna;15-12-2025
+469;cliente_496;chieti;abruzzo;07-02-2025
+470;cliente_498;ragusa;sicilia;22-04-2025
+471;cliente_499;bari;puglia;16-12-2025
+472;cliente_500;salerno;campania;12-12-2025

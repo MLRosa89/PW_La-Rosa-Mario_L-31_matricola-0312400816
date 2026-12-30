@@ -1,0 +1,33 @@
+﻿numero_servizio;servizio;durata_media;costo_medio;unita_di_riferimento
+Servizio_1;taglio prato;2;30;giardino di 50 mq
+Servizio_2;travaso piante;1,5;35;pianta
+Servizio_3;piantumazione;3;70;albero
+Servizio_4;irrigazione/innaffiatura;1;15;giardino di 50 mq
+Servizio_5;pulizia giardino;4;50;giardino di 50 mq
+Servizio_6;potatura alberi sotto i 5 metri;1,5;80;albero
+Servizio_7;potatura alberi sopra i 5 metri;4;450;albero
+Servizio_8;potatura alberi caduti;4;350;albero
+Servizio_9;taglio prato;2;30;giardino di 50 mq
+Servizio_10;travaso piante;1,5;35;pianta
+Servizio_11;piantumazione;3;70;albero
+Servizio_12;irrigazione/innaffiatura;1;15;giardino di 50 mq
+Servizio_13;pulizia giardino;4;50;giardino di 50 mq
+Servizio_14;progettazione tecnica del giardino;24;500;giardino di 50 mq
+Servizio_15;progettazione del verde;18;360;giardino di 50 mq
+Servizio_16;realizzazione impianto di irrigazione;16;350;giardino di 50 mq
+Servizio_17;realizzazione impianto elettrico da esterno;10;300;giardino di 50 mq
+Servizio_18;manutenzione impianto di irrigazione;2;40;giardino di 50 mq
+Servizio_19;manutenzione impianto elettrico da esterno;1,5;35;giardino di 50 mq
+Servizio_20;trattamento con fitosanitari (parassiti);2;40;giardino di 50 mq
+Servizio_21;disinfestazione da insetti;2;70;giardino di 50 mq
+Servizio_22;disinfestazione da piccoli animali;2;120;giardino di 50 mq
+Servizio_23;smaltimento rifiuti da giardinaggio;2;40;giardino di 50 mq
+Servizio_24;vendita piante;0,5;20;singolo articolo
+Servizio_25;vendita alberi;0,5;120;singolo articolo
+Servizio_26;vendita vasi;0,5;20;singolo articolo
+Servizio_27;vendita prodotti per il giardinaggio;0,5;50;singolo articolo
+Servizio_28;vendita piante;0,5;20;singolo articolo
+Servizio_29;vendita vasi;0,5;20;singolo articolo
+Servizio_30;vendita prodotti per il giardinaggio;0,5;70;singolo articolo
+Servizio_31;vendita attrezzi per il giardinaggio;0,5;60;singolo articolo
+Servizio_32;vendita arredo da esterno;1;150;singolo articolo

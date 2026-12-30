@@ -1,0 +1,295 @@
+ID_operatore;nome_operatore;mansione
+1;operatore_1;architetto del verde
+2;operatore_2;agronomo
+3;operatore_3;assitenza clienti
+4;operatore_4;consulente
+5;operatore_5;architetto del verde
+6;operatore_6;coordinatore di progetto
+7;operatore_7;geometra
+8;operatore_8;consulente
+9;operatore_9;consulente
+10;operatore_10;consulente
+11;operatore_11;agronomo
+12;operatore_12;operatore front office
+13;operatore_13;consulente
+14;operatore_14;operatore front office
+15;operatore_15;coordinatore di progetto
+16;operatore_16;consulente
+17;operatore_17;consulente
+18;operatore_18;consulente
+19;operatore_19;assitenza clienti
+20;operatore_20;agronomo
+21;operatore_21;agronomo
+22;operatore_22;operatore front office
+23;operatore_23;consulente
+24;operatore_24;coordinatore di progetto
+25;operatore_25;agronomo
+26;operatore_26;geometra
+27;operatore_27;assitenza clienti
+28;operatore_29;architetto del verde
+29;operatore_30;coordinatore di progetto
+30;operatore_32;coordinatore di progetto
+31;operatore_33;architetto del verde
+32;operatore_34;operatore front office
+33;operatore_35;consulente
+34;operatore_36;agronomo
+35;operatore_37;operatore front office
+36;operatore_38;operatore front office
+37;operatore_39;architetto del verde
+38;operatore_40;operatore front office
+39;operatore_41;agronomo
+40;operatore_42;coordinatore di progetto
+41;operatore_43;consulente
+42;operatore_44;architetto del verde
+43;operatore_46;assitenza clienti
+44;operatore_47;consulente
+45;operatore_48;geometra
+46;operatore_49;operatore front office
+47;operatore_50;coordinatore di progetto
+48;operatore_51;consulente
+49;operatore_52;consulente
+50;operatore_53;consulente
+51;operatore_54;assitenza clienti
+52;operatore_55;consulente
+53;operatore_56;operatore front office
+54;operatore_57;operatore front office
+55;operatore_58;architetto del verde
+56;operatore_59;consulente
+57;operatore_60;operatore front office
+58;operatore_61;operatore front office
+59;operatore_62;operatore front office
+60;operatore_63;assitenza clienti
+61;operatore_64;assitenza clienti
+62;operatore_65;assitenza clienti
+63;operatore_66;consulente
+64;operatore_67;agronomo
+65;operatore_68;operatore front office
+66;operatore_69;assitenza clienti
+67;operatore_70;consulente
+68;operatore_71;geometra
+69;operatore_72;agronomo
+70;operatore_73;coordinatore di progetto
+71;operatore_74;assitenza clienti
+72;operatore_75;coordinatore di progetto
+73;operatore_76;operatore front office
+74;operatore_77;agronomo
+75;operatore_78;consulente
+76;operatore_79;consulente
+77;operatore_80;consulente
+78;operatore_81;consulente
+79;operatore_82;geometra
+80;operatore_83;consulente
+81;operatore_84;coordinatore di progetto
+82;operatore_85;assitenza clienti
+83;operatore_86;consulente
+84;operatore_87;geometra
+85;operatore_88;coordinatore di progetto
+86;operatore_89;geometra
+87;operatore_90;operatore front office
+88;operatore_91;geometra
+89;operatore_92;consulente
+90;operatore_93;operatore front office
+91;operatore_95;agronomo
+92;operatore_96;agronomo
+93;operatore_97;agronomo
+94;operatore_98;assitenza clienti
+95;operatore_99;geometra
+96;operatore_100;geometra
+97;operatore_101;assitenza clienti
+98;operatore_102;consulente
+99;operatore_103;agronomo
+100;operatore_104;geometra
+101;operatore_105;geometra
+102;operatore_106;geometra
+103;operatore_107;operatore front office
+104;operatore_108;consulente
+105;operatore_109;operatore front office
+106;operatore_110;assitenza clienti
+107;operatore_111;operatore front office
+108;operatore_112;coordinatore di progetto
+109;operatore_113;agronomo
+110;operatore_114;assitenza clienti
+111;operatore_115;operatore front office
+112;operatore_116;coordinatore di progetto
+113;operatore_117;operatore front office
+114;operatore_118;architetto del verde
+115;operatore_120;operatore front office
+116;operatore_121;architetto del verde
+117;operatore_122;agronomo
+118;operatore_123;architetto del verde
+119;operatore_124;operatore front office
+120;operatore_125;consulente
+121;operatore_126;assitenza clienti
+122;operatore_127;consulente
+123;operatore_128;coordinatore di progetto
+124;operatore_129;architetto del verde
+125;operatore_130;operatore front office
+126;operatore_131;consulente
+127;operatore_133;coordinatore di progetto
+128;operatore_134;coordinatore di progetto
+129;operatore_135;operatore front office
+130;operatore_137;assitenza clienti
+131;operatore_138;consulente
+132;operatore_139;assitenza clienti
+133;operatore_140;operatore front office
+134;operatore_141;consulente
+135;operatore_142;consulente
+136;operatore_143;consulente
+137;operatore_144;consulente
+138;operatore_145;assitenza clienti
+139;operatore_146;assitenza clienti
+140;operatore_147;architetto del verde
+141;operatore_148;operatore front office
+142;operatore_149;assitenza clienti
+143;operatore_150;coordinatore di progetto
+144;operatore_151;consulente
+145;operatore_152;operatore front office
+146;operatore_153;architetto del verde
+147;operatore_154;assitenza clienti
+148;operatore_155;consulente
+149;operatore_156;agronomo
+150;operatore_157;consulente
+151;operatore_158;operatore front office
+152;operatore_159;coordinatore di progetto
+153;operatore_160;agronomo
+154;operatore_161;consulente
+155;operatore_162;operatore front office
+156;operatore_163;consulente
+157;operatore_165;operatore front office
+158;operatore_166;consulente
+159;operatore_167;operatore front office
+160;operatore_168;operatore front office
+161;operatore_169;agronomo
+162;operatore_170;agronomo
+163;operatore_171;agronomo
+164;operatore_172;coordinatore di progetto
+165;operatore_173;coordinatore di progetto
+166;operatore_174;geometra
+167;operatore_175;consulente
+168;operatore_176;assitenza clienti
+169;operatore_177;consulente
+170;operatore_178;consulente
+171;operatore_179;assitenza clienti
+172;operatore_180;coordinatore di progetto
+173;operatore_182;assitenza clienti
+174;operatore_183;operatore front office
+175;operatore_184;assitenza clienti
+176;operatore_185;consulente
+177;operatore_186;operatore front office
+178;operatore_187;assitenza clienti
+179;operatore_188;agronomo
+180;operatore_189;operatore front office
+181;operatore_190;operatore front office
+182;operatore_191;operatore front office
+183;operatore_192;agronomo
+184;operatore_193;geometra
+185;operatore_194;assitenza clienti
+186;operatore_195;coordinatore di progetto
+187;operatore_196;operatore front office
+188;operatore_197;operatore front office
+189;operatore_198;consulente
+190;operatore_199;consulente
+191;operatore_200;operatore front office
+192;operatore_201;operatore front office
+193;operatore_202;assitenza clienti
+194;operatore_203;consulente
+195;operatore_205;operatore front office
+196;operatore_206;consulente
+197;operatore_207;operatore front office
+198;operatore_208;operatore front office
+199;operatore_209;coordinatore di progetto
+200;operatore_210;consulente
+201;operatore_211;coordinatore di progetto
+202;operatore_212;operatore front office
+203;operatore_213;architetto del verde
+204;operatore_214;agronomo
+205;operatore_215;assitenza clienti
+206;operatore_216;operatore front office
+207;operatore_217;coordinatore di progetto
+208;operatore_218;assitenza clienti
+209;operatore_219;operatore front office
+210;operatore_220;operatore front office
+211;operatore_221;assitenza clienti
+212;operatore_223;operatore front office
+213;operatore_224;coordinatore di progetto
+214;operatore_225;operatore front office
+215;operatore_226;consulente
+216;operatore_227;geometra
+217;operatore_228;assitenza clienti
+218;operatore_229;geometra
+219;operatore_230;coordinatore di progetto
+220;operatore_231;consulente
+221;operatore_233;consulente
+222;operatore_234;operatore front office
+223;operatore_235;consulente
+224;operatore_236;consulente
+225;operatore_237;coordinatore di progetto
+226;operatore_238;coordinatore di progetto
+227;operatore_239;assitenza clienti
+228;operatore_240;assitenza clienti
+229;operatore_241;geometra
+230;operatore_242;assitenza clienti
+231;operatore_243;agronomo
+232;operatore_244;operatore front office
+233;operatore_245;consulente
+234;operatore_246;agronomo
+235;operatore_247;agronomo
+236;operatore_248;assitenza clienti
+237;operatore_249;geometra
+238;operatore_250;architetto del verde
+239;operatore_251;architetto del verde
+240;operatore_252;geometra
+241;operatore_253;agronomo
+242;operatore_254;coordinatore di progetto
+243;operatore_255;consulente
+244;operatore_256;assitenza clienti
+245;operatore_257;coordinatore di progetto
+246;operatore_258;operatore front office
+247;operatore_259;consulente
+248;operatore_260;operatore front office
+249;operatore_261;agronomo
+250;operatore_262;agronomo
+251;operatore_263;coordinatore di progetto
+252;operatore_264;operatore front office
+253;operatore_265;assitenza clienti
+254;operatore_266;agronomo
+255;operatore_267;agronomo
+256;operatore_268;coordinatore di progetto
+257;operatore_269;operatore front office
+258;operatore_270;architetto del verde
+259;operatore_271;operatore front office
+260;operatore_272;operatore front office
+261;operatore_273;consulente
+262;operatore_274;coordinatore di progetto
+263;operatore_275;operatore front office
+264;operatore_276;assitenza clienti
+265;operatore_277;consulente
+266;operatore_279;agronomo
+267;operatore_280;coordinatore di progetto
+268;operatore_281;consulente
+269;operatore_282;assitenza clienti
+270;operatore_283;operatore front office
+271;operatore_284;assitenza clienti
+272;operatore_285;architetto del verde
+273;operatore_288;operatore front office
+274;operatore_289;coordinatore di progetto
+275;operatore_290;assitenza clienti
+276;operatore_292;coordinatore di progetto
+277;operatore_293;consulente
+278;operatore_294;coordinatore di progetto
+279;operatore_295;agronomo
+280;operatore_296;assitenza clienti
+281;operatore_297;operatore front office
+282;operatore_298;agronomo
+283;operatore_299;operatore front office
+284;operatore_300;operatore front office
+285;operatore_301;operatore front office
+286;operatore_302;assitenza clienti
+287;operatore_303;coordinatore di progetto
+288;operatore_304;assitenza clienti
+289;operatore_305;agronomo
+290;operatore_306;consulente
+291;operatore_307;operatore front office
+292;operatore_308;operatore front office
+293;operatore_309;assitenza clienti
+294;operatore_310;agronomo

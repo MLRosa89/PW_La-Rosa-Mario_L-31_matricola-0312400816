@@ -1,0 +1,551 @@
+nome_cliente;città;regione;data_iscrizione
+Cliente_1;Pesaro;Marche;2024-08-07
+Cliente_1;Pesaro;Marche;2024-08-07
+Cliente_2;Ravenna;Emilia-Romagna;2025-08-30
+Cliente_3;Bologna;Emilia-Romagna;2025-08-12
+Cliente_3;Bologna;Emilia-Romagna;2025-08-12
+Cliente_4;Ragusa;Sicilia;2023-07-29
+Cliente_5;Forlì;Emilia-Romagna;2025-07-30
+Cliente_6;Vicenza;Veneto;2025-12-04
+Cliente_7;Palermo;Sicilia;2024-04-08
+Cliente_8;Novara;Piemonte;2023-01-22
+Cliente_9;Firenze;Toscana;2024-08-02
+Cliente_10;Udine;Friuli-Venezia Giulia;2024-03-29
+Cliente_10;Udine;Friuli-Venezia Giulia;2024-03-29
+Cliente_11;;;
+Cliente_12;Avellino;Campania;2024-08-08
+Cliente_12;Avellino;Campania;2024-08-08
+Cliente_13;Carbonia;Sardegna;2023-06-27
+Cliente_14;;;
+Cliente_15;Genova;Liguria;2025-12-14
+Cliente_16;Perugia;Umbria;2025-05-22
+Cliente_17;Crotone;Calabria;2023-03-06
+Cliente_18;Udine;Friuli-Venezia Giulia;2023-07-11
+Cliente_19;Reggio Emilia;Emilia-Romagna;2024-07-12
+Cliente_20;Messina;Sicilia;2025-03-27
+Cliente_21;Varese;Lombardia;2024-08-16
+Cliente_22;Ragusa;Sicilia;2024-03-16
+Cliente_23;Teramo;Abruzzo;2023-01-14
+Cliente_23;Teramo;Abruzzo;2023-01-14
+Cliente_24;Rimini;Emilia-Romagna;2024-09-08
+Cliente_25;Lecce;Puglia;2024-03-19
+Cliente_26;Piacenza;Emilia-Romagna;2025-10-03
+Cliente_27;Bologna;Emilia-Romagna;2023-01-09
+Cliente_28;Frosinone;Lazio;2023-06-26
+Cliente_29;Messina;Sicilia;2023-07-28
+Cliente_30;Avellino;Campania;2023-06-25
+Cliente_31;Pescara;Abruzzo;2025-02-14
+Cliente_31;Pescara;Abruzzo;2025-02-14
+Cliente_32;Latina;Lazio;2025-08-08
+Cliente_33;Cosenza;Calabria;2023-08-07
+Cliente_34;Rimini;Emilia-Romagna;2024-05-03
+Cliente_34;Rimini;Emilia-Romagna;2024-05-03
+Cliente_35;Salerno;Campania;2025-12-02
+Cliente_36;Firenze;Toscana;2025-02-27
+Cliente_37;Roma;Lazio;2025-08-23
+Cliente_38;L'Aquila;Abruzzo;2025-05-17
+Cliente_39;Ferrara;Emilia-Romagna;2025-08-13
+Cliente_40;Messina;Sicilia;2024-03-29
+Cliente_41;Padova;Veneto;2025-05-01
+Cliente_42;Cuneo;Piemonte;2025-08-28
+Cliente_43;Salerno;Campania;2025-08-27
+Cliente_44;Milano;Lombardia;2023-09-18
+Cliente_45;Terni;Umbria;2024-03-11
+Cliente_46;Barletta;Puglia;2023-06-19
+Cliente_47;Pavia;Lombardia;2025-04-12
+Cliente_48;Grosseto;Toscana;2023-07-06
+Cliente_49;Fermo;Marche;2025-04-10
+Cliente_50;;;
+Cliente_51;Pisa;Toscana;2024-05-09
+Cliente_52;Perugia;Umbria;2024-07-14
+Cliente_53;Ancona;Marche;2024-03-09
+Cliente_54;Grosseto;Toscana;2023-05-12
+Cliente_55;Asti;Piemonte;2025-07-11
+Cliente_56;Cagliari;Sardegna;2023-08-13
+Cliente_57;Cosenza;Calabria;2023-07-10
+Cliente_58;Ferrara;Emilia-Romagna;2024-05-05
+Cliente_59;Ferrara;Emilia-Romagna;2024-08-28
+Cliente_60;L'Aquila;Abruzzo;2023-09-20
+Cliente_61;Caltanissetta;Sicilia;2024-10-01
+Cliente_62;Terni;Umbria;2024-04-16
+Cliente_63;Vicenza;Veneto;2024-12-19
+Cliente_64;Brescia;Lombardia;2024-12-22
+Cliente_64;Brescia;Lombardia;2024-12-22
+Cliente_65;Pistoia;Toscana;2024-01-16
+Cliente_66;Monza;Lombardia;2023-07-03
+Cliente_67;Pesaro;Marche;2024-08-26
+Cliente_68;Matera;Basilicata;2023-09-16
+Cliente_69;Lecce;Puglia;2023-08-31
+Cliente_69;Lecce;Puglia;2023-08-31
+Cliente_70;Prato;Toscana;2024-12-07
+Cliente_71;Lecco;Lombardia;2024-09-22
+Cliente_71;Lecco;Lombardia;2024-09-22
+Cliente_72;Teramo;Abruzzo;2023-01-27
+Cliente_73;Sondrio;Lombardia;2023-03-07
+Cliente_74;Arezzo;Toscana;2025-02-14
+Cliente_74;Arezzo;Toscana;2025-02-14
+Cliente_75;Trento;Trentino-Alto Adige;2025-08-12
+Cliente_76;Crotone;Calabria;2025-12-28
+Cliente_77;Novara;Piemonte;2023-06-17
+Cliente_77;Novara;Piemonte;2023-06-17
+Cliente_78;Reggio Calabria;Calabria;2024-11-02
+Cliente_78;Reggio Calabria;Calabria;2024-11-02
+Cliente_79;Treviso;Veneto;2024-05-25
+Cliente_80;Rimini;Emilia-Romagna;2025-04-22
+Cliente_81;Ravenna;Emilia-Romagna;2024-10-20
+Cliente_82;Cremona;Lombardia;2023-06-11
+Cliente_83;;;
+Cliente_84;Catanzaro;Calabria;2023-12-24
+Cliente_85;Foggia;Puglia;2023-12-13
+Cliente_85;Foggia;Puglia;2023-12-13
+Cliente_86;Pisa;Toscana;2024-04-23
+Cliente_87;Messina;Sicilia;2023-08-20
+Cliente_88;Ancona;Marche;2025-07-01
+Cliente_89;Pesaro;Marche;2023-09-04
+Cliente_90;Pistoia;Toscana;2023-07-30
+Cliente_91;Siena;Toscana;2024-08-08
+Cliente_92;Asti;Piemonte;2024-08-07
+Cliente_93;Reggio Calabria;Calabria;2023-08-06
+Cliente_94;Pistoia;Toscana;2025-06-15
+Cliente_94;Pistoia;Toscana;2025-06-15
+Cliente_95;Cremona;Lombardia;2023-03-02
+Cliente_96;Bergamo;Lombardia;2025-04-01
+Cliente_97;Messina;Sicilia;2023-03-27
+Cliente_98;Novara;Piemonte;2025-04-11
+Cliente_99;Brindisi;Puglia;2025-06-06
+Cliente_100;Catanzaro;Calabria;2023-08-12
+Cliente_101;Fermo;Marche;2024-05-15
+Cliente_102;Lodi;Lombardia;2024-06-07
+Cliente_102;Lodi;Lombardia;2024-06-07
+Cliente_103;Grosseto;Toscana;2024-07-01
+Cliente_104;Benevento;Campania;2024-08-09
+Cliente_105;Asti;Piemonte;2024-12-26
+Cliente_105;Asti;Piemonte;2024-12-26
+Cliente_106;Firenze;Toscana;2025-12-05
+Cliente_107;Lucca;Toscana;2025-04-02
+Cliente_108;Pisa;Toscana;2025-10-26
+Cliente_109;Foggia;Puglia;2024-08-09
+Cliente_110;Pistoia;Toscana;2023-07-02
+Cliente_111;Treviso;Veneto;2024-01-19
+Cliente_112;Monza;Lombardia;2024-07-30
+Cliente_113;Ancona;Marche;2024-08-11
+Cliente_114;Novara;Piemonte;2025-02-04
+Cliente_115;Biella;Piemonte;2024-12-11
+Cliente_116;Viterbo;Lazio;2024-10-19
+Cliente_117;Pistoia;Toscana;2024-04-17
+Cliente_118;Bergamo;Lombardia;2024-01-22
+Cliente_119;;;
+Cliente_120;Novara;Piemonte;2023-08-07
+Cliente_121;Livorno;Toscana;2025-04-02
+Cliente_122;Biella;Piemonte;2025-08-10
+Cliente_123;Vicenza;Veneto;2024-04-17
+Cliente_124;Roma;Lazio;2023-08-08
+Cliente_125;Brescia;Lombardia;2025-04-04
+Cliente_125;Brescia;Lombardia;2025-04-04
+Cliente_126;Trapani;Sicilia;2024-01-09
+Cliente_127;Bolzano;Trentino-Alto Adige;2024-08-12
+Cliente_128;Perugia;Umbria;2024-10-20
+Cliente_129;Cagliari;Sardegna;2024-05-09
+Cliente_130;Torino;Piemonte;2025-02-10
+Cliente_131;Catanzaro;Calabria;2025-11-08
+Cliente_132;Macerata;Marche;2023-01-13
+Cliente_133;Udine;Friuli-Venezia Giulia;2024-01-19
+Cliente_134;Lucca;Toscana;2024-05-06
+Cliente_135;Sondrio;Lombardia;2024-05-02
+Cliente_136;Campobasso;Molise;2023-03-23
+Cliente_137;Matera;Basilicata;2025-05-13
+Cliente_138;Como;Lombardia;2024-08-25
+Cliente_139;;;
+Cliente_140;Teramo;Abruzzo;2023-08-03
+Cliente_141;Arezzo;Toscana;2025-12-24
+Cliente_142;Ragusa;Sicilia;2024-10-11
+Cliente_143;Ascoli Piceno;Marche;2023-08-30
+Cliente_144;Venezia;Veneto;2023-07-18
+Cliente_145;Agrigento;Sicilia;2025-08-22
+Cliente_146;Trapani;Sicilia;2025-05-05
+Cliente_147;;;
+Cliente_148;Roma;Lazio;2025-05-24
+Cliente_149;Salerno;Campania;2025-11-07
+Cliente_150;Crotone;Calabria;2025-04-12
+Cliente_151;Potenza;Basilicata;2025-12-30
+Cliente_152;;;
+Cliente_153;Forlì;Emilia-Romagna;2025-12-11
+Cliente_154;Modena;Emilia-Romagna;2023-01-05
+Cliente_155;Isernia;Molise;2024-08-21
+Cliente_156;Palermo;Sicilia;2023-08-02
+Cliente_156;Palermo;Sicilia;2023-08-02
+Cliente_157;Catania;Sicilia;2025-11-26
+Cliente_158;Cosenza;Calabria;2024-08-22
+Cliente_159;Palermo;Sicilia;2024-01-26
+Cliente_160;Macerata;Marche;2024-09-06
+Cliente_161;;;
+Cliente_162;Salerno;Campania;2024-11-23
+Cliente_163;Roma;Lazio;2025-12-21
+Cliente_164;Ascoli Piceno;Marche;2023-03-09
+Cliente_165;Rovigo;Veneto;2025-03-29
+Cliente_166;Firenze;Toscana;2024-05-01
+Cliente_167;Ascoli Piceno;Marche;2025-04-03
+Cliente_168;Pordenone;Friuli-Venezia Giulia;2023-01-15
+Cliente_169;Chieti;Abruzzo;2023-08-13
+Cliente_170;Pisa;Toscana;2025-08-22
+Cliente_171;;;
+Cliente_172;Prato;Toscana;2023-06-12
+Cliente_173;Matera;Basilicata;2023-08-08
+Cliente_174;Lucca;Toscana;2025-12-01
+Cliente_174;Lucca;Toscana;2025-12-01
+Cliente_175;Messina;Sicilia;2025-12-14
+Cliente_176;Torino;Piemonte;2025-04-10
+Cliente_177;Arezzo;Toscana;2024-11-30
+Cliente_178;Oristano;Sardegna;2025-11-18
+Cliente_179;Oristano;Sardegna;2023-01-07
+Cliente_180;Sassari;Sardegna;2024-12-16
+Cliente_181;Prato;Toscana;2023-06-04
+Cliente_182;Avellino;Campania;2024-03-09
+Cliente_183;Salerno;Campania;2024-01-10
+Cliente_184;Sondrio;Lombardia;2024-08-16
+Cliente_185;Varese;Lombardia;2023-08-17
+Cliente_186;Palermo;Sicilia;2024-03-07
+Cliente_186;Palermo;Sicilia;2024-03-07
+Cliente_187;Treviso;Veneto;2023-03-14
+Cliente_188;Rovigo;Veneto;2025-12-23
+Cliente_189;Livorno;Toscana;2024-08-29
+Cliente_190;Biella;Piemonte;2024-09-05
+Cliente_191;Biella;Piemonte;2025-04-30
+Cliente_192;Sondrio;Lombardia;2024-11-01
+Cliente_193;Vicenza;Veneto;2023-10-28
+Cliente_194;Lecce;Puglia;2025-02-19
+Cliente_195;Lodi;Lombardia;2024-04-28
+Cliente_195;Lodi;Lombardia;2024-04-28
+Cliente_196;Palermo;Sicilia;2024-05-07
+Cliente_197;Trieste;Friuli-Venezia Giulia;2023-07-01
+Cliente_198;Nuoro;Sardegna;2025-02-06
+Cliente_199;Matera;Basilicata;2024-05-07
+Cliente_200;Potenza;Basilicata;2023-08-13
+Cliente_201;;;
+Cliente_202;Pordenone;Friuli-Venezia Giulia;2023-08-04
+Cliente_203;Gorizia;Friuli-Venezia Giulia;2023-07-10
+Cliente_204;Ancona;Marche;2025-02-19
+Cliente_205;Palermo;Sicilia;2025-12-13
+Cliente_206;Isernia;Molise;2025-12-06
+Cliente_207;Fermo;Marche;2025-12-09
+Cliente_208;Cuneo;Piemonte;2023-09-09
+Cliente_209;Isernia;Molise;2024-02-22
+Cliente_210;;;
+Cliente_210;;;
+Cliente_211;Lecco;Lombardia;2024-04-17
+Cliente_212;Avellino;Campania;2025-12-20
+Cliente_212;Avellino;Campania;2025-12-20
+Cliente_213;Prato;Toscana;2024-09-07
+Cliente_214;La Spezia;Liguria;2023-03-21
+Cliente_215;Isernia;Molise;2024-03-23
+Cliente_216;Milano;Lombardia;2025-11-16
+Cliente_217;Salerno;Campania;2025-04-28
+Cliente_218;Pisa;Toscana;2023-08-19
+Cliente_219;Perugia;Umbria;2023-06-17
+Cliente_220;Milano;Lombardia;2024-12-11
+Cliente_221;Rovigo;Veneto;2025-04-10
+Cliente_222;Pescara;Abruzzo;2024-04-25
+Cliente_223;Verona;Veneto;2023-06-21
+Cliente_224;Milano;Lombardia;2025-04-05
+Cliente_225;Trieste;Friuli-Venezia Giulia;2023-01-28
+Cliente_226;Oristano;Sardegna;2024-12-13
+Cliente_227;Venezia;Veneto;2023-07-14
+Cliente_228;Catanzaro;Calabria;2024-07-17
+Cliente_229;Forlì;Emilia-Romagna;2025-04-28
+Cliente_230;Trento;Trentino-Alto Adige;2025-11-15
+Cliente_231;Forlì;Emilia-Romagna;2024-12-10
+Cliente_232;;;
+Cliente_233;Rovigo;Veneto;2025-11-03
+Cliente_234;Avellino;Campania;2024-11-19
+Cliente_235;Arezzo;Toscana;2023-08-09
+Cliente_236;Padova;Veneto;2025-08-01
+Cliente_237;Macerata;Marche;2025-02-23
+Cliente_238;Vibo Valentia;Calabria;2024-02-04
+Cliente_239;Taranto;Puglia;2023-07-02
+Cliente_240;Bari;Puglia;2025-12-20
+Cliente_241;Foggia;Puglia;2023-08-23
+Cliente_242;;;
+Cliente_243;L'Aquila;Abruzzo;2024-08-16
+Cliente_244;Forlì;Emilia-Romagna;2024-04-10
+Cliente_245;Ragusa;Sicilia;2023-07-03
+Cliente_246;Potenza;Basilicata;2024-04-26
+Cliente_247;Pistoia;Toscana;2025-04-09
+Cliente_248;Messina;Sicilia;2023-06-29
+Cliente_249;Rimini;Emilia-Romagna;2025-12-26
+Cliente_250;Palermo;Sicilia;2023-10-06
+Cliente_251;Ferrara;Emilia-Romagna;2023-07-30
+Cliente_252;Trieste;Friuli-Venezia Giulia;2024-02-22
+Cliente_253;Varese;Lombardia;2024-08-03
+Cliente_254;Varese;Lombardia;2024-12-29
+Cliente_255;Campobasso;Molise;2025-04-02
+Cliente_256;Bergamo;Lombardia;2025-11-24
+Cliente_257;Ferrara;Emilia-Romagna;2024-03-03
+Cliente_258;Venezia;Veneto;2025-08-03
+Cliente_259;Chieti;Abruzzo;2025-10-18
+Cliente_260;Roma;Lazio;2025-02-06
+Cliente_261;Catanzaro;Calabria;2025-12-30
+Cliente_262;Udine;Friuli-Venezia Giulia;2024-01-22
+Cliente_263;Udine;Friuli-Venezia Giulia;2024-03-21
+Cliente_264;Livorno;Toscana;2025-09-08
+Cliente_265;Grosseto;Toscana;2025-10-08
+Cliente_266;Caltanissetta;Sicilia;2025-04-09
+Cliente_267;Firenze;Toscana;2024-10-17
+Cliente_268;Macerata;Marche;2023-07-18
+Cliente_269;Ragusa;Sicilia;2024-01-25
+Cliente_270;Reggio Emilia;Emilia-Romagna;2024-01-26
+Cliente_271;Parma;Emilia-Romagna;2025-12-09
+Cliente_272;Bergamo;Lombardia;2025-02-25
+Cliente_273;Taranto;Puglia;2023-07-14
+Cliente_274;Viterbo;Lazio;2023-06-28
+Cliente_275;Taranto;Puglia;2024-02-19
+Cliente_276;;;
+Cliente_277;Forlì;Emilia-Romagna;2025-11-04
+Cliente_278;Lodi;Lombardia;2025-10-16
+Cliente_279;Vibo Valentia;Calabria;2024-03-27
+Cliente_280;Frosinone;Lazio;2023-01-09
+Cliente_281;Ancona;Marche;2024-12-15
+Cliente_281;Ancona;Marche;2024-12-15
+Cliente_282;Roma;Lazio;2023-08-21
+Cliente_283;Sassari;Sardegna;2024-08-27
+Cliente_284;Siracusa;Sicilia;2024-09-22
+Cliente_285;;;
+Cliente_286;Alessandria;Piemonte;2023-01-22
+Cliente_287;Isernia;Molise;2025-11-09
+Cliente_288;Lecco;Lombardia;2025-12-15
+Cliente_289;Lodi;Lombardia;2024-12-12
+Cliente_290;Imperia;Liguria;2025-12-10
+Cliente_291;Firenze;Toscana;2024-05-13
+Cliente_292;Monza;Lombardia;2023-08-09
+Cliente_293;Vicenza;Veneto;2025-03-25
+Cliente_294;Milano;Lombardia;2025-08-10
+Cliente_295;Matera;Basilicata;2024-03-10
+Cliente_296;Vercelli;Piemonte;2025-08-20
+Cliente_297;Padova;Veneto;2023-07-22
+Cliente_298;Fermo;Marche;2024-10-17
+Cliente_299;Roma;Lazio;2025-08-11
+Cliente_300;Pisa;Toscana;2023-03-07
+Cliente_301;Terni;Umbria;2023-07-13
+Cliente_302;Brescia;Lombardia;2025-04-14
+Cliente_303;Foggia;Puglia;2023-07-26
+Cliente_304;Trento;Trentino-Alto Adige;2024-08-17
+Cliente_305;Siracusa;Sicilia;2023-07-09
+Cliente_306;Varese;Lombardia;2024-04-25
+Cliente_307;Isernia;Molise;2024-04-03
+Cliente_308;Massa;Toscana;2025-12-01
+Cliente_309;Alessandria;Piemonte;2025-12-26
+Cliente_310;Pistoia;Toscana;2024-03-20
+Cliente_311;Pordenone;Friuli-Venezia Giulia;2025-03-28
+Cliente_312;Teramo;Abruzzo;2025-01-04
+Cliente_313;;;
+Cliente_314;Teramo;Abruzzo;2024-04-23
+Cliente_315;Verbania;Piemonte;2025-12-17
+Cliente_316;Catania;Sicilia;2025-11-09
+Cliente_317;Modena;Emilia-Romagna;2024-03-28
+Cliente_317;Modena;Emilia-Romagna;2024-03-28
+Cliente_318;Parma;Emilia-Romagna;2025-10-30
+Cliente_319;Gorizia;Friuli-Venezia Giulia;2023-08-10
+Cliente_320;Lodi;Lombardia;2023-07-20
+Cliente_321;Sondrio;Lombardia;2024-04-12
+Cliente_322;Chieti;Abruzzo;2024-05-30
+Cliente_323;Como;Lombardia;2025-04-21
+Cliente_324;;;
+Cliente_325;Rovigo;Veneto;2024-07-15
+Cliente_326;Treviso;Veneto;2025-04-07
+Cliente_327;Bologna;Emilia-Romagna;2024-04-18
+Cliente_328;Latina;Lazio;2023-08-08
+Cliente_329;Lucca;Toscana;2024-05-06
+Cliente_330;Gorizia;Friuli-Venezia Giulia;2024-04-23
+Cliente_331;Aosta;Valle d'Aosta;2024-12-25
+Cliente_332;Savona;Liguria;2024-05-09
+Cliente_333;Venezia;Veneto;2024-10-07
+Cliente_334;;;
+Cliente_334;;;
+Cliente_335;Trieste;Friuli-Venezia Giulia;2025-02-01
+Cliente_335;Trieste;Friuli-Venezia Giulia;2025-02-01
+Cliente_336;Monza;Lombardia;2025-03-19
+Cliente_337;Belluno;Veneto;2024-05-17
+Cliente_337;Belluno;Veneto;2024-05-17
+Cliente_338;Vicenza;Veneto;2024-08-11
+Cliente_339;Forlì;Emilia-Romagna;2024-04-23
+Cliente_340;Frosinone;Lazio;2024-03-31
+Cliente_341;Gorizia;Friuli-Venezia Giulia;2024-12-13
+Cliente_342;Bari;Puglia;2025-08-30
+Cliente_343;Latina;Lazio;2024-07-15
+Cliente_344;Campobasso;Molise;2025-03-15
+Cliente_345;Sassari;Sardegna;2024-01-05
+Cliente_346;Enna;Sicilia;2025-11-14
+Cliente_347;Fermo;Marche;2025-04-15
+Cliente_348;Pistoia;Toscana;2023-06-30
+Cliente_349;Siena;Toscana;2024-07-25
+Cliente_350;Isernia;Molise;2025-08-20
+Cliente_351;Agrigento;Sicilia;2023-04-26
+Cliente_352;Rovigo;Veneto;2024-08-21
+Cliente_353;Cagliari;Sardegna;2025-05-11
+Cliente_354;Biella;Piemonte;2025-04-20
+Cliente_355;Perugia;Umbria;2024-04-11
+Cliente_356;Latina;Lazio;2024-03-16
+Cliente_357;Prato;Toscana;2023-10-25
+Cliente_357;Prato;Toscana;2023-10-25
+Cliente_358;;;
+Cliente_359;;;
+Cliente_360;Cremona;Lombardia;2023-08-15
+Cliente_361;Lodi;Lombardia;2024-04-15
+Cliente_362;Cremona;Lombardia;2025-05-14
+Cliente_362;Cremona;Lombardia;2025-05-14
+Cliente_363;Verbania;Piemonte;2025-02-01
+Cliente_364;Parma;Emilia-Romagna;2025-04-05
+Cliente_365;Teramo;Abruzzo;2025-04-21
+Cliente_366;;;
+Cliente_367;Terni;Umbria;2023-08-16
+Cliente_368;;;
+Cliente_369;Carbonia;Sardegna;2025-12-12
+Cliente_370;Ascoli Piceno;Marche;2025-08-10
+Cliente_371;;;
+Cliente_372;Pesaro;Marche;2024-02-27
+Cliente_372;Pesaro;Marche;2024-02-27
+Cliente_373;Nuoro;Sardegna;2024-10-14
+Cliente_374;Enna;Sicilia;2024-10-03
+Cliente_375;Pistoia;Toscana;2024-08-15
+Cliente_375;Pistoia;Toscana;2024-08-15
+Cliente_376;Brindisi;Puglia;2025-04-05
+Cliente_377;Benevento;Campania;2024-08-04
+Cliente_378;;;
+Cliente_378;;;
+Cliente_379;Caltanissetta;Sicilia;2024-04-09
+Cliente_380;Lucca;Toscana;2023-07-26
+Cliente_381;Bologna;Emilia-Romagna;2023-06-09
+Cliente_382;Palermo;Sicilia;2023-08-29
+Cliente_383;Fermo;Marche;2023-03-25
+Cliente_384;Nuoro;Sardegna;2025-04-06
+Cliente_385;Reggio Emilia;Emilia-Romagna;2023-07-28
+Cliente_385;Reggio Emilia;Emilia-Romagna;2023-07-28
+Cliente_386;Latina;Lazio;2024-04-07
+Cliente_387;Verona;Veneto;2024-01-20
+Cliente_388;Cagliari;Sardegna;2025-12-28
+Cliente_389;Cagliari;Sardegna;2024-03-24
+Cliente_389;Cagliari;Sardegna;2024-03-24
+Cliente_390;Foggia;Puglia;2024-01-05
+Cliente_391;Mantova;Lombardia;2023-08-15
+Cliente_392;Lecco;Lombardia;2024-12-27
+Cliente_393;Venezia;Veneto;2023-07-17
+Cliente_394;Catanzaro;Calabria;2023-08-18
+Cliente_395;Vibo Valentia;Calabria;2023-06-03
+Cliente_395;Vibo Valentia;Calabria;2023-06-03
+Cliente_396;Ragusa;Sicilia;2023-08-16
+Cliente_397;Avellino;Campania;2025-05-30
+Cliente_398;Caserta;Campania;2024-12-02
+Cliente_399;Gorizia;Friuli-Venezia Giulia;2024-04-03
+Cliente_400;Pordenone;Friuli-Venezia Giulia;2023-07-10
+Cliente_401;Padova;Veneto;2025-02-12
+Cliente_402;Ferrara;Emilia-Romagna;2024-08-08
+Cliente_403;Fermo;Marche;2023-07-10
+Cliente_404;Pisa;Toscana;2025-09-15
+Cliente_405;Brindisi;Puglia;2023-08-29
+Cliente_406;Trieste;Friuli-Venezia Giulia;2023-06-11
+Cliente_407;Ancona;Marche;2024-05-18
+Cliente_407;Ancona;Marche;2024-05-18
+Cliente_408;Verona;Veneto;2024-04-27
+Cliente_409;Trieste;Friuli-Venezia Giulia;2023-01-13
+Cliente_409;Trieste;Friuli-Venezia Giulia;2023-01-13
+Cliente_410;Catania;Sicilia;2024-05-23
+Cliente_410;Catania;Sicilia;2024-05-23
+Cliente_411;Pavia;Lombardia;2025-05-01
+Cliente_412;Campobasso;Molise;2023-05-31
+Cliente_413;Caserta;Campania;2024-09-18
+Cliente_414;Torino;Piemonte;2023-07-21
+Cliente_415;Cagliari;Sardegna;2025-04-17
+Cliente_416;Bologna;Emilia-Romagna;2024-10-19
+Cliente_416;Bologna;Emilia-Romagna;2024-10-19
+Cliente_417;Cuneo;Piemonte;2025-03-12
+Cliente_418;Massa;Toscana;2023-12-05
+Cliente_419;Pesaro;Marche;2023-08-14
+Cliente_420;Benevento;Campania;2023-03-27
+Cliente_421;Lecce;Puglia;2023-07-04
+Cliente_422;Venezia;Veneto;2025-06-13
+Cliente_423;Pesaro;Marche;2025-12-03
+Cliente_424;Foggia;Puglia;2023-08-17
+Cliente_425;Como;Lombardia;2024-07-29
+Cliente_426;Cremona;Lombardia;2023-07-24
+Cliente_427;Torino;Piemonte;2023-10-12
+Cliente_428;Chieti;Abruzzo;2024-01-29
+Cliente_429;Crotone;Calabria;2023-02-08
+Cliente_430;Venezia;Veneto;2024-01-16
+Cliente_431;La Spezia;Liguria;2024-08-05
+Cliente_432;Massa;Toscana;2024-04-22
+Cliente_433;Belluno;Veneto;2025-11-20
+Cliente_434;Bolzano;Trentino-Alto Adige;2025-02-11
+Cliente_435;Foggia;Puglia;2023-03-29
+Cliente_436;;;
+Cliente_437;Sondrio;Lombardia;2024-09-27
+Cliente_438;Monza;Lombardia;2024-04-07
+Cliente_439;Piacenza;Emilia-Romagna;2024-04-26
+Cliente_440;Trento;Trentino-Alto Adige;2024-11-10
+Cliente_441;Pordenone;Friuli-Venezia Giulia;2024-12-16
+Cliente_441;Pordenone;Friuli-Venezia Giulia;2024-12-16
+Cliente_442;Cuneo;Piemonte;2024-12-11
+Cliente_443;Brescia;Lombardia;2025-12-07
+Cliente_444;Caltanissetta;Sicilia;2023-09-12
+Cliente_445;Nuoro;Sardegna;2025-08-21
+Cliente_446;Macerata;Marche;2024-01-31
+Cliente_447;Bergamo;Lombardia;2025-12-25
+Cliente_448;Trento;Trentino-Alto Adige;2024-11-28
+Cliente_449;Taranto;Puglia;2023-08-03
+Cliente_450;Caserta;Campania;2024-05-30
+Cliente_451;Caltanissetta;Sicilia;2025-12-27
+Cliente_451;Caltanissetta;Sicilia;2025-12-27
+Cliente_452;Genova;Liguria;2025-11-11
+Cliente_453;Matera;Basilicata;2025-04-30
+Cliente_454;Pordenone;Friuli-Venezia Giulia;2023-08-23
+Cliente_455;Frosinone;Lazio;2024-04-19
+Cliente_456;Crotone;Calabria;2023-07-28
+Cliente_457;Trento;Trentino-Alto Adige;2023-07-22
+Cliente_458;;;
+Cliente_459;Treviso;Veneto;2023-08-23
+Cliente_460;Alessandria;Piemonte;2025-04-16
+Cliente_461;Trieste;Friuli-Venezia Giulia;2024-05-08
+Cliente_462;Mantova;Lombardia;2024-04-09
+Cliente_462;Mantova;Lombardia;2024-04-09
+Cliente_463;Siracusa;Sicilia;2024-08-15
+Cliente_464;Taranto;Puglia;2025-12-27
+Cliente_465;Carbonia;Sardegna;2023-03-12
+Cliente_466;Terni;Umbria;2025-08-20
+Cliente_467;Rovigo;Veneto;2024-07-16
+Cliente_468;Agrigento;Sicilia;2024-04-07
+Cliente_469;Messina;Sicilia;2023-07-02
+Cliente_470;Bolzano;Trentino-Alto Adige;2024-11-06
+Cliente_471;Trapani;Sicilia;2024-08-19
+Cliente_472;Trieste;Friuli-Venezia Giulia;2025-11-26
+Cliente_473;Pisa;Toscana;2025-12-03
+Cliente_474;Torino;Piemonte;2023-07-03
+Cliente_475;Pisa;Toscana;2025-06-29
+Cliente_476;Verona;Veneto;2025-11-27
+Cliente_476;Verona;Veneto;2025-11-27
+Cliente_477;Palermo;Sicilia;2023-10-10
+Cliente_478;Lecco;Lombardia;2023-07-14
+Cliente_479;Caltanissetta;Sicilia;2025-04-28
+Cliente_480;Bari;Puglia;2025-05-22
+Cliente_481;Monza;Lombardia;2024-03-12
+Cliente_482;Teramo;Abruzzo;2023-07-03
+Cliente_483;Monza;Lombardia;2023-08-15
+Cliente_484;Milano;Lombardia;2024-04-07
+Cliente_485;Nuoro;Sardegna;2023-01-09
+Cliente_486;Trapani;Sicilia;2023-07-09
+Cliente_486;Trapani;Sicilia;2023-07-09
+Cliente_487;Pesaro;Marche;2023-09-13
+Cliente_488;Arezzo;Toscana;2025-11-25
+Cliente_489;Isernia;Molise;2024-05-30
+Cliente_490;Nuoro;Sardegna;2025-11-05
+Cliente_491;Prato;Toscana;2024-08-12
+Cliente_491;Prato;Toscana;2024-08-12
+Cliente_492;Belluno;Veneto;2025-12-27
+Cliente_492;Belluno;Veneto;2025-12-27
+Cliente_493;Perugia;Umbria;2024-09-02
+Cliente_494;Sassari;Sardegna;2024-08-16
+Cliente_495;Oristano;Sardegna;2025-12-15
+Cliente_496;Chieti;Abruzzo;2025-02-07
+Cliente_496;Chieti;Abruzzo;2025-02-07
+Cliente_497;;;
+Cliente_498;Ragusa;Sicilia;2025-04-22
+Cliente_498;Ragusa;Sicilia;2025-04-22
+Cliente_499;Bari;Puglia;2025-12-16
+Cliente_500;Salerno;Campania;2025-12-12
