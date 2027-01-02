@@ -85,8 +85,8 @@ All`interno della cartella, si trovano i seguenti file:
 -"report.1_dati_da revisionare.txt": report dei file csv grezzi
 -"report.2_dati_corretti.txt": report dei file corretto dopo ETL
 -"report.3_controllo_caricamento.txt": report del confronto tra i file csv corretti e le tabelle del dw
--"X_ByClaude_Logo principale.png": immagine fornita dall`IA Claude per la startup
--"X_README.md": file README, per la comprensione basilare del progetto
+-"x_ByClaude_Logo principale.png": immagine fornita dall`IA Claude per la startup
+-"x_README.md": file README, per la comprensione basilare del progetto
 
 Se altri file sono presenti, è possibile cancellarli perché non necessari.
 ```
