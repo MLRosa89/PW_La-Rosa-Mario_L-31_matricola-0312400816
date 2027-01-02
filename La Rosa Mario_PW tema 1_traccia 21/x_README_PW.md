@@ -79,6 +79,7 @@ All`interno della cartella, si trovano i seguenti file:
 -"_3_ETL_main.py": esegue la procedura ETL
 -"_4_DW_startup.sqlite": il data warehouse utilizzato
 -"_5_Dashboard_C@G.py": crea la dashboard, da eseguire usando il terminale con streamlit
+-"data warehouse_a stella.jpg": schema del data warehouse
 -"icona_C@G.jpg": icona della startup
 -"logo_click@green.jpg": logo della startup
 -"report.1_dati_da revisionare.txt": report dei file csv grezzi
